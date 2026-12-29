@@ -126,3 +126,23 @@ Adoption awaits reviewed integration. The bootstrap guard blocks production
 selection until protected interpretation qualification is installed. Preserve
 both checks when adding the report-bound knowledge caller. No publication
 authority follows from CI or from fixture results.
+
+### Documentary claim bindings
+
+The structural entity schema is schemas/domain/entity.json. After separate
+SCES validation, call `tools.registry.project(root, selection)` with a frozen
+index root (Path) and the exact claim key list from the checked selection.
+The returned entities and derived incoming edges are JSON data. This internal
+projection cannot select claims, authenticate review or approve publication.
+
+Each binding names a field, claim ID, integer revision and SHA-256 of the
+original record bytes at sces/records/claim/<id>--<revision>.json. Use
+`spec-<opaque-id>` for the SCES subject and the field name in scope.field.
+Use stable issuer and edition tokens in both the identity values and
+applicable scopes. Record prose separately from those tokens. Edge values
+and their target scope must agree. The positive projection requires kind,
+label, designation, issuer, edition, locator, rights and inspection boundary.
+It preserves conditions and limitations. Omitted fields carry no assertion
+of absence. Conflicts and non-affirmative findings stay in the evidence
+registry for separate treatment. See tests/test_registry.py for temporary
+test doubles exercising the field checks without claiming SCES validation.
