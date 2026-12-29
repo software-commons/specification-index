@@ -1,5 +1,6 @@
 """Check the adopted controls before accepting any production selection."""
 import json
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,8 +15,16 @@ def validate():
         raise ValueError("SCES policy mismatch")
     if not all(p["targeted_review"] for p in config["predicates"].values()):
         raise ValueError("Targeted review required")
-    if (ROOT / "sces/publication.json").exists() or (ROOT / "knowledge").exists():
-        raise ValueError("Install production interpretation qualification before selection")
+    action = (ROOT / ".github/workflows/knowledge-ci.yml").read_text()
+    if action.count("2db0a594e7dbc50c62659c9e306e9c2e3c48a0da") != 2:
+        raise ValueError("Interpretation standard mismatch")
+    selection = json.loads((ROOT / "sces/publication.json").read_bytes())
+    release = selection["release"]
+    raw = (ROOT / "sces/releases" / release / "qualification.json").read_bytes()
+    if "report-sha256: " + sha256(raw).hexdigest() not in action:
+        raise ValueError("Unpinned qualification report")
+    if raw != (ROOT / "knowledge/selection/qualification.json").read_bytes():
+        raise ValueError("Different report in product")
 
 
 if __name__ == "__main__":

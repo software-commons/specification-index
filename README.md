@@ -1,10 +1,32 @@
 # Specification Index
 
-Specification Index is intended to identify an authoritative document independently of what it describes. It will make this knowledge independently usable by software researchers and practitioners, with the distinctions needed to interpret and compare it.
+A citation can stay fixed even when a publisher retires, corrects or replaces the document.
+Specification Index preserves the identity, evidence and dated actions for each selected record.
 
-## Development status
+**Unpublished 1.0.0 candidate.** The [offline package](knowledge/) contains 74 identities,
+875 selected claims, 878 dependency bindings and 14 declarative operations. It covers
+JSON RFCs, XML 1.0, HTML publication history and targeted W3C Process and HTTP changes.
+The [coverage register](registry/coverage/current.json) records limits. The SCES
+selection is a candidate input, not a public release or certification.
 
-The offline implementation currently uses six synthetic records only. There is no qualified dataset, independent approval, license grant or release. The [research plan](research/plan.md) defines the next phase under protected adoption.
+## Try an exact citation
+
+With Commons Engine 1.1.1 installed, use these offline commands from this directory.
+
+```sh
+python -m commons_engine knowledge
+python -m commons_engine knowledge resolve --input '{"issuer":"RFC-Editor","designation":"RFC","part":"","edition":"7159","published":""}'
+python -m commons_engine knowledge successors --input '{"id":"RFC 7230"}'
+python -I -B examples/offline.py knowledge --sha256 26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c
+```
+
+The last command exercises five illustrative downstream roles without importing publisher code.
+The output separates historical verification and current inspection material. Read
+[method](docs/method.md), [case rationale](docs/operations.md), [reproduction and correction](docs/replay.md)
+and [research reconciliation](research/reconciliation.md). Inspect [catalog.json](knowledge/catalog.json)
+directly without running software. Individual evidence revisions live in sces/records.
+There is no assertion of conformance, certification or current deployment support.
+
 
 ## Purpose
 
@@ -122,10 +144,7 @@ cannot establish production eligibility.
 
 The main ruleset requires a PR, resolved threads and strict GitHub
 Actions checks for Evidence / SCES validation and Specification validation.
-The owner authorized zero GitHub approvals and no last-push approval. Force pushes and deletion are blocked with no bypass actors. Independent Codex technical and scientific reviews remain mandatory. The bootstrap guard blocks production
-selection until protected interpretation qualification is installed. Preserve
-both checks when adding the report-bound knowledge caller. No publication
-authority follows from CI or from fixture results.
+The owner authorized zero GitHub approvals and no last-push approval. Force pushes and deletion are blocked with no bypass actors. Independent Codex technical and scientific reviews remain mandatory. The report-bound interpretation workflow also checks the production candidate. No check authorizes publication.
 
 ### Documentary claim bindings
 
