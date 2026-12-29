@@ -1,0 +1,2958 @@
+{
+  "started": "2026-12-29T06:58:37Z",
+  "completed": "2026-12-29T07:00:25Z",
+  "execution": "01a2c072-d5db-7ff0-bc96-7a66a531823e/root/supplement_review",
+  "model": "GPT-6",
+  "harness": "Codex desktop subagent, PowerShell, isolated Python 3 and BeautifulSoup",
+  "matrix_sha256": "382998856568cef0a5d49037a80ce58596a74bf2c5165fcc5fc144abde4e4a8f",
+  "trace_sha256": "3ea285ce3b2b2541d9e44ab1d3ee5c1129cca0fa403a3a8c3bab51688e69d2fc",
+  "sources": {
+    "process19": "fc81937bfd2199c374db5efd8cccd4fe2dfd823cde476a463f5c80ac8da368c1",
+    "http9110": "0e96974eb796a36f4a636b1769d129441ed5c6288a413a2c09f662f59cc5e1bb",
+    "hist7235": "fd33378eb33efdb46e8f14f5f616a578a967844de8d91ec80e12d2b80465ab28",
+    "http8615": "ec20d487f914643bd3d27ce07fc0a92c221fadfdebe5a359cbbc6352052f3255",
+    "http9111": "bc87788b3828365ba44ff4d52bc6aae4e9efcc083f781039c669ed4ba1ad8692",
+    "process21": "980de2b1c9639b4f300074a5d7593a25cfa758a38d4497ae8fd33fc3cf530728",
+    "notice20": "aecee3fa44a30221667b6f246d717befbd23406448143692b98f4b9414290695",
+    "hist7232": "c7132551c3cd973545dc570356f40b2e13a10a843abfae4f8fcbbaad0dacdde4",
+    "http9112": "3d5eae6f9c490376fb3b904b7ad4731d66b9c55cdced8b04a326e4de4d541a2f",
+    "notice21": "8e5d56e8a1036eed959eaeaaf26c8f7cb885c79cc7f595e03fb1be12ab1a03e6",
+    "hist7231": "68297a0b71628d2c25773554d562b0cd7b85c958728d24779b156426f316aa39",
+    "http3864": "70909b3c0f5257a0b7d23a34654e25573093aa3227aa27f2df1496b7bf843211",
+    "http7232": "3ad62379172639749abd8065feef77478a43ce43d808c849edae913a06fab42b",
+    "process20": "4f56dbc7f08299f39d8664e865e30cd5a709ec09dc3276b69f5f9d56ee2eb4ab",
+    "http7230": "d3b0ab27841761ee2fd0d4ece1c8eca732b5faae01515037fbf4e629d5c6ce4f",
+    "hist9110": "eb8b79ca10783b9749fb7f53fbdee7d01184b723b832550b0114fddc69dee4b4",
+    "http2616": "4b482e4d6d22d7dde1abe89cc3d3373850a6a408eb24de0e6eebfe60ded85bcd",
+    "http7233": "d1b5ac0564688bf479d57f0394ba34da98b5964c8d73350ba19488b8770ab035",
+    "hist7234": "530bc4421818c936ce67a0dde7370fe85f4608018ca613bc19e1e87d2fce273c",
+    "http7231": "7f8ce487531229087301a49fba6b81cae6d8d2bd62fbb85da07c732877f7a856",
+    "httpindex": "9373ca829ee0aa1ffa043e7ad4f0be328955dc67b28c43eb5c237103b19fa080",
+    "hist9112": "644ebbb0f76ba0b300f9d30779e31e54c0988e229d13132665ab8d3760408af9",
+    "hist2616": "7466ef66cb846cf58481d67254e3d885dd25fd3d66d4f59fad99ce6d8bbf013b",
+    "http7235": "6936d57122d4e18dfcd2e819bed8643165ca6eb8fb9b28d687c5a0d86f04ebd1",
+    "hist9111": "bc9053a1b2c89f051b5147be9ef61cf1143e0e2b6c9dc8ca00bb608bbb128f29",
+    "hist7230": "4246514591365ec693bbec15800c59b6f0be8276ee0b46bae9e628561b37c12d",
+    "hist8615": "745d9cc79e304fcf8e07849200654546020e6caa82fff57d17999de27d7b9e07",
+    "hist3864": "4d5a91766eebf9cc9f11bf26ef3757cec631c3cf94d4db40754b6adbf21861d6",
+    "hist7233": "dcf07481ff54e05e8bdaea551135836e90bffed407b570e1bdda406745af1fe1",
+    "notice19": "a5f5fdcb376cae43bbcc23a6caaed225088315dda351ef38391dede0d2cb27ef",
+    "http7234": "256f0f2584175f8995b5a218c373130dd52a3a7ea583c93176620a1e072b4c38"
+  },
+  "supported": [
+    "ad1480d806a321a82b3d34cd04d7b4183d3efb0ea32ab7419584e8e6f06d4baa",
+    "83671be80d090a1e24f61bbc250c32cd9e7453fb5cb10f6227029f0aa8a2fb38",
+    "3438a55d7295cf04f4c0cc581633356db375d175369b260d80467d4909291da4",
+    "23603f2bc27e7341d193bdb8ce0912d155a1e3526fb734254a5dad69b0148ed7",
+    "faedd99016baa486bf0ce3a572bcf850f9b0c3011c6903c866608f28e4860486",
+    "f2f6968949774def61d222ee3ae814c7fa0603cc908e2fb777e20244936426b5",
+    "8a784d274829ac633d1d9e98d8a9f57c57ba3663d2e701cf152388be8411b102",
+    "3a4fc58b20a41ef7645c68ecaa8519f2c544a287255340e77138b95f54189d6a",
+    "4185fe2fc2055fbadd91550bd7050570338c86fd872e0fca536a89a1556aab0c",
+    "928c45aad51a6cc37631230af6386d1aac5176b46457d943aa74e6bc097c1272",
+    "79d473970771e96aae7f435956547033b3c458509397b041a09aa2200dc4ec81",
+    "831079db637757cb7221bfc8f847cf4c0cbff324e5bb3217d42b3cb2cde882c8",
+    "628422ba34dd5d496092bcef832fcd293ea07d1ddeb4cdc20b9342d1a8d18064",
+    "2755462c9518a779c607acb9b3a4f4cac785132aa5b615dcfbdcc62ee6c11ddd",
+    "d1338ee03f78c01ef1f4a4d5af27433980253af3409864b6ff3a4845af658d48",
+    "0bcb77d91c20c9d02975d6716cd30e204e8fa74eb4072eae76e8718c6c6154a9",
+    "4bbd0bc8a0021179aa9a3c73e608dbf8531744c5717d2089bd1f2ad049ed7620",
+    "be7109104771f9fb79862af1894e1aa0a26496e7fb2c678dca2eebdf44b6bcdc",
+    "867cb1e2d04c60df6f1ffa964e4be43acacc0957262c577dc059e80f6c47eec3",
+    "aedc2ad7a81ad79d602e0f98d2cc86aa27e3c6e5c021668063f091a16a23968e",
+    "b75f3225e1d5475e6ddc27e8ed8ba337d17a02ff00f5e0283d4bfdec9cbaa299",
+    "b67eccf25cd370b2c5dbc5bac405e9641e26f2c20a26155922bf49414fb9fdfa",
+    "d5b2495b5675432a7ee016453a80750f9e2ccbcaa3ba3e4fe66479a833db398e",
+    "153ac2a6cb1b48e1cb2133505409a8c70e42a904320f4b481c8e05f3ea8d05b2",
+    "ec7e2d724009c93cb7f31b6ee0304b0a4cc66ceed9842fcc0d919d5df0bfea29",
+    "4b776b3df079eafc4d9e8b86e40327687debdd166b04b4bfcf7a5596836079b0",
+    "85753f51c9f1a87cbd81c78eb88f5625ff3c13084c933c95e7a915111cc57915",
+    "e764e6a396deaa7a4eb1758a8bdf4c174623d0f5fcff5bbd6957930a3e34a1e5",
+    "0bba6fa67f870439771c906b33885165db943df1c55b6b6f0cbbb5dace7fa534",
+    "40dc931a200b6b8495fe11bda2b726d18bd8bd7e9df01c43109d82e3fb749704",
+    "291effef8b6a0545587401c85a1d4bca73d3b1300ae69920ea7a72ae91935dab",
+    "7fad2defa8bea16d952387656c799e7f4181351ee6c562c76eec94c4c8479bc0",
+    "acacc927818939966df7302b41cf99e89921f09577ac69c3b7d0ca40dec4ad8c",
+    "e5b4289750cd15e3b1f486703479024447c9a0ca7f4c8ca49b6f6d79632403d8",
+    "8e728f090808779068e97bb53ee1eee47fca075863ee7219f64501b3f21cb629",
+    "e014aa1df6c001c6e7bad39406839914122e5440628d599b64c543475c4d4d25",
+    "573e739b01968da2683a41cfb15c500b0312857693d4cfb80cf1905670ad3db2",
+    "808a57ba0ca81455d06aa48c99b4264cf10a29e2e6dc7382e95d7c2b5ad10eb8",
+    "78404983d5db773c5045296f920ef5830146fd8a3b330eb75dfd43a7c7da5071",
+    "afd71f95e1d7e47c99a96b7c702a9d1ac9cb6c98482730232e33f5c3b24e5360",
+    "bfcc38a1c9814bbba32b9b933f32f9e50dd8a9d4689b6960cc0a0a7204abf2dd",
+    "8b214bd3c4317820b61995f412f3da12b9f0515da7d4ad1c3e6130a37b8d6c9f",
+    "61e9a85f347164bef952bc85d4d8d614e3df2a693ed740ff07fb395617254d11",
+    "b842832dc29af0a16aacf01644bd1f8f26aab7c017ad72e59e3f0f947ccdd83e",
+    "a2e1698fdc56a4e03404666d6a2c65a3b25258773b5a2836d611b34e96d86fbe",
+    "18bb8b2be82c64e34621649d2bc4299a98aca78043d8fbb750820fd93622c459",
+    "e9c2e5d798ed9ab645919fe806adf92d65d61025476f94573471549c78c51cbf",
+    "cf802ca4a6cef605853258c58a1a047a1933a72465f42085a1afaddbbefdc7c1",
+    "c8892aa7160e4ab9215cf6c2183aee132f27714447e11137bd28d6b2fb2e35e3",
+    "939e2dd161a3d0ddcf69c99e19188d8829435c4af019bc2c2608a24c77b66474",
+    "698d6391be69d2e0bfe83e9ee2bbd872a7e9d92fc596fae0f2e11847ff2c6389",
+    "0f9b9d7fab1f160a729155f2e8c45da179bcf447efa5689648a44c2b2ea60e73",
+    "86863949cf93a493816b56c0f264efbe66473ff765bc3665015077d17ec01b1b",
+    "e8ed83129ea6fa6f430b45ed58f960b31a403848ace082eb48075208a72153c8",
+    "7ef0a32e3b4eaaa9b3a8643e45756eb08d7b2b5d6f2d08b2e921c88520d3217a",
+    "0e7cf780902cc6e5f5e1218de77b969368359e076bb14e377e6fa1826b30306b",
+    "048cc0fee60952d4f41bd345192d32b49fceef336e79313fc55df026591bdb23",
+    "5d286220c122bded6fec7bb3947bfc4d089ab63150d4f395dc908857f5b28fdc",
+    "11418db521c1a70c3a554bd9ec9407910e2a6cf06105dea6adc212b699515c89",
+    "4f6359947a6df0cb69114eca1631516fa2aab4fb5e70c0d78368c15ffa15b340",
+    "c16d4698708d0b3a54c316b708d3cc516be55de58feb0992edbc9183b3979425",
+    "73f2862a597b0a9f78ec4f0a9f1f332dd0de341fd617703ae6fb93ab81cc79f4",
+    "e494451e5ea2fab72e44c9a76ea9fc484d679c7f97ac6a73e8709d32f6685e92",
+    "02221f0d6535e43a996d98782b7dc5483b3544e298204bcf2315d8b72c90cec0",
+    "03fb62d5fa3fabcbf696a35bcb6103b5e4784a96257fcf2f43889b921adf88cf",
+    "8a1d80fd72c20b7f340cc67bcfbf9a99c74490b34d8f113abdd636f7f47f3f20",
+    "f1820acbfc489672e30e8ce328c22c9f951ccbfee357ae804db44557efe0bdba",
+    "546b209c328b34d9f71614152a72912ab1dfffad4b4468206292a5b2837751d2",
+    "350dd3e1c6f3c9b57ba6d5ef72597013cad9863fdcdb0b1531db75c8d26d8fd3",
+    "f319869f582e0181bef0c0461d4e61995ed391504facd1563267aac272ef4a86",
+    "b5349ba468f99087f05267c989e547fd23e7223a0e02b05479039ef3beadade1",
+    "5723971e1f0d430a96b34ed110a4837474ba4944b5782df308e96eca0b5e127d",
+    "29623ee512e3916162607ef9df80168b26592850f468dc855717cd03e96c2fce",
+    "7d2c17f658d2839e9e6ac075ee80d40f968f2cfdb09b6ef46b53551370783cb7",
+    "a558e9c339aa21853cb17da71e9a6b26514da7740b908c3738adfb7f2c2421a9",
+    "670e6c72efc7eb4472076e3bf7e60352e2da3805b92ba5e072b2082bf67ddb6d",
+    "3640203781c5f7e46072e38f8f85fa0640777e76411eec0468eb07dbc9a09011",
+    "524788a99d71ca6f94d58e584f45602e4bc1e23c420df6280f7f0a1c058c7df9",
+    "8263a2d1176bf48caa0cf7c63a6542a075e55d1e2fa863d9c11407fc9781766c",
+    "46572802302e7f2746e19756a5758e48464c82a81cc06096a49106523a26c12a",
+    "7267a78ea804f54a871f65e0d0ee1075397c0895fc1300f79d39377ac7c73259",
+    "c602284d94b4841c6a65bc9526170f1e42ccf9807fd8c118de8b5a82f43f8724",
+    "dd5cad29e4385d4999aa5904bac419eba2bc709326a46eec409bad2231646e34",
+    "988ee7042d3043fb7bdcccc225ec98202b4d5a1dc32fcaf4d7fa034f34ec72b6",
+    "cc104c25de2f52572298d55a38a4ce05c5c7849cc5bbf69b86697f39dddf9085",
+    "a61362d9d07f0fc3975a7cd4f386a237f9b53ef2b07f515dab80b8e85629e022",
+    "90221842cdb22a560c642e14aab3123069229e5b313c81eebd26d089de9fc8c7",
+    "139d9aaa6836bc7747ee36e05530b444c68252ca4cc056d8c23e76864331e84e",
+    "014712144ec392a814a7932a724f44c7850b63af39e8d52df12dcefab303de72",
+    "bec9591b8fed4d83776f6d5c475b196e90cd9f13223ea5a4a8f7052656e9066b",
+    "5d470ffdc769e0336e74683fe9fccd5b93c01e8acf69c9b74b14247442c79083",
+    "9bfacf73555ff672cc5f4edb427bcd83dc858e030ee4e9ab55e881b8cf07c60e",
+    "fef14174472df631294a2ef8a16a768dd5b97a45e11a2990214845d90d37ee33",
+    "c59fe1df02080762efcb9500188842ed1d2eb523dfadc1b17254199d0050d306",
+    "c0037ae4e59ab860a23b64019f27e2ea423dad502e9e742cfa489bfa7fcda33e",
+    "1f13f5f8b58176d70f9ea0a8d65e01dabf719f62503e990715993179f007d37b",
+    "fac04558450bfe2ecbb754de48bdeeaba78d4a03f2a40239192a71ce2b2e7a12",
+    "513e090d37cf2d4b70e1361fb389c73a7780e906d906864b4d7773905ce87bcc",
+    "9d0aa83575b0f62bfa09c837451d80efb0865c8766faf04e7d7808112b631fb7",
+    "c0942c22403920feb719f9430e54a76a3ffd1e5fda0f10148460462de9beb385",
+    "482add36d08e2cd497f4d1b813901deda5893f1946bbd953ce4de27d5d3e70be",
+    "8940ab943712220d1fd5d203694f62be41f75f6fdb2802243714a7a580d97f5e",
+    "c62bd257f917d1b51e471f6c3df7e457bde34b944232b1d223703506b7b54695",
+    "6fd969b99ca6f6c063c63f68a52d9e9ef555deea0ed86e9e279fa8c1e0d46412",
+    "562e17d48e459a904a8d08ff947407d6a3322493c82ca97eb56ed94485dfb819",
+    "111218bdca434c9b403e8df2b31e9a08c9998b1f4ccb5f95de5ab2f84826b68b",
+    "a57a1058d7ab06b184f5f7e1f9490e63809c3dd8b869d8c9186d13797a552264",
+    "bd1eefe166258e3c97a42d9f72ad34dfea3fb7b9d417a97f212e75557732631e",
+    "3d74e5ec4e69a107c73a18cd2dc3ad9d41382521169cd53959b51803b21038ec",
+    "04f6b526795c3f58a6148e16b6e2f07d66421c840350bc9485e76d79b994f62a",
+    "b50c3a2d3a24ceaff04c07b0c9a8d7f68b8943a648a01318ad66d1f94defbd27",
+    "8e6cc7b70fcf8e2c4a2128803d444359d8f6f68256ade82b0be23596a051c6f2",
+    "a53e733172d1d45031fe0f4d9a6eac21e9b1d2a46690f7117002e6743eadbced",
+    "b9c43c9e9abe2dbe3c7cd7bffeb854143281fd47b888020a147ae0e6a2a09b63",
+    "50eaad58c04759ca0dcec7e1058b8e46ee8ab736b67585bc9d7e1a40e3426e06",
+    "feb0fc77621044a80dd8845eb35cff4a07ec5888be7ebd11b929159d2f643a78",
+    "516236d307de95b4c88965de5808b1cd37954d355ab838eff7007ea5817cd0f1",
+    "766a38aaf802e5915993317791481dba967a73c8f44a8816e159926897f8536b",
+    "ab78245c5ffee5bd9f30e9f0a07788c413173e53da92e3b3a488cd2ffe892bd4",
+    "caef90a1c907d8d878c475544481542873ddae2920755c81963d52a492aecd32",
+    "957f8a8370401bf8d9407b4d02941a30f8b1b23c8017cfdd7b7eccc5ceb2374d",
+    "2ed54f0495fa551e334e707072ca7242710feb5f60c73272b47f11b364ecac59",
+    "63f29ce5da54f98e5aaf4290c40cbefe27bda0e5a1619a461dda7b51add7da9e",
+    "5de874b845e67dd23f0651c9658d6d33b66a179dde99a57137955368193eed6c",
+    "887e63f00771027e50fc42874444098b51fce3e9d644ebece295df4718b35512",
+    "a54e23df630674af04d873ee757668e5ff89f94fcd9073d7602ab39086f456d4",
+    "94550c787b2f84063e59e12cfe7d2f6502299064d9ecec17e05ba710ad6c17a0",
+    "3e3ae588dd20afc0481bf7a7c784ec63e40af7ba553ba616ffcde84c7b449966",
+    "d0a54808e78b122b73d87fd9fe56e0217852c9d6f6f9a2621ccababfab594625",
+    "409cb3d1775ba6a2d3b334c5452e7e3cd16045a51161793b274c89c094833fb2",
+    "fe83510b58717ff6bf21a373f58d65013ed2047d75e3d1f5d9ceb78ebb2ec2c3",
+    "5512e6cd2a517d94c69b71b224be95352eb22e4bd057235dd54d7350408fb5ad",
+    "abf6178890b3798953c4cf79b69e662f24198ea9f61c8a4a8cc25261d9c7d981",
+    "f45a7c09f997ab24fc910e993007458370303bf45ecdab7118f6dd8a3c4b172a",
+    "713771e1e00fd01a78061ac6b4950d1591c8375dbe3824bed0d2c6eba1e0a86c",
+    "baf71a9d53e3145ccf8ae13ffc17429dd7a1701056afa4fddb0fe8cf4b49a46c",
+    "42e40cf4844d85209d3a65a2ae8979d5513faf22d742b0a9b78fedf7f65a4365",
+    "bc7dc0d7e54b596aa340f26807bd29d512b4878699dc03c1c967f948e2015274",
+    "f3c409fc7a9acc8ebed2bd8e9f9470f1c84fe40cb3fb99c44479c86a3917960e",
+    "77b488ca7c50805576bb6a3e4d204de378f159523b71098cd01c41e5ac194e1a",
+    "48c5f27574bfcce0fc46163e211ff0823d0711e5f5137c8236d2d6b53c47aa2e",
+    "6addd6334947a82d4f27391ddf21693f60c8fadd39c1b18736c415eed0d57f8f",
+    "e65a59721f0b9994e0554606ee3c5e375b499e9b547fc720efcbcfd6ababe6b0",
+    "db519124d8be84cac38d8995dbeded11d4f1ee0ba89ba9c52fe68018e9d17e46",
+    "e337fae8d5d4581bfa16b539e16901d3bb192629262a5688f1645f23aa9d14f9",
+    "24a952df75be86216b891d973d0f72b7936fbf8632572e7ca9d2888678fd8ada",
+    "7d5a4a19bc55e702ee6de7688676a0d2db6a3cb79e87792b41f1206ff68077d9",
+    "4c249b10abd46a4bcd5d280816c08cc2bf2b178b4eddf752671c389c6537b9f6",
+    "9930938fa670f881ae56748795ab13ae0682dc78cb0f39a596bfd265f4e8b8b6",
+    "d51eacb0c500dccb03d99a27a6e17b53dd107273c19097e1ea4803dd0ee9a9e5",
+    "d0d9180b7349fc9ba20336b011e5df8714c07e66f8479663d3cc9179392e66f5",
+    "195e7c35595661a4316e5eee48fef82e26c7d40684567c30f343cfc3e3958447",
+    "0539e5f9b3a1c642cda784c276cd22c41a75fe119d300eba156f6d0c045254e0",
+    "06648e09bd1c1a56eb396b7e2665c6ca17df9c132b7c66bb082981d6cc1067e6",
+    "8db0a2356b2d7868821ee5eee93a97e309bc61f5e61a754bbb62bd67135b5d6e",
+    "25ae58548fb277d86df08b1da58d89af63a60abc14d9f7f6b87b57565607209c",
+    "8fad11418a5f17b5f73454f34cfba81aaeb0f4b871a48346829a8b83296a8945",
+    "1b9114c28fb661645cd77b7b36ebd80aedddb6f9df5be4a45487097bec6bf7c6",
+    "c3cd32ab1ca659380c065a9093a26ccea946dca7948d59459bf0fa8178bf1bd2",
+    "1593a441e7b4b1ee9b08fe1fb99976bfb1f6b1098a66f5f08aabdfb0854d41aa",
+    "dfaa488bdcd85220d083e78137d9503da072a28ec847c42cd51581d54a64f4bf",
+    "b8ab9c2477b6a964a7769e50fa90914971ce5095517a3f35cbf4d109cc6531b5",
+    "98b8594c2b5b5993fbd74d0d8563f197c63e4ff874c36bf1dc7ed8f094cbb529",
+    "ed9f441d4b517ce9229689540197bc6d11ef4ddd5c20286411791dd7af20f3a2",
+    "7a7b2f3faefd3119f112f5bfc6079b8b300dbf3f2cf80c567d642270683426a1",
+    "dc78a726bb2062bb73c7db6688eefb68805aca990378c6b5ad603290c6e574c3",
+    "611318059c7b41e85dcfa771e4126ae79ac3700bc781cb61422455fdae9554ec",
+    "6f5556308632e0cb7d8a09dbbdc42944eb833baf6c0d5c40ae5af220439874b1",
+    "b9426ee66f74ae8efba6bad9ecbf8a8972c319dd386dc27831d8d1da64493f0a",
+    "621b3851a7a08605b643ede24c78cbc5289655873f377a31858ee44a789ec090",
+    "7a8d677d10c67cb76361f99ef40798dcea731d4ad9d5e232a460ed54bcb0a91b",
+    "cdc4e24baa7532411d8a1e69f1925e033a37739d12a0f2c581c5e79d2ab366a4",
+    "834f1c9dc443cce5f3256d43c263fe6e7e5c068b0893dc14dafb640d0e5cb178",
+    "5250166751b35383fe9cb89098c9c73325796959b2246078636c82e067817bde",
+    "f3299abd4ed4e49ac47106854ba6178a86d1af6bac761fb229b9cd126ae0ab50",
+    "448a1ed4c9d3d90fc640d41a6000c290d08a7436f787dfca7156c03b3da4a8ac",
+    "59a9360a2dcac414120c65f5f4b8880bee49beec139cf7cc133bf1736ab5c235",
+    "c7d569b345f18c328447e37f2d1f13cca0f69dfd69b8de37046f2e79c6ead719",
+    "ca8551dd1cd7dec09d67c2bce423f9c4b62f172cdeed7c81c2d151928bb660b6",
+    "e259f69bc7db22ce6781dba818e346a0611040df773bbe705c2088c890b13a37",
+    "a62b5bf1b20e91d7648e45d2c3542e6aaeb6ac0f0e69e29f5bdecdd0f3607ca1",
+    "5a6d10fac21cd68a6e0553e6ac0f6c7fdcf16bf7655be1bff0a0806ce68569ff",
+    "8113468917d10e1ae21263f24c532f48aa3e85e880c1b4370eb56f9d29acbe48",
+    "fef48a25ba04ff50bba308e0b3b315a3c8df40c7830a48a10c5898338cf042e5",
+    "4871a782adac7a43aac9e8cbc82217a72adb54fe12a280227b79710cae5fedcb",
+    "2fa4c90098dfb7aa9215e65f39bdc825e32c6a261072f2c7a80d7eb2c0f8cf54",
+    "50a1e7cf7280ba776acda8c7376e9aaa5e32ab39bb4053ecba1872a704ff4c09",
+    "d1cc908bced4f60779d3e6c43b56f4accf42a6f08dceb2d98b0d9440b69fdf6e",
+    "35a0b058d61db9e2ca38fecea29dd63beb3ecf22ff1a31629a70d9c3a1201731",
+    "c05a3484e6787429f9264b946650d406a0cf87c99973e05b146e1cc97a685025",
+    "1d52fec9af88264ba70aa28774a374d3aa3a4030a53bf1eeaa60c190c666a457",
+    "811817a69c243c47d3a56bc6ac4c7e51241e32ef6cc84e16591f0b14e18fd7d5",
+    "5a7398c2199bcf326c01ca2d8e6a5367063f2fcdd4be389c536c5c3e5fed2e5c",
+    "4a95c9bb71478eca4ab9e489ebd4edcf8e166c76e179dbabae58544d02098561"
+  ],
+  "failed": [],
+  "assessments": {
+    "d-c-http2616-0-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / issuer = RFC-Editor. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-1-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / designation = RFC. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-2-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / edition = 2616. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-3-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / kind = edition. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-4-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / label = RFC 2616. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-5-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / locator = https://www.rfc-editor.org/rfc/rfc2616.txt. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http2616-6-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / boundary = Publication header and Abstract. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http2616-7-http2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http2616 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http2616-8-hist2616": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / published = 1999-06-01. hist2616 at Document history / 1999-06-01 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 1999. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http2616-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / classification = Draft Standard. httpindex at 2616 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http2616-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 2616 / alias = 10.17487/RFC2616. httpindex at 2616 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http3864-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / classification = Best Current Practice. httpindex at 3864 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http3864-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / alias = 10.17487/RFC3864. httpindex at 3864 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7230-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / classification = Proposed Standard. httpindex at 7230 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7230-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / alias = 10.17487/RFC7230. httpindex at 7230 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7230-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7230 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document."
+    },
+    "d-c-http7231-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / classification = Proposed Standard. httpindex at 7231 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7231-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / alias = 10.17487/RFC7231. httpindex at 7231 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7231-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7231 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document."
+    },
+    "d-c-http7232-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / classification = Proposed Standard. httpindex at 7232 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7232-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / alias = 10.17487/RFC7232. httpindex at 7232 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7232-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7232 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document."
+    },
+    "d-c-http7233-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / classification = Proposed Standard. httpindex at 7233 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7233-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / alias = 10.17487/RFC7233. httpindex at 7233 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7233-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7233 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document."
+    },
+    "d-c-http7234-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / classification = Proposed Standard. httpindex at 7234 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7234-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / alias = 10.17487/RFC7234. httpindex at 7234 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7234-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7234 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document."
+    },
+    "d-c-http7235-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / classification = Proposed Standard. httpindex at 7235 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http7235-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / alias = 10.17487/RFC7235. httpindex at 7235 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http7235-13-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / replaces = RFC 2616 (3aa07231e6f94f4591cc0152ec7f1e31). httpindex at 7235 Obsoletes RFC2616, jointly with other five documents matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Read the reverse obsolescence list and test sole replacement against section 1 of RFC 7230.",
+      "result": "All six jointly supersede RFC 2616. This edge records one participating document. The unrelated RFC 2617 treatment differs across header and catalog and is excluded."
+    },
+    "d-c-http8615-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / classification = Proposed Standard. httpindex at 8615 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http8615-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / alias = 10.17487/RFC8615. httpindex at 8615 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9110-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / classification = Internet Standard. httpindex at 9110 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http9110-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / alias = 10.17487/RFC9110. httpindex at 9110 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9110-11-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / alias = STD 97. httpindex at 9110 Also STD matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9111-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / classification = Internet Standard. httpindex at 9111 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http9111-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / alias = 10.17487/RFC9111. httpindex at 9111 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9111-11-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / alias = STD 98. httpindex at 9111 Also STD matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9112-9-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / classification = Internet Standard. httpindex at 9112 Status field in captured catalog. No historical promotion date inferred. matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare captured status with category and later obsolescence markers.",
+      "result": "Catalog classification is distinct from the original track and carries no promotion date or current validity inference."
+    },
+    "d-c-http9112-10-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / alias = 10.17487/RFC9112. httpindex at 9112 DOI matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http9112-11-httpindex": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / alias = STD 99. httpindex at 9112 Also STD matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Check the identifier in this numbered row against neighboring rows and the document number.",
+      "result": "The alternate identifier belongs to this row. STD associations are scoped to the captured catalog."
+    },
+    "d-c-http3864-0-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / issuer = RFC-Editor. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-1-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / designation = RFC. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-2-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / edition = 3864. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-3-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / kind = edition. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-4-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / label = RFC 3864. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-5-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / locator = https://www.rfc-editor.org/rfc/rfc3864.txt. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http3864-6-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / boundary = Publication header and Abstract. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http3864-7-http3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http3864 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http3864-8-hist3864": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 3864 / published = 2004-09-17. hist3864 at Document history / 2004-09-17 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches September 2004. The September 24 queue transition follows September 17 publication."
+    },
+    "d-c-http7230-0-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / issuer = RFC-Editor. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-1-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / designation = RFC. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-2-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / edition = 7230. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-3-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / kind = edition. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-4-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / label = RFC 7230. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-5-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / locator = https://www.rfc-editor.org/rfc/rfc7230.txt. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7230-6-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / boundary = Publication header and Abstract. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7230-7-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7230 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7230-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / part = 1. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 1 is Message Syntax and Routing in this HTTP/1.1 series only."
+    },
+    "d-c-http7230-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 1 is Message Syntax and Routing in this HTTP/1.1 series only."
+    },
+    "d-c-http7231-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / part = 2. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 2 is Semantics and Content in this HTTP/1.1 series only."
+    },
+    "d-c-http7231-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 2 is Semantics and Content in this HTTP/1.1 series only."
+    },
+    "d-c-http7232-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / part = 3. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 3 is Conditional Requests in this HTTP/1.1 series only."
+    },
+    "d-c-http7232-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 3 is Conditional Requests in this HTTP/1.1 series only."
+    },
+    "d-c-http7233-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / part = 4. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 4 is Range Requests in this HTTP/1.1 series only."
+    },
+    "d-c-http7233-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 4 is Range Requests in this HTTP/1.1 series only."
+    },
+    "d-c-http7234-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / part = 5. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 5 is Caching in this HTTP/1.1 series only."
+    },
+    "d-c-http7234-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 5 is Caching in this HTTP/1.1 series only."
+    },
+    "d-c-http7235-11-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / part = 6. http7230 at Section 1 / numbered position in the HTTP/1.1 series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 6 is Authentication in this HTTP/1.1 series only."
+    },
+    "d-c-http7235-12-http7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / family = HTTP/1.1. http7230 at Section 1 / six-document series matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the six ordered section 1 entries with individual titles including the self reference.",
+      "result": "Position 6 is Authentication in this HTTP/1.1 series only."
+    },
+    "d-c-http7230-8-hist7230": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7230 / published = 2014-06-06. hist7230 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http7231-0-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / issuer = RFC-Editor. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-1-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / designation = RFC. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-2-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / edition = 7231. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-3-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / kind = edition. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-4-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / label = RFC 7231. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-5-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / locator = https://www.rfc-editor.org/rfc/rfc7231.txt. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7231-6-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / boundary = Publication header and Abstract. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7231-7-http7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7231 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7231-8-hist7231": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7231 / published = 2014-06-06. hist7231 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http7232-0-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / issuer = RFC-Editor. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-1-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / designation = RFC. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-2-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / edition = 7232. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-3-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / kind = edition. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-4-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / label = RFC 7232. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-5-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / locator = https://www.rfc-editor.org/rfc/rfc7232.txt. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7232-6-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / boundary = Publication header and Abstract. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7232-7-http7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7232 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7232-8-hist7232": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7232 / published = 2014-06-06. hist7232 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http7233-0-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / issuer = RFC-Editor. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-1-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / designation = RFC. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-2-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / edition = 7233. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-3-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / kind = edition. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-4-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / label = RFC 7233. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-5-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / locator = https://www.rfc-editor.org/rfc/rfc7233.txt. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7233-6-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / boundary = Publication header and Abstract. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7233-7-http7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7233 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7233-8-hist7233": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7233 / published = 2014-06-06. hist7233 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http7234-0-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / issuer = RFC-Editor. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-1-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / designation = RFC. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-2-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / edition = 7234. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-3-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / kind = edition. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-4-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / label = RFC 7234. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-5-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / locator = https://www.rfc-editor.org/rfc/rfc7234.txt. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7234-6-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / boundary = Publication header and Abstract. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7234-7-http7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7234 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7234-8-hist7234": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7234 / published = 2014-06-06. hist7234 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http7235-0-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / issuer = RFC-Editor. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-1-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / designation = RFC. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-2-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / edition = 7235. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-3-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / kind = edition. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-4-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / label = RFC 7235. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-5-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / locator = https://www.rfc-editor.org/rfc/rfc7235.txt. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http7235-6-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / boundary = Publication header and Abstract. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7235-7-http7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http7235 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http7235-8-hist7235": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 7235 / published = 2014-06-06. hist7235 at Document history / 2014-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2014. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http8615-0-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / issuer = RFC-Editor. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-1-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / designation = RFC. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-2-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / edition = 8615. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-3-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / kind = edition. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-4-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / label = RFC 8615. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-5-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / locator = https://www.rfc-editor.org/rfc/rfc8615.txt. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http8615-6-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / boundary = Publication header and Abstract. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http8615-7-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http8615 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http8615-11-http8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / updates = RFC 7230 (cef3bab7e0d14bb39981abe75ed5ef0f). http8615 at Updates header matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7230 remains an update target, distinct from obsoleted documents."
+    },
+    "d-c-http8615-8-hist8615": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 8615 / published = 2019-05-20. hist8615 at Document history / 2019-05-20 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches May 2019. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http9110-0-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / issuer = RFC-Editor. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-1-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / designation = RFC. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-2-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / edition = 9110. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-3-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / kind = edition. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-4-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / label = RFC 9110. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-5-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / locator = https://www.rfc-editor.org/rfc/rfc9110.txt. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9110-6-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / boundary = Publication header and Abstract. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9110-7-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http9110 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9110-12-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / partially-replaces = RFC 7230 (cef3bab7e0d14bb39981abe75ed5ef0f). http9110 at Section 1, Table 1 footnote / semantics independent of HTTP/1.1 messaging and connection management matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Test whole replacement against RFC 9110 table 1 footnote, RFC 9112 introduction, both abstracts and the RFC 7230 register.",
+      "result": "Both formal links exist. The subject split assigns messaging syntax and connection management to 9112 and independent material to 9110. This is a subject label without clause mapping."
+    },
+    "d-c-http9110-13-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / partition = semantics independent of HTTP/1.1 messaging and connection management. http9110 at Section 1, Table 1 footnote matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Test whole replacement against RFC 9110 table 1 footnote, RFC 9112 introduction, both abstracts and the RFC 7230 register.",
+      "result": "Both formal links exist. The subject split assigns messaging syntax and connection management to 9112 and independent material to 9110. This is a subject label without clause mapping."
+    },
+    "d-c-http9110-14-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / updates = RFC 3864 (6f2eb77bca164a19b4aaa6f6d13e616c). http9110 at Abstract / updates RFC 3864 matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 3864 remains an update target, distinct from obsoleted documents."
+    },
+    "d-c-http9110-15-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / replaces = RFC 7231 (d33c2a93500747268c47568a5327ee09). http9110 at Abstract / obsoletes list matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7231 is listed for obsolescence without the portions qualifier attached to RFC 7230."
+    },
+    "d-c-http9110-16-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / replaces = RFC 7232 (76313ac735904c909ac045dda24c764d). http9110 at Abstract / obsoletes list matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7232 is listed for obsolescence without the portions qualifier attached to RFC 7230."
+    },
+    "d-c-http9110-17-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / replaces = RFC 7233 (35e06b0ccb054f8ba5f1c256b7f66a55). http9110 at Abstract / obsoletes list matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7233 is listed for obsolescence without the portions qualifier attached to RFC 7230."
+    },
+    "d-c-http9110-18-http9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / replaces = RFC 7235 (14570beffa004476840d3fc459c8bec6). http9110 at Abstract / obsoletes list matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7235 is listed for obsolescence without the portions qualifier attached to RFC 7230."
+    },
+    "d-c-http9110-8-hist9110": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9110 / published = 2022-06-06. hist9110 at Document history / 2022-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2022. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http9111-0-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / issuer = RFC-Editor. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-1-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / designation = RFC. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-2-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / edition = 9111. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-3-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / kind = edition. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-4-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / label = RFC 9111. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-5-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / locator = https://www.rfc-editor.org/rfc/rfc9111.txt. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9111-6-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / boundary = Publication header and Abstract. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9111-7-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http9111 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9111-12-http9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / replaces = RFC 7234 (c241da481faf4bf196b98567a18b59ac). http9111 at Obsoletes header matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Contrast updates and obsoletes in the issuer header, abstract and both catalog directions.",
+      "result": "RFC 7234 is listed for obsolescence without the portions qualifier attached to RFC 7230."
+    },
+    "d-c-http9111-8-hist9111": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9111 / published = 2022-06-06. hist9111 at Document history / 2022-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2022. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-http9112-0-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / issuer = RFC-Editor. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-1-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / designation = RFC. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-2-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / edition = 9112. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-3-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / kind = edition. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-4-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / label = RFC 9112. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-5-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / locator = https://www.rfc-editor.org/rfc/rfc9112.txt. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the numbered header, RFC Editor endpoint and matching catalog row against other HTTP editions and author names.",
+      "result": "The RFC number pins a published edition. RFC Editor identifies the publishing series authority, separate from technical authorship or IETF approval."
+    },
+    "d-c-http9112-6-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / boundary = Publication header and Abstract. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9112-7-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / rights = Metadata only. Source text excluded. No reuse permission inferred.. http9112 at Publication header and Abstract matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-http9112-12-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / partially-replaces = RFC 7230 (cef3bab7e0d14bb39981abe75ed5ef0f). http9112 at Section 1, before 1.1 / HTTP/1.1 messaging and connection management matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Test whole replacement against RFC 9110 table 1 footnote, RFC 9112 introduction, both abstracts and the RFC 7230 register.",
+      "result": "Both formal links exist. The subject split assigns messaging syntax and connection management to 9112 and independent material to 9110. This is a subject label without clause mapping."
+    },
+    "d-c-http9112-13-http9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / partition = HTTP/1.1 messaging and connection management. http9112 at Section 1, before 1.1 matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Test whole replacement against RFC 9110 table 1 footnote, RFC 9112 introduction, both abstracts and the RFC 7230 register.",
+      "result": "Both formal links exist. The subject split assigns messaging syntax and connection management to 9112 and independent material to 9110. This is a subject label without clause mapping."
+    },
+    "d-c-http9112-8-hist9112": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "RFC 9112 / published = 2022-06-06. hist9112 at Document history / 2022-06-06 / RFC published matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Separate the system publication event from tracker edits and compare the RFC month.",
+      "result": "Exactly one event matches June 2022. The day is the tracker event, without a time-of-day claim."
+    },
+    "d-c-process19-0-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / issuer = W3C. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-1-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / designation = Process. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-2-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / edition = 2019-03-01. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-3-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / kind = edition. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-4-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / label = W3C Process 2019-03-01. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-5-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / locator = https://www.w3.org/2019/Process-20190301/. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process19-6-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / boundary = Dated title and version block. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process19-7-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / rights = Metadata only. Source text excluded. No reuse permission inferred.. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process19-8-process19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / published = 2019-03-01. process19 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare dated version block with the issuer notice and previous version list.",
+      "result": "The version and public announcement dates agree. The current version pointer is separate."
+    },
+    "d-c-process19-9-notice19": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2019-03-01 / effective = 2019-03-01. notice19 at Published date and opening sentence, effective that day matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Resolve today against the notice date and check whether the action concerns the Process itself or a different policy.",
+      "result": "The named Process takes effect on the notice day. Later supersession does not erase that event."
+    },
+    "d-c-process20-0-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / issuer = W3C. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-1-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / designation = Process. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-2-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / edition = 2020-09-15. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-3-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / kind = edition. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-4-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / label = W3C Process 2020-09-15. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-5-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / locator = https://www.w3.org/2020/Process-20200915/. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process20-6-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / boundary = Dated title and version block. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process20-7-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / rights = Metadata only. Source text excluded. No reuse permission inferred.. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process20-8-process20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / published = 2020-09-15. process20 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare dated version block with the issuer notice and previous version list.",
+      "result": "The version and public announcement dates agree. The current version pointer is separate."
+    },
+    "d-c-process20-9-notice20": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2020-09-15 / effective = 2020-09-15. notice20 at Published date and opening sentence, effective that day matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Resolve today against the notice date and check whether the action concerns the Process itself or a different policy.",
+      "result": "The named Process takes effect on the notice day. Later supersession does not erase that event. The 2020 notice also covers the Patent Policy."
+    },
+    "d-c-process21-0-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / issuer = W3C. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-1-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / designation = Process. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-2-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / edition = 2021-11-02. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-3-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / kind = edition. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-4-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / label = W3C Process 2021-11-02. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-5-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / locator = https://www.w3.org/2021/Process-20211102/. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare This version with latest, draft and previous pointers and the supersession banner.",
+      "result": "The dated W3C Process identifies a historical edition. The normalized label does not claim current force."
+    },
+    "d-c-process21-6-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / boundary = Dated title and version block. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process21-7-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / rights = Metadata only. Source text excluded. No reuse permission inferred.. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare the inspected passage and local preservation terms with any implied grant.",
+      "result": "The bounded metadata use is local. No license or completeness assertion follows."
+    },
+    "d-c-process21-8-process21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / published = 2021-11-02. process21 at Dated title and version block matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Compare dated version block with the issuer notice and previous version list.",
+      "result": "The version and public announcement dates agree. The current version pointer is separate."
+    },
+    "d-c-process21-9-notice21": {
+      "outcome": "supports",
+      "checks": {
+        "authenticity": true,
+        "integrity": true,
+        "relevance": true,
+        "interpretation": true,
+        "applicability": true,
+        "contradiction": true
+      },
+      "reasoning": "W3C Process 2021-11-02 / effective = 2021-11-02. notice21 at Published date and opening sentence, effective that day matches the reconstructed descriptive field for this edition and capture.",
+      "method": "Resolve today against the notice date and check whether the action concerns the Process itself or a different policy.",
+      "result": "The named Process takes effect on the notice day. Later supersession does not erase that event."
+    }
+  },
+  "limits": "Reopened preserved issuer material under recorded acquisition provenance. No live refresh, independent corroboration or legal, protocol or licensing determination. RFC dates are tracker publication events. Effective dates report explicit W3C statements only. Catalog status and aliases are snapshot metadata. Partitions summarize subjects, not clauses. RFC 7235 header versus catalog treatment of RFC 2617 is outside these edges. Later RFC 9931 update to 9112 does not change the historical split. No completeness or release determination."
+}
