@@ -6,17 +6,28 @@ import json
 from commons_engine import Engine, parse
 
 
+def verified_on(reader, base, as_of):
+    """Count only eligible IDs on a valid date. Labels require prior resolution."""
+    result = reader.run("verified-on", base=base, day=date.fromisoformat(as_of).toordinal())
+    rows = result["value"]
+    if not rows["matched"] and not rows["excluded"]:
+        raise ValueError("Expected an exact ID targeted by selected reports")
+    return result
+
+
 def inspect(reader, files, issuer, designation, edition, as_of, part="", published=""):
     result = reader.run("resolve", issuer=issuer, designation=designation,
                         edition=edition, part=part, published=published)
     found = result["value"]
     if len(found["matched"]) != 1 or found["unresolved"]:
-        return {"candidates": found, "status": result["status"]}
+        return {"candidates": found, "status": result["status"], "resolution": result}
     key = found["matched"][0]
     options = dict(id=key, day=date.fromisoformat(as_of).toordinal())
     status = reader.run("status", **options)
     effect = reader.run("effective", **options)
-    reports = reader.run("verified-on", base=key, day=options["day"])["value"]
+    report = reader.run("verified-on", base=key, day=options["day"])
+    reports = report["value"]
+    eligible = bool(reports["matched"] or reports["excluded"])
     current = reader.run("assemble", id=key)["value"]
     catalog = parse(files["catalog.json"])["entities"]
     claims = {row["claim"]["id"]: row for row in parse(files["claims.json"])}
@@ -36,7 +47,8 @@ def inspect(reader, files, issuer, designation, edition, as_of, part="", publish
                                   sha256=source["captured_sha256"], relation=dep["relation"]))
         evidence[name] = dict(revision=binding["revision"], citations=citations)
 
-    for subject in {key, *current, *reports["matched"], *reports["unresolved"]}:
+    related = reports["matched"] + reports["unresolved"] if eligible else []
+    for subject in {key, *current, *related}:
         for entries in catalog[subject].values():
             for item in entries:
                 collect(item["binding"])
@@ -46,7 +58,10 @@ def inspect(reader, files, issuer, designation, edition, as_of, part="", publish
                 collect(dict(id=name, revision=int(item["revision"])))
     return dict(id=key, as_of=as_of, status=status["value"], qualification=status["status"],
                 effective=effect["value"], current_inspection_set=[key, *current],
-                verified_then=reports["matched"], undated_or_disputed=reports["unresolved"],
+                resolution=result, report_status=report["status"],
+                report_scope="selected-target" if eligible else "outside-report-inventory",
+                verified_then=reports["matched"] if eligible else None,
+                undated_or_disputed=reports["unresolved"] if eligible else None,
                 evidence=evidence, identity=status["identity"])
 
 

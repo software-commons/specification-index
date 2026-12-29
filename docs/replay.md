@@ -24,7 +24,7 @@ python -B -m tools.production ../second
 diff -r ../first ../second
 diff -r ../first knowledge
 python -I -B ../standard/tools/qualification/knowledge.py knowledge knowledge/cases.json --index . --report-sha256 9483471e7e314f09f9633da13e297f2e2576ef664e35ff8be1d513e2f2e57d84
-python -I -B examples/offline.py knowledge --sha256 26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c
+python -I -B examples/offline.py knowledge --sha256 afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497
 ```
 
 The pinned SCES builder can regenerate missing candidate artifacts using --write-build in an

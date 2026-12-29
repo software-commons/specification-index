@@ -61,4 +61,21 @@ class Decisions(unittest.TestCase):
         reviewed = json.loads((folder / "proof.json").read_bytes())["artifacts"]
         actual = {p.relative_to(ROOT).as_posix(): fingerprint(p)
                   for p in (ROOT / "knowledge").rglob("*") if p.is_file()}
-        self.assertEqual(actual, reviewed)
+        changed = {"knowledge/knowledge.json", "knowledge/cases.json", "knowledge/method.md"}
+        self.assertEqual(set(actual), set(reviewed))
+        self.assertEqual({k for k in actual if actual[k] != reviewed[k]}, changed)
+        self.assertEqual(actual, json.loads((RESEARCH / "citation-artifacts.json").read_bytes()))
+
+    def test_citation_review(self):
+        folder = RESEARCH / "citation"
+        decision = folder / "decision.json"
+        self.assertEqual(fingerprint(decision),
+                         "c194966fd21aec73743bab5ec55f4773c62520c7cd2b1850becca56c4501da01")
+        record = json.loads(decision.read_bytes())
+        client = (ROOT / "examples/offline.py").read_text(encoding="utf8")
+        self.assertEqual(sha256(client.replace("\n", "\r\n").encode()).hexdigest(), record["offline"])
+        self.assertEqual(fingerprint(ROOT / "knowledge/knowledge.json"), record["knowledge"])
+        for name in ("inspection.jsonl", "bindings.json", "reports.json", "oracle.json"):
+            self.assertEqual(fingerprint(folder / name), record["evidence"][name])
+        for name in ("scope.json",):
+            self.assertEqual(fingerprint(folder / name), record["files"][name])

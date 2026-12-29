@@ -1,6 +1,6 @@
 # Operation review brief SI-1
 
-Scope covers specification-index 1.0.0, schema and rules 1.0.0, reader 1.1.1.
+Scope covers specification-index 1.0.0, projection schema 1.1.0 and rules 1.0.1, reader 1.1.1.
 Source commit 7a697e37f293e25e64be7b520ac27afe9692add5. Use the SCES and SCIRS pins in AGENTS.md.
 See method.md for input conventions and exclusions. The offline catalog retains all
 scope dimensions. Rules and explanations are local method, identified as policy.

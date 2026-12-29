@@ -51,8 +51,8 @@ jobs:
           python -B -m tools.production "$RUNNER_TEMP/second"
           diff -r knowledge "$RUNNER_TEMP/first"
           diff -r "$RUNNER_TEMP/first" "$RUNNER_TEMP/second"
-          python -I -B examples/offline.py knowledge --sha256 26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c > "$RUNNER_TEMP/consumers.json"
+          python -I -B examples/offline.py knowledge --sha256 afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497 > "$RUNNER_TEMP/consumers.json"
       - name: Isolated withdrawal and replay drill
         run: python -B -m tools.drill standard/tools/qualification/knowledge.py
       - name: Replay independent operation probes
-        run: python -I -B research/acceptance/transfer/probe.py
+        run: python -I -B tools/replay_probes.py

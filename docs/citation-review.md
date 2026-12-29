@@ -30,3 +30,15 @@ Retain all claim revisions and the SI-1 selection, method scope and reader. Revi
 the presence projection, target membership, rules, explanations and offline
 client independently. Recheck all other operations for regression. No issuer
 status, coverage expansion, certification or legal effect follows.
+
+## Successor evidence
+
+See [scientific decision](../research/citation/decision.json), its inspection
+receipts and the [nine hashes](../research/citation-artifacts.json).
+The reviewer used a Windows checkout. Reconstruct the reviewed client bytes
+from the Git blob with CRLF. Tests check that transformation. The full
+independent calculation and private custody scripts remain with the review run.
+Only cases, method and knowledge.json change in the package. The old proof is
+retained. Replay its oracle against the successor with tools/replay_probes.py.
+No live authorization transfers. The distribution decision for original code
+and data remains with the owner under TERMS.md.
