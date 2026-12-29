@@ -4,7 +4,7 @@ Specification Index is intended to identify an authoritative document independen
 
 ## Development status
 
-The offline implementation currently uses six synthetic records only. There is no qualified dataset, independent approval, license grant or release. The [research plan](research/plan.md) defines the next phase after protected adoption.
+The offline implementation currently uses six synthetic records only. There is no qualified dataset, independent approval, license grant or release. The [research plan](research/plan.md) defines the next phase under protected adoption.
 
 ## Purpose
 
@@ -120,9 +120,9 @@ boundaries, and dated registry/coverage/current.json and snapshots. Keep
 evidence under sces and domain schemas under schemas/domain. The fixture schema
 cannot establish production eligibility.
 
-The main ruleset requires an independent approving review and strict GitHub
+The main ruleset requires a PR, resolved threads and strict GitHub
 Actions checks for Evidence / SCES validation and Specification validation.
-Adoption awaits reviewed integration. The bootstrap guard blocks production
+The owner authorized zero GitHub approvals and no last-push approval. Force pushes and deletion are blocked with no bypass actors. Independent Codex technical and scientific reviews remain mandatory. The bootstrap guard blocks production
 selection until protected interpretation qualification is installed. Preserve
 both checks when adding the report-bound knowledge caller. No publication
 authority follows from CI or from fixture results.
