@@ -1,3 +1,4 @@
 sces/** -text
 knowledge/** -text
 research/preflight/** -text
+research/*.json -text
