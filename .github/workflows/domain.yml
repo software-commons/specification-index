@@ -52,3 +52,5 @@ jobs:
           diff -r knowledge "$RUNNER_TEMP/first"
           diff -r "$RUNNER_TEMP/first" "$RUNNER_TEMP/second"
           python -I -B examples/offline.py knowledge --sha256 26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c > "$RUNNER_TEMP/consumers.json"
+      - name: Isolated withdrawal and replay drill
+        run: python -B -m tools.drill standard/tools/qualification/knowledge.py

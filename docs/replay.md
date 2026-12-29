@@ -33,6 +33,8 @@ The report hash is the raw digest, not the approval of an authority.
 
 ## Correction drill
 
+Run `python -B -m tools.drill ../standard/tools/qualification/knowledge.py` to exercise the advisory gate and expired mock trust on temporary copies.
+
 Use tools/impact.py with a selected claim ID. It identifies dependent identities, links,
 case and rule scope, and bound files conservatively. An edition change can alter even an
 unmatched filter result. Revoke current trust for the entire affected digest externally.

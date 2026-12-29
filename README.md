@@ -143,7 +143,7 @@ evidence under sces and domain schemas under schemas/domain. The fixture schema
 cannot establish production eligibility.
 
 The main ruleset requires a PR, resolved threads and strict GitHub
-Actions checks for Evidence / SCES validation and Specification validation.
+Actions checks for Evidence / SCES validation, Specification validation and qualification / Knowledge conformance.
 The owner authorized zero GitHub approvals and no last-push approval. Force pushes and deletion are blocked with no bypass actors. Independent Codex technical and scientific reviews remain mandatory. The report-bound interpretation workflow also checks the production candidate. No check authorizes publication.
 
 ### Documentary claim bindings
