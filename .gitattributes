@@ -1,1 +1,5 @@
 sces/** -text
+knowledge/** -text
+research/preflight/** -text
+research/*.json -text
+research/acceptance/** -text

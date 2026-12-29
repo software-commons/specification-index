@@ -1,0 +1,26 @@
+# SI-1 operation review
+
+Revise before qualification. Codex GPT-6 execution 01a2c072-d5db-7ff0-bc96-7a66a531823e/root/operation_review. 2026-12-29, timed inspection from 06:49:55 UTC, probes completed 06:52:31 UTC. This is a preflight technical judgment only. No release approval. Rerun after changes and on the frozen protected candidate.
+
+I reopened all 60 staged source captures, checking each locator and SHA-256 against the corresponding raw retrieval. The retained 60 receipts reflect private reads and reuse original locations. An initial console encoding failure after h5 and duplicate-body locator collision at hcr required resuming the reads by locator plus digest. W3C URLs with identical WHATWG bytes supply no independent corroboration. I checked selected title pages, dates, official histories and errata status sections, then froze expected.txt before viewing cases and preflight. This does not certify each individual SCES binding. Publication, qualification, source authenticity beyond the stored provenance, current trust withdrawal, protected CI, cycle checks and historical replay are ungraded here.
+
+Inputs in work were cases.json eec93e51d7e8b68533000a090172e6f1f78c5aa16a754efe9e031f688885cac6 and preflight.json 66dd8172422de68a30a0d2ddc7d53924161409f5e7fea96cd41c996b1aee8b40. Engine 1.1.1. Run operations/check.py from work on copies to avoid replacing original outputs. All 57 supplied value/status oracles replayed. All 57 retained value/status/unknown/explanation on record reversal. All 141 supplementary probes matched the bounded predictions, including 59 missing effective dates and 59 empty partial-replacement lists. The probes test behavior, including limits. They do not establish positive evidence for those capabilities. The result records retain actual traces and explanations.
+
+## Disputed coverage
+
+Use zero-based original case indices. Drop effective 13–16 and partially-replaces 53–56 from the advertised rules until supported. Preserve an explicit unsupported operation reason and retain unknown data. No entity supplies a positive, no working branch for not-yet-effective has been demonstrated. Case 14 is an invalid day. Case 16 has no effective date conflict. Do not manufacture one. Same with the four empty partial lists.
+
+Treat 30, 38, 42, 46 and 50 as additional positives. For true negative controls use replaces on XML first, successors on XML fifth, targets on XML fifth, reports on RFC 7158 and incorporates on XML first. For updates use the old53 prior draft as reverse-direction negative. Explain these as empty selected relations only. Use 3 as a date-precision mismatch, and STD 90 with edition 7159 as the direct contradictory input. Case 7 combines compatible descriptions, not opposed statuses. Case 11 is missing history. Case 20 is unsupported purpose. Case 24 is a positive with mixed report outcomes. Case 28 is missing publication. Cases 32, 36, 40, 44, 48 and 52 alone do not demonstrate conflict handling. For conflicts use documented reasoning about contrary source or input hypotheses, not arbitrary empty queries. RFC 7158 printed 2013 vs 2014 corrected publication and disputed replacement of 4627 are real contrary evidence. EID 8437 targets 7159 despite rejection, so reports includes it while assemble excludes it. Compare HTML 5.3 Note to the retired draft in each direction. Explain the Note previous-version link as a documentary transition only, with no amendment inferred. If a required class lacks support, withhold that qualification.
+
+## Scope and counterexamples
+
+The expiry field of draft04 and in-place XML changes do not enter status. Describe it as last recorded status or replacement, not last documentary action. Correct the explanation or expose the omitted events with distinct date semantics. No query for historical assembly exists. In 2025 EID 5210 was reported. Its 2026 verification enters current assembly only. A later reversal would still be included by any historical Verified test. Use last decisive status with explicit tie handling and suppress disputed inclusions. Distinguish the XML register from a validated individual correction. Verification tests edition equality for an already selected ID. XML 5 and XML register 5 both return true for the same edition input. Name the narrower premise and retain the supplied ID, issuer and designation in the workflow.
+
+Resolving STD 90 with part 1 leaves only RFC 8259 unresolved, but unknown lists 59 fields from unrelated records. Short-circuit optional part after prior matches. WHATWG HTML with publication 2020-01-29 matches the draft and leaves both endpoint witnesses unresolved. Preserve that distinction. Add missing input, expired evidence, incompatible version and cyclic graph controls separately. Compare branch traces against the exact revisions and ensure method.md exists and is bound before release.
+
+## Digests
+
+- expected.txt 6c001b600c1b732df8e96d4cc710abc6d75b9ee654f3bc8a3746c5b6c0ba6f65
+- receipts.jsonl 01426873f8baeee26e58a57f89574a060e1cbba715f8b390ed2607e60a428305
+- probes.json ef7d2304893eee7f97f8ab54733e90d27e9f15bcaedde6309381e582742aee6d
+- replay.json 41cc184608b62ea41178c4cd7f8040c0b82ce99800683ae0bce29f78b116a804

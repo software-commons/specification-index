@@ -8,9 +8,9 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = Draft202012Validator(parse((ROOT / "schemas/domain/entity.json").read_bytes()))
 GROUPS = {
-    "identity": "kind label alias designation part edition family language revision",
-    "authority": "issuer co-publisher committee series",
-    "status": "status issued published effective corrected replaced withdrawn",
+    "identity": "kind label alias designation part edition family language revision classification partition",
+    "authority": "issuer co-publisher endorsing-body committee series",
+    "status": "status issued published effective corrected replaced withdrawn expiry committed reported",
     "availability": "locator archive rights access inspected boundary",
     "lineage": "updates replaces partially-replaces",
     "supplement": "targets incorporates",
