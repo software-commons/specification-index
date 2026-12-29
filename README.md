@@ -165,3 +165,5 @@ It preserves conditions and limitations. Omitted fields carry no assertion
 of absence. Conflicts and non-affirmative findings stay in the evidence
 registry for separate treatment. See tests/test_registry.py for temporary
 test doubles exercising the field checks without claiming SCES validation.
+
+See the [independent review](docs/review.md) and [candidate terms](TERMS.md).

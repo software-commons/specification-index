@@ -1,0 +1,85 @@
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Note: switching to '5930c3e5baffc48df669e592ea1e0058d84ec00c'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+5930c3e5baffc48df669e592ea1e0058d84ec00c
+f446f402cc2a61a1ae1e124b754bdc8eef200643
+Python 3.12.16
+inventory and binding checks passed
+independent checks {"effective": 9, "successors": 3, "partially-replaces": 3, "updates": 2, "replaces": 5, "incorporates": 3, "resolve": 3, "targets": 21, "reports": 3, "assemble": 3, "verified-on": 83, "verify": 9, "compare": 1, "status": 1}
+artifact hashes {"knowledge/cases.json": "bd7714c466b0368bddbd64aa08a4ceb95587be84c213ea8a13ce1fe620221300", "knowledge/catalog.json": "d4631833f973a436aaebb7a52d0167cac9ba653a0d0ada6daa63963e8dbbd00e", "knowledge/claims.json": "bbb767767835b22606abb2300b1e60463d581c01a0b0e0d1c9009f895f31e217", "knowledge/coverage.json": "70f69cb5fdb016e39d3bb6de1a046538dc1018f770d663226548a6301b53fca4", "knowledge/entity.schema.json": "7056cd3b43f4414bdcbd769f7ed45e46e31e742efd5491f4ed0f05b1ce0414d5", "knowledge/knowledge.json": "26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c", "knowledge/method.md": "16fd5b5a04ce6e1633abcbc933165086b99e5146f961756b052ea61dcd253e90", "knowledge/selection/qualification.json": "9483471e7e314f09f9633da13e297f2e2576ef664e35ff8be1d513e2f2e57d84", "knowledge/sources.json": "9e6f26625b562273c2125c114c437f959b7ddcbf370a6899c3a544dcf133bdf4"}
+qualified v1-0-0 (875 selected claims)
+test_bad_input (test_fixture.TestFixture.test_bad_input) ... ok
+test_cases (test_fixture.TestFixture.test_cases) ... ok
+test_invalid_records (test_fixture.TestFixture.test_invalid_records) ... ok
+test_replay_and_extension (test_fixture.TestFixture.test_replay_and_extension) ... ok
+test_reproducible_read_only (test_fixture.TestFixture.test_reproducible_read_only) ... ok
+test_time (test_fixture.TestFixture.test_time) ... ok
+test_claim_bytes (test_registry.RegistryTests.test_claim_bytes) ... ok
+test_inverse_and_stability (test_registry.RegistryTests.test_inverse_and_stability) ... ok
+test_label_and_target (test_registry.RegistryTests.test_label_and_target) ... ok
+test_selection (test_registry.RegistryTests.test_selection) ... ok
+test_subject_substitution (test_registry.RegistryTests.test_subject_substitution) ... ok
+test_wrong_scope (test_registry.RegistryTests.test_wrong_scope) ... ok
+test_exact_bytes_and_version (test_release.ReleaseTests.test_exact_bytes_and_version) ... ok
+test_immutable_replay (test_release.ReleaseTests.test_immutable_replay) ... ok
+test_order_and_explanations (test_release.ReleaseTests.test_order_and_explanations) ... ok
+test_part_and_ambiguity (test_release.ReleaseTests.test_part_and_ambiguity) ... ok
+test_publication_not_effect (test_release.ReleaseTests.test_publication_not_effect) ... ok
+test_same_day_and_later_reversal (test_release.ReleaseTests.test_same_day_and_later_reversal) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.973s
+
+OK
+26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c
+26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c
+{
+  "candidate": {
+    "approval": null,
+    "contract": "software-commons/1.0",
+    "dataset": "specification-index",
+    "edition": "1.0.0",
+    "engine": "1.1.1",
+    "rules_edition": "1.0.0",
+    "rules_sha256": "41e48fba6096534dbd4a8bac0cdbe9fa648df6d8454aca057b372f207f330017",
+    "schema": "specification-index/document",
+    "schema_edition": "1.0.0",
+    "schema_sha256": "4d1df4d948ffbd57f313950fc077419f2a017cb9e293e77c4e4b945bdb560190",
+    "sha256": "26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c",
+    "source": "7a697e37f293e25e64be7b520ac27afe9692add5"
+  },
+  "cases": 62,
+  "cases_sha256": "bd7714c466b0368bddbd64aa08a4ceb95587be84c213ea8a13ce1fe620221300",
+  "interpreter": "1.1.1",
+  "published": false,
+  "report_sha256": "9483471e7e314f09f9633da13e297f2e2576ef664e35ff8be1d513e2f2e57d84",
+  "selected_bindings": 875
+}
+4ae16fcdd83a54718052e8d27453c49da03885c5db882627e432084e223a89ec  /tmp/demo.json
+bbb767767835b22606abb2300b1e60463d581c01a0b0e0d1c9009f895f31e217  sces/releases/v1-0-0/claims.json
+9483471e7e314f09f9633da13e297f2e2576ef664e35ff8be1d513e2f2e57d84  sces/releases/v1-0-0/qualification.json
+{"adjacent":["14570beffa004476840d3fc459c8bec6","35e06b0ccb054f8ba5f1c256b7f66a55","6f2eb77bca164a19b4aaa6f6d13e616c","76313ac735904c909ac045dda24c764d","cef3bab7e0d14bb39981abe75ed5ef0f","d33c2a93500747268c47568a5327ee09"],"cases":62,"claim":"c-http9110-12","direct":["f173726d1e5e4ed38e2ce986413eba61"],"invalidate":"26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c","inventory":["cases.json","catalog.json","claims.json","coverage.json","entity.schema.json","knowledge.json","method.md","selection/qualification.json","sources.json"],"recheck":["assemble","compare","effective","incorporates","partially-replaces","replaces","reports","resolve","status","successors","targets","updates","verified-on","verify"],"revision":1}
