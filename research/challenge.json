@@ -1,0 +1,4281 @@
+{
+  "boundaries": {
+    "HTML": [
+      "Opening exact living version unresolved. Commit archive outside scope. Closing latest observed dated draft July 2025. HTML references RFC7159 through July 2020 then RFC8259. XML alias cannot pin edition. Merged publication notices link same lineage. January 2019 unmerged #4304 excluded. January 2020 directory date June differs from January label. Three W3C dated links now resolve same bytes with #w3c-rec limitations, not proof of identical historical texts. July 2020 labelled July 20, merge July 21, actual public availability unresolved. Without W3C actions 2020 last labelled July 20. Issue 5652 about exclusion link and MOU governance do not independently establish publication.",
+      [
+        "html",
+        0,
+        3145,
+        "2388a714bc3c0d98828914557f0031b7511ecf2c07d2121bd026430719ed3b3b"
+      ],
+      [
+        "wp",
+        21883,
+        23594,
+        "a52a2dc6151a066deea118f93f462e2e4a4a8404032db2ba9ff23fb446c6a603"
+      ],
+      [
+        "prs",
+        149986,
+        150267,
+        "ac8cc54c877885497383bd95cc824a43909cfc85869b1433c9b4a20a6bbdecd2"
+      ],
+      [
+        "prs",
+        144377,
+        144658,
+        "4b3afea24151e14e6f86cda07d35b8f6c2fffe9be1ac1c9ec09e21091ee37e72"
+      ],
+      [
+        "wh",
+        18797,
+        19457,
+        "55b201b1bf806eb1335729c5deb782c19778130e5ce18ee572e52e833310cc6c"
+      ],
+      [
+        "h2020-01",
+        11589640,
+        11593187,
+        "8fa84c1f5d7aef8d3c1f91b18d4cd6ca3d8080a1cbdbc092fad3be07469ad071"
+      ],
+      [
+        "mou",
+        2471,
+        4935,
+        "eaf4e4e1c395a5c01bfde98b42c33736469d86f919c2e3234e6cdaeea6b1b6ee"
+      ]
+    ],
+    "JSON": [
+      "Opening candidate RFC7159 Proposed Standard. Closing candidate RFC8259 STD90. RFC7159 expressly obsoletes 4627 and 7158. Index does not repeat 7158 header relationship to 4627. 7158 March 2013 header conflicts with March 2014 index. Datatracker records publication 2014-03-02 and replacement due to publication error in August note. EID4264 corrects 7159 section 15.2 misleading references, use EIDs 607 and 3607 against 4627. RFC8259 cites 3915,4264,4336,4388 without proving incorporation of each. Date fields on individual notices control this challenge over generic API update_date. Post-window decisions stored separately by date in events.",
+      [
+        "rindex",
+        867151,
+        867354,
+        "6bdc3738b3b9754a52d838171def4421a4fb017913e17c0cf8a3849c7005b1fd"
+      ],
+      [
+        "rindex",
+        1390337,
+        1390537,
+        "2229a0a5d1b6a5b5b8919555a6f93d0da66765fa66d86068b0304b2b746dffee"
+      ],
+      [
+        "rindex",
+        1390537,
+        1390770,
+        "827f0e1d7bad5ac2d0d67da2d6a71b404a23a35829db5bf50c0be6de63f127db"
+      ],
+      [
+        "rindex",
+        1628660,
+        1628873,
+        "3660266575132b52b9b83ddceb1614691c184e221a5ead4999000e925d1295d6"
+      ],
+      [
+        "r7158",
+        6,
+        337,
+        "54410579bbd980c5ce11bbefb0773b2618905c6e99d08303d47ccee38ffc1113"
+      ],
+      [
+        "r7159",
+        6,
+        337,
+        "1e8988abc376858296bbd471d4b59bbfa1533ce3b6481d2f11dc13f564dcd80b"
+      ],
+      [
+        "d8",
+        29780,
+        30518,
+        "19c34d7366cfee5a6a77aac1db4f6e51897d595abd6ef3f08657d9dbe8756511"
+      ],
+      [
+        "e4264",
+        3879,
+        5827,
+        "eb4d7230f968231559b8c1b60ae510da455afcefdf823f191f027278cf5439f7"
+      ],
+      [
+        "r8259",
+        8328,
+        8642,
+        "10ed9b188715e91d0aafaf565e20f791e1c2a2577b3f151da6b9b9c82ec1a9ef"
+      ]
+    ],
+    "XML": [
+      "Opening and closing candidate XML 1.0 fifth edition, S01 and E01. No continuity inference. REC5 incorporates accumulated REC4 corrections including E09. REC4,3,2 point backward to each previous errata list. Core references original as superseded. W3C history omits four WD links listed by PR-xml-971208. First two named Part I Syntax. WD-xml-970807 negotiated ZIP, inspected explicit HTML. Chronological linked sequence follows history and headers. No new edition inferred from a rendering.",
+      [
+        "xh",
+        19034,
+        21465,
+        "1fd54a9aa5f5f3dd9019b27da5f41e4736892f3e27ae7edcf9c36892345caa77"
+      ],
+      [
+        "core",
+        5069,
+        5478,
+        "883f5a51a1b5bf5d1dcfae8a06733226f758d23fb7d5062443139f5c58fa4dd5"
+      ],
+      [
+        "xml",
+        2244,
+        8318,
+        "8a6c4bba2b31361904f3a3a5060cb80f1e2f28d1997e4ec7905d2f25e7288626"
+      ],
+      [
+        "x4",
+        2207,
+        8531,
+        "0c7f88ffd68bd162dc5e50cfcf0cfdf1d36f26ada8bfab211e2a3b70b8e4703a"
+      ],
+      [
+        "x3",
+        1731,
+        7820,
+        "ab349ba330add2d0bca58fb5dfbe897d387f69d18012425a14e76ac46e72277a"
+      ],
+      [
+        "x2",
+        1636,
+        5497,
+        "83055f9d8b94b8f93717f403ebac32aaa0aaa2aede80f2633626d6be2423ee72"
+      ],
+      [
+        "x1",
+        1251,
+        3593,
+        "f42e5561639b46ceb392e429b512578be500c70c4aa1601930d68ab92a6a1b93"
+      ],
+      [
+        "xp5",
+        0,
+        4000,
+        "60a6a0a04ba064c0a12b3c781a3f65258dae6aab3bb9abfd58f9ef97cecb675e"
+      ],
+      [
+        "xp4",
+        0,
+        4000,
+        "c1819a8cfe849b348e9f78197885062adbd6490acf62511061d6f11be71bbb61"
+      ],
+      [
+        "xp3",
+        0,
+        4000,
+        "b14e277b9b289ad58cfe9110a771d3d7c9c375e887002f3da622171d8d3d25c8"
+      ],
+      [
+        "xp2",
+        0,
+        4000,
+        "8dae476bff062aedf1d0b0889a93b4f368cba85fde5decd0971c0f131f6f825c"
+      ],
+      [
+        "xpr",
+        0,
+        4000,
+        "baa6fd104c7d58d7407893bee00ea0c5c650e3d4d9ea7f0edebfab1b7d3e8fc7"
+      ],
+      [
+        "x971117",
+        0,
+        4000,
+        "0812d96eac057e121f0cb3944078b9c7c17fa9d0c195f226dfd464b54da2df12"
+      ],
+      [
+        "xa",
+        0,
+        4000,
+        "8d17aecda34846d29ade27b2226d3b87fd903cfe72ea8e8d9c081b50b139aa85"
+      ],
+      [
+        "x970630",
+        0,
+        4000,
+        "990b9caafd43fb77d4b57d943695fe4529a89b0740e8c7909346f4fa601c738a"
+      ],
+      [
+        "x970331",
+        0,
+        4000,
+        "292a4fb45974f502b9cb55413ffc381213c2d30b02fd486084a2377d2001fee2"
+      ],
+      [
+        "xwd",
+        0,
+        4000,
+        "f93fdf15771e443bd9c0629e30eb18eed4e684fd66312dc3276896a4a8a671ca"
+      ],
+      [
+        "xe",
+        0,
+        8853,
+        "385dfaa3b3500c1fc6b0a500abf1e180c8b8a0faf9298e6e1a9004a2da9a1311"
+      ],
+      [
+        "xe4",
+        0,
+        36851,
+        "1397f01f4da75f8842ddcea5be21abb32be4e7a79ffc061b82d9f7678b96e93a"
+      ],
+      [
+        "xe3",
+        0,
+        22734,
+        "2daf25d27c8992d30aa8ea05f81552842806a5fc4c6f598a4951576994f318af"
+      ],
+      [
+        "xe2",
+        0,
+        82656,
+        "0b45829a614466224569ab1d1cdbf579ab03ffdc0d6a039d544554edf2e64731"
+      ],
+      [
+        "xe1",
+        0,
+        110326,
+        "2613f86975aed97a3ef9681d7ad30830cad5d62987937bbd3cf344589699bec1"
+      ]
+    ]
+  },
+  "cells": [
+    {
+      "family": "JSON",
+      "first": [
+        56,
+        57
+      ],
+      "last": [
+        18
+      ],
+      "members": [
+        56,
+        57,
+        48,
+        18
+      ],
+      "outcome": "observed",
+      "year": 2017
+    },
+    {
+      "family": "JSON",
+      "first": [
+        52
+      ],
+      "last": [
+        52
+      ],
+      "members": [
+        52
+      ],
+      "outcome": "observed",
+      "year": 2018
+    },
+    {
+      "family": "JSON",
+      "first": [
+        22
+      ],
+      "last": [
+        22
+      ],
+      "members": [
+        22
+      ],
+      "outcome": "observed",
+      "year": 2019
+    },
+    {
+      "family": "JSON",
+      "first": [
+        32,
+        33
+      ],
+      "last": [
+        32,
+        33
+      ],
+      "members": [
+        32,
+        33
+      ],
+      "outcome": "observed",
+      "year": 2020
+    },
+    {
+      "family": "JSON",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2021
+    },
+    {
+      "family": "JSON",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2022
+    },
+    {
+      "family": "JSON",
+      "first": [
+        34
+      ],
+      "last": [
+        46
+      ],
+      "members": [
+        34,
+        35,
+        36,
+        24,
+        28,
+        30,
+        40,
+        46
+      ],
+      "outcome": "observed",
+      "year": 2023
+    },
+    {
+      "family": "JSON",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2024
+    },
+    {
+      "family": "JSON",
+      "first": [
+        42,
+        44
+      ],
+      "last": [
+        51
+      ],
+      "members": [
+        42,
+        44,
+        43,
+        45,
+        50,
+        51
+      ],
+      "outcome": "observed",
+      "year": 2025
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2017
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2018
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2019
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2020
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2021
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2022
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2023
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2024
+    },
+    {
+      "family": "XML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2025
+    },
+    {
+      "family": "HTML",
+      "first": [],
+      "last": [],
+      "members": [],
+      "outcome": "missing",
+      "year": 2017
+    },
+    {
+      "family": "HTML",
+      "first": [
+        58
+      ],
+      "last": [
+        58
+      ],
+      "members": [
+        58
+      ],
+      "outcome": "observed",
+      "year": 2018
+    },
+    {
+      "family": "HTML",
+      "first": [
+        59
+      ],
+      "last": [
+        60
+      ],
+      "members": [
+        59,
+        60
+      ],
+      "outcome": "observed",
+      "year": 2019
+    },
+    {
+      "family": "HTML",
+      "first": [
+        61
+      ],
+      "last": [
+        74
+      ],
+      "members": [
+        61,
+        75,
+        62,
+        74
+      ],
+      "outcome": "observed",
+      "year": 2020
+    },
+    {
+      "family": "HTML",
+      "first": [
+        63
+      ],
+      "last": [
+        64
+      ],
+      "members": [
+        63,
+        73,
+        64
+      ],
+      "outcome": "observed",
+      "year": 2021
+    },
+    {
+      "family": "HTML",
+      "first": [
+        65
+      ],
+      "last": [
+        66
+      ],
+      "members": [
+        65,
+        66
+      ],
+      "outcome": "observed",
+      "year": 2022
+    },
+    {
+      "family": "HTML",
+      "first": [
+        67
+      ],
+      "last": [
+        68
+      ],
+      "members": [
+        67,
+        68
+      ],
+      "outcome": "observed",
+      "year": 2023
+    },
+    {
+      "family": "HTML",
+      "first": [
+        69
+      ],
+      "last": [
+        70
+      ],
+      "members": [
+        69,
+        70
+      ],
+      "outcome": "observed",
+      "year": 2024
+    },
+    {
+      "family": "HTML",
+      "first": [
+        71
+      ],
+      "last": [
+        72
+      ],
+      "members": [
+        71,
+        72
+      ],
+      "outcome": "observed",
+      "year": 2025
+    }
+  ],
+  "completed": "2026-12-29T06:40:56.469745+00:00",
+  "decision": "Provisional only. Reconcile scope, dates, XML omissions and unresolved opening before closure. Purposive observations cannot establish completeness or continued force. No qualified claims, legal or reuse decisions. Private source bytes. Same publisher derivatives provide no independent corroboration. Direct HTTPS captures rehashed. Recheck on correction, changed target, withdrawal or scope change.",
+  "events": [
+    {
+      "action": "Reported",
+      "date": "2007-10-17",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e607",
+          1397,
+          3873,
+          "a42beedfe226bf662ec26b84ed295bab56d88fa0350bf2066b35892ea1feb754"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID607"
+    },
+    {
+      "action": "Verified",
+      "date": "2010-07-24",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e607",
+          1397,
+          3873,
+          "a42beedfe226bf662ec26b84ed295bab56d88fa0350bf2066b35892ea1feb754"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID607"
+    },
+    {
+      "action": "Reported",
+      "date": "2013-04-27",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3607",
+          1398,
+          3899,
+          "a5c4a47a52a0d42a3dc820eb071373e49f5afb6df8dbc2b6bc8b3f0877853fbc"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID3607"
+    },
+    {
+      "action": "Held for Document Update",
+      "date": "2013-05-01",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3607",
+          1398,
+          3899,
+          "a5c4a47a52a0d42a3dc820eb071373e49f5afb6df8dbc2b6bc8b3f0877853fbc"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID3607"
+    },
+    {
+      "action": "Reported",
+      "date": "2012-03-20",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3159",
+          1398,
+          3869,
+          "fcdc0133bb6f4cbb799c9f279d7f152255e724e2261d3978e6a9c314535c8b86"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID3159"
+    },
+    {
+      "action": "Rejected",
+      "date": "2012-03-22",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3159",
+          1398,
+          3869,
+          "fcdc0133bb6f4cbb799c9f279d7f152255e724e2261d3978e6a9c314535c8b86"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC4627/EID3159"
+    },
+    {
+      "action": "Reported",
+      "date": "2014-03-07",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3915",
+          1398,
+          3879,
+          "bb8bba5e0b50af36df74c729e480911e4db022103216beb1c66686b3c896a56c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3915"
+    },
+    {
+      "action": "Verified",
+      "date": "2014-05-16",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3915",
+          1398,
+          3879,
+          "bb8bba5e0b50af36df74c729e480911e4db022103216beb1c66686b3c896a56c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3915"
+    },
+    {
+      "action": "Reported",
+      "date": "2014-05-09",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3984",
+          1398,
+          3879,
+          "08b2ca4229b05a79cdd9bbcde73ad1f97c0b5dba12de6f0251a8f70042d87418"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3984"
+    },
+    {
+      "action": "Rejected",
+      "date": "2014-05-16",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3984",
+          1398,
+          3879,
+          "08b2ca4229b05a79cdd9bbcde73ad1f97c0b5dba12de6f0251a8f70042d87418"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3984"
+    },
+    {
+      "action": "Reported",
+      "date": "2014-05-09",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3983",
+          1398,
+          3879,
+          "efbea35e2b20a50ea3ade4cdcd7bd728568ce14881cd915862a324a3defd3872"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3983"
+    },
+    {
+      "action": "Rejected",
+      "date": "2014-05-16",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e3983",
+          1398,
+          3879,
+          "efbea35e2b20a50ea3ade4cdcd7bd728568ce14881cd915862a324a3defd3872"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID3983"
+    },
+    {
+      "action": "Reported",
+      "date": "2015-01-05",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4220",
+          1398,
+          3872,
+          "d12cd4b0dffe6defb1c1b811d28f18cac14766bdb4a41bb6597b0a6d7468aa9f"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4220"
+    },
+    {
+      "action": "Rejected",
+      "date": "2015-03-01",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4220",
+          1398,
+          3872,
+          "d12cd4b0dffe6defb1c1b811d28f18cac14766bdb4a41bb6597b0a6d7468aa9f"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4220"
+    },
+    {
+      "action": "Reported",
+      "date": "2015-02-05",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4264",
+          1398,
+          3879,
+          "534096bc9bfe994030feb1c7768921ea3fdf94af32d68111112fb8fcde442933"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4264"
+    },
+    {
+      "action": "Verified",
+      "date": "2015-03-01",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4264",
+          1398,
+          3879,
+          "534096bc9bfe994030feb1c7768921ea3fdf94af32d68111112fb8fcde442933"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4264"
+    },
+    {
+      "action": "Reported",
+      "date": "2015-03-11",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4298",
+          1398,
+          3874,
+          "a5207e1a8f0804a21bf263036e61c16aab6c22cf0cec0aa317dbf36c5b86262d"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4298"
+    },
+    {
+      "action": "Rejected",
+      "date": "2015-03-11",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4298",
+          1398,
+          3874,
+          "a5207e1a8f0804a21bf263036e61c16aab6c22cf0cec0aa317dbf36c5b86262d"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4298"
+    },
+    {
+      "action": "Reported",
+      "date": "2017-12-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5218",
+          1398,
+          3801,
+          "d18611cc3c923839cbede1693c79711396d0b0a6eb9fa4ade5aee61c1b4faa37"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5218"
+    },
+    {
+      "action": "Rejected",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5218",
+          1398,
+          3801,
+          "d18611cc3c923839cbede1693c79711396d0b0a6eb9fa4ade5aee61c1b4faa37"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5218"
+    },
+    {
+      "action": "Reported",
+      "date": "2015-04-14",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4336",
+          1398,
+          3874,
+          "396709765723febfade0c32a9f1330ea862eaa955941c368baf854f8d2733d10"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4336"
+    },
+    {
+      "action": "Verified",
+      "date": "2015-04-14",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4336",
+          1398,
+          3874,
+          "396709765723febfade0c32a9f1330ea862eaa955941c368baf854f8d2733d10"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4336"
+    },
+    {
+      "action": "Reported",
+      "date": "2019-09-05",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5853",
+          1398,
+          3796,
+          "234731f3db9c7325362529282f3a3128254acce2c2ba354dfcec03a3ec4615b0"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5853"
+    },
+    {
+      "action": "Rejected",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5853",
+          1398,
+          3796,
+          "234731f3db9c7325362529282f3a3128254acce2c2ba354dfcec03a3ec4615b0"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5853"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-08-11",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7600",
+          1398,
+          3812,
+          "fbce10f92a894a693638bf329f0825e4b83e19822e49f5c7a726695f99767ee6"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7600"
+    },
+    {
+      "action": "Verified",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7600",
+          1398,
+          3812,
+          "fbce10f92a894a693638bf329f0825e4b83e19822e49f5c7a726695f99767ee6"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7600"
+    },
+    {
+      "action": "Reported",
+      "date": "2015-06-09",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4388",
+          1398,
+          3921,
+          "dcfacf1ceb66bdda92ecd7ccb559f20aef6906b8a89739d37d90004e2a8d5bd9"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4388"
+    },
+    {
+      "action": "Held for Document Update",
+      "date": "2015-06-09",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e4388",
+          1398,
+          3921,
+          "dcfacf1ceb66bdda92ecd7ccb559f20aef6906b8a89739d37d90004e2a8d5bd9"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID4388"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-08-13",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7603",
+          1398,
+          3812,
+          "21d178b44cbd6c6ca9eff9a20ef1be45a3d085383948fd10fbc727565f81910b"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7603"
+    },
+    {
+      "action": "Verified",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7603",
+          1398,
+          3812,
+          "21d178b44cbd6c6ca9eff9a20ef1be45a3d085383948fd10fbc727565f81910b"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7603"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-08-25",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7617",
+          1398,
+          3812,
+          "e08cf01ac4deb830c56979a1787a1628f3d09a2364a3fed96e19132b12df0a9c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7617"
+    },
+    {
+      "action": "Rejected",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7617",
+          1398,
+          3812,
+          "e08cf01ac4deb830c56979a1787a1628f3d09a2364a3fed96e19132b12df0a9c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7617"
+    },
+    {
+      "action": "Reported",
+      "date": "2020-06-10",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e6208",
+          1398,
+          3798,
+          "b6747db29dfd0a532e108c71c17569e0823123e19b6d6c8713dda7b3b5c8774c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID6208"
+    },
+    {
+      "action": "Rejected",
+      "date": "2020-06-10",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e6208",
+          1398,
+          3798,
+          "b6747db29dfd0a532e108c71c17569e0823123e19b6d6c8713dda7b3b5c8774c"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID6208"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-01-13",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7307",
+          1398,
+          3805,
+          "7d201063513ba48caab5b57a9b3546c1688567e06c21be6a5056045744dd1297"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7307"
+    },
+    {
+      "action": "Rejected",
+      "date": "2023-01-18",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7307",
+          1398,
+          3805,
+          "7d201063513ba48caab5b57a9b3546c1688567e06c21be6a5056045744dd1297"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7307"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-03-12",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7383",
+          1398,
+          3802,
+          "b46ded258c741eecc13839aa1414a2ee4a2c2f4e6c104f9c2c58a0cccf806fbe"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7383"
+    },
+    {
+      "action": "Verified",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7383",
+          1398,
+          3802,
+          "b46ded258c741eecc13839aa1414a2ee4a2c2f4e6c104f9c2c58a0cccf806fbe"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7383"
+    },
+    {
+      "action": "Reported",
+      "date": "2026-04-09",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8874",
+          1398,
+          3800,
+          "9bf59f88161c4b7ec2f34a765996355d4cca2df790db6fae42375c760ddfda1d"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8874"
+    },
+    {
+      "action": "Rejected",
+      "date": "2026-04-13",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8874",
+          1398,
+          3800,
+          "9bf59f88161c4b7ec2f34a765996355d4cca2df790db6fae42375c760ddfda1d"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8874"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-09-20",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7650",
+          1398,
+          3846,
+          "0f64c71682cca38965bb8b48101942795887cd8f928157303b27b26c4951f435"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7650"
+    },
+    {
+      "action": "Held for Document Update",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7650",
+          1398,
+          3846,
+          "0f64c71682cca38965bb8b48101942795887cd8f928157303b27b26c4951f435"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7650"
+    },
+    {
+      "action": "Reported",
+      "date": "2025-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8437",
+          1398,
+          3870,
+          "8be679ca343e24359f82c98366551f9106bec3eafd63a07bc1f42a4cce08ae34"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID8437"
+    },
+    {
+      "action": "Rejected",
+      "date": "2025-05-29",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8437",
+          1398,
+          3870,
+          "8be679ca343e24359f82c98366551f9106bec3eafd63a07bc1f42a4cce08ae34"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC7159/EID8437"
+    },
+    {
+      "action": "Reported",
+      "date": "2025-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8438",
+          1398,
+          3842,
+          "700e9ea003096e85262d2edecc287c1a3d6755d73e7fa0dae486d93c23e829b7"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8438"
+    },
+    {
+      "action": "Held for Document Update",
+      "date": "2025-05-29",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8438",
+          1398,
+          3842,
+          "700e9ea003096e85262d2edecc287c1a3d6755d73e7fa0dae486d93c23e829b7"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8438"
+    },
+    {
+      "action": "Reported",
+      "date": "2023-10-11",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7673",
+          1398,
+          3811,
+          "50edee2b5d75753df77eef1492440e2dbe6f15784f95eacfe13957d42e8570bf"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7673"
+    },
+    {
+      "action": "Rejected",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e7673",
+          1398,
+          3811,
+          "50edee2b5d75753df77eef1492440e2dbe6f15784f95eacfe13957d42e8570bf"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID7673"
+    },
+    {
+      "action": "Reported",
+      "date": "2017-12-16",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5210",
+          1398,
+          3800,
+          "8bd7c731e47fe1e2225612c7cdf3ede6568f16d4ec115f2521590d94a2346bac"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5210"
+    },
+    {
+      "action": "Verified",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5210",
+          1398,
+          3800,
+          "8bd7c731e47fe1e2225612c7cdf3ede6568f16d4ec115f2521590d94a2346bac"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5210"
+    },
+    {
+      "action": "Reported",
+      "date": "2025-10-31",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8622",
+          1398,
+          3802,
+          "36c18cedd2328dc4c68e0cdbf06cfde4e0323f1e8bb8436cfd4a2c36aec9f4e0"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8622"
+    },
+    {
+      "action": "Rejected",
+      "date": "2025-11-01",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e8622",
+          1398,
+          3802,
+          "36c18cedd2328dc4c68e0cdbf06cfde4e0323f1e8bb8436cfd4a2c36aec9f4e0"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID8622"
+    },
+    {
+      "action": "Reported",
+      "date": "2018-04-04",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5318",
+          1398,
+          3800,
+          "bc9152bdbeb031d9dc936e9814d6fa0f7daaeaa321d6617e2d2768b695b2d96f"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5318"
+    },
+    {
+      "action": "Verified",
+      "date": "2026-05-28",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e5318",
+          1398,
+          3800,
+          "bc9152bdbeb031d9dc936e9814d6fa0f7daaeaa321d6617e2d2768b695b2d96f"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID5318"
+    },
+    {
+      "action": "Reported",
+      "date": "2026-08-06",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e9095",
+          1398,
+          3852,
+          "803539d014f38aff91df762bddf9a72e1bf56031bae71fa99814250685462511"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID9095"
+    },
+    {
+      "action": "Held for Document Update",
+      "date": "2026-12-02",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "e9095",
+          1398,
+          3852,
+          "803539d014f38aff91df762bddf9a72e1bf56031bae71fa99814250685462511"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259/EID9095"
+    },
+    {
+      "action": "Published as STD90, obsoletes 7159",
+      "date": "2017-12",
+      "family": "JSON",
+      "issuer": "RFC Editor",
+      "locations": [
+        [
+          "r8259",
+          6,
+          337,
+          "b00709b59af18d82d171a9ddd43c47d611c17d603454754a46b2d846017591d7"
+        ],
+        [
+          "rindex",
+          1628660,
+          1628872,
+          "4fdd469743c3eb81a1d647e26de3bb685ba2794dea7474c0a8982a6bf964ab62"
+        ]
+      ],
+      "precision": "month",
+      "target": "RFC8259"
+    },
+    {
+      "action": "RFC published event recorded by sync",
+      "date": "2017-12-13",
+      "family": "JSON",
+      "issuer": "IETF Datatracker",
+      "locations": [
+        [
+          "d9",
+          28052,
+          30096,
+          "abb268a54bb262ebe6520b52d4bca919cb11e987b6270f3ec83548abb15096f1"
+        ]
+      ],
+      "precision": "day",
+      "target": "RFC8259"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2018-07-23",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2018-07",
+          10160,
+          10240,
+          "f0124fba9f55c78d013f639db84e1bb77bd46ac6dc64d5c9495d74bdd1d3f928"
+        ],
+        [
+          "prs",
+          150888,
+          151114,
+          "4b8a36ef9fea7ec601ea151eb37d027f788a3bb5d0e1a24ecb8e31981842d585"
+        ],
+        [
+          "pr3843",
+          24838,
+          25028,
+          "a64a1590de7fd0510b626c194656c2ab6ee247cbb3963a0def0fbb129946491e"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2018-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2019-01-23",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2019-01",
+          6248,
+          6331,
+          "6811eccdfbbaeba87e2cc06eececa599bdae45d60d2f6ece39b47ac29baaa74f"
+        ],
+        [
+          "prs",
+          148135,
+          148364,
+          "dc164af78a9ea775d466832cf20223302056be9531b773d4ea7ad234a0ddd00b"
+        ],
+        [
+          "pr4317",
+          24839,
+          25029,
+          "a64a1590de7fd0510b626c194656c2ab6ee247cbb3963a0def0fbb129946491e"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2019-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2019-07-16",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2019-07",
+          6257,
+          6337,
+          "fba34332e03f72935f2e51415a48049b73eb63923ab7fc657239c3faced0ad1c"
+        ],
+        [
+          "prs",
+          147205,
+          147431,
+          "6d8628d26ce5c407b9b33d645a598dbd56dbf694dae37617aa5225598ed102bf"
+        ],
+        [
+          "pr4777",
+          24833,
+          25023,
+          "a64a1590de7fd0510b626c194656c2ab6ee247cbb3963a0def0fbb129946491e"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2019-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2020-01-29",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2020-01",
+          6459,
+          6542,
+          "8380209b7fef2ff1fea6a13ce7bcd2e62bca80f498fb7008b3e3c02fa818a339"
+        ],
+        [
+          "prs",
+          146269,
+          146498,
+          "e2bd3861ec19caae16010e908da60c4d182a12fced4c78e0e6ecad83fe2e426f"
+        ],
+        [
+          "pr5243",
+          24844,
+          25034,
+          "a64a1590de7fd0510b626c194656c2ab6ee247cbb3963a0def0fbb129946491e"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2020-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2020-07-20",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2020-07",
+          961,
+          1041,
+          "e071b4a980faa894f78d0357617758117d05ce4110f3ded0e554a79eeef3daa9"
+        ],
+        [
+          "prs",
+          144377,
+          144603,
+          "0a70db54fdef0fc5c32b60765fe0cf1e35c7b93b1bc19b9015463b401ce6d911"
+        ],
+        [
+          "pr5745",
+          24838,
+          25028,
+          "a64a1590de7fd0510b626c194656c2ab6ee247cbb3963a0def0fbb129946491e"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2020-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2021-01-18",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2021-01",
+          964,
+          1047,
+          "dad5e3eafc23bf9ac92e9e87350f09a374dfbb0c5fe82d3429ac631e5e47c488"
+        ],
+        [
+          "prs",
+          141587,
+          141816,
+          "09eda2a032966c787d57fdde26109b52cb92146c756f489cd126a636399e6c5e"
+        ],
+        [
+          "pr6308",
+          24898,
+          25088,
+          "4c4362b83c6f8fd4d00c6069c3c3a44a816d77aa7faba3fb78d6390d93c02a68"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2021-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2021-07-19",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2021-07",
+          961,
+          1041,
+          "ba9dec123b8e81a1bb01346f6eccdc79eb17f701d71b59e283055a59acac7989"
+        ],
+        [
+          "prs",
+          140674,
+          140900,
+          "fad088398fb73715b22499e01d4907acc02441ba8e4e8644cfc42304c0f9c75a"
+        ],
+        [
+          "pr6878",
+          24956,
+          25146,
+          "82db840f3330101f838e79799ec358a3fcda92a3e186c807256f7590a11e4085"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2021-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2022-01-17",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2022-01",
+          964,
+          1047,
+          "2317a9535e3a79e5dac780d0d45e1a202445e7aff82ad24a5e1be939001187dc"
+        ],
+        [
+          "prs",
+          139755,
+          139984,
+          "d7446690f33d22100583985249f743ac774dff3919a629ded7d0626ccc6d7c17"
+        ],
+        [
+          "pr7500",
+          24855,
+          25045,
+          "4c4362b83c6f8fd4d00c6069c3c3a44a816d77aa7faba3fb78d6390d93c02a68"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2022-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2022-07-20",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2022-07",
+          961,
+          1041,
+          "0c5e4a8970458be348ede63ee6cfea68b69e763daaa4b601cc486a1cc60d1612"
+        ],
+        [
+          "prs",
+          138855,
+          139081,
+          "532e1a074b6956a5f3911e0a354a2159ddc71c6c4c6a89a631691d4964c3f92a"
+        ],
+        [
+          "pr8116",
+          24843,
+          25033,
+          "4eaebd6d718817e6c58d6a1ae78f19942dde720b69d66cb2b59c146a034d59d0"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2022-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2023-01-16",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2023-01",
+          963,
+          1044,
+          "3d14b9f61f63a4764b8e59b18698b3e9ff18e138b80bef72a94c17cf685f1c26"
+        ],
+        [
+          "prs",
+          137059,
+          137288,
+          "1d5b0786e168c40e6aa5b7e380181a5daac2c3fb30e7982ceba6ae23259e9949"
+        ],
+        [
+          "pr8735",
+          24894,
+          25084,
+          "4c4362b83c6f8fd4d00c6069c3c3a44a816d77aa7faba3fb78d6390d93c02a68"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2023-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2023-07-19",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2023-07",
+          960,
+          1038,
+          "be1b9579c80cd11e0fd529d05863caeb410ef64b2f4a2b3884244177a31d1e2e"
+        ],
+        [
+          "prs",
+          136158,
+          136384,
+          "fc6fdd818c91b3996f18848e99393914e610c9bd56f8ab2b4cd761a20a5a8ea3"
+        ],
+        [
+          "pr9523",
+          24853,
+          25043,
+          "82db840f3330101f838e79799ec358a3fcda92a3e186c807256f7590a11e4085"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2023-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2024-01-15",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2024-01",
+          1005,
+          1086,
+          "cf4a3b5dc6d8d707d2740190c3a4c55244047fc6563911a76fd4f524d2e38947"
+        ],
+        [
+          "prs",
+          134219,
+          134449,
+          "417882addb61ad9b9f7e7eff1adb30e3939ed98631e420d6359705b156ffc6b7"
+        ],
+        [
+          "pr10062",
+          24864,
+          25054,
+          "4c4362b83c6f8fd4d00c6069c3c3a44a816d77aa7faba3fb78d6390d93c02a68"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2024-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2024-07-15",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2024-07",
+          1023,
+          1101,
+          "192d49ca7ac84e49945d2124db40efa3b8411100e5b2736c25ad67d1be3b90a9"
+        ],
+        [
+          "prs",
+          133316,
+          133543,
+          "1eff1b179c678a6027f125a0a66c1a6a6e4d25d4ea3f5541652f1180611a83c6"
+        ],
+        [
+          "pr10480",
+          24855,
+          25045,
+          "82db840f3330101f838e79799ec358a3fcda92a3e186c807256f7590a11e4085"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2024-07"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2025-01-20",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2025-01",
+          1026,
+          1107,
+          "078cae7eeeeb8a81e39a9e2ddfe963cafa8948fd673df3c9f7692a4b150ad627"
+        ],
+        [
+          "prs",
+          132407,
+          132637,
+          "c5852dc2760bf025442c4f0027d35463e878374e31b147f04b8d2de0c2762b92"
+        ],
+        [
+          "pr10932",
+          24859,
+          25049,
+          "4c4362b83c6f8fd4d00c6069c3c3a44a816d77aa7faba3fb78d6390d93c02a68"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2025-01"
+    },
+    {
+      "action": "Review Draft labelled published",
+      "date": "2025-07-21",
+      "family": "HTML",
+      "issuer": "WHATWG",
+      "locations": [
+        [
+          "h2025-07",
+          1023,
+          1081,
+          "f1cf36870dfedfd94c83754672286983801b046af8533bcfda0fc15bd4c34c72"
+        ],
+        [
+          "prs",
+          131504,
+          131731,
+          "7756e487a57116b71db45e8b440cf3d217e6a950907b5007433e5854cf475f36"
+        ],
+        [
+          "pr11471",
+          24850,
+          25040,
+          "82db840f3330101f838e79799ec358a3fcda92a3e186c807256f7590a11e4085"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2025-07"
+    },
+    {
+      "action": "Recommendation",
+      "date": "2021-01-28",
+      "family": "HTML",
+      "issuer": "W3C",
+      "locations": [
+        [
+          "wh",
+          18797,
+          18989,
+          "804abd1840dfcfefdf6d5984289d9503f1150dc6ee825504ac8fb208af6cee1b"
+        ],
+        [
+          "h2020-01",
+          11589640,
+          11593187,
+          "8fa84c1f5d7aef8d3c1f91b18d4cd6ca3d8080a1cbdbc092fad3be07469ad071"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2020-01"
+    },
+    {
+      "action": "Proposed Recommendation",
+      "date": "2020-12-22",
+      "family": "HTML",
+      "issuer": "W3C",
+      "locations": [
+        [
+          "wh",
+          19019,
+          19220,
+          "70b144cf5287ce9444719df866045217112a04b1c3262f172a8189e3af3a704c"
+        ],
+        [
+          "h2020-01",
+          11589640,
+          11593187,
+          "8fa84c1f5d7aef8d3c1f91b18d4cd6ca3d8080a1cbdbc092fad3be07469ad071"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2020-01"
+    },
+    {
+      "action": "Candidate Recommendation Snapshot",
+      "date": "2020-06-18",
+      "family": "HTML",
+      "issuer": "W3C",
+      "locations": [
+        [
+          "wh",
+          19250,
+          19457,
+          "10f9aa594e42d9d6e5002c5ec7c6578c2041237fd4197d6e9d7482ab471debab"
+        ],
+        [
+          "h2020-01",
+          11589640,
+          11593187,
+          "8fa84c1f5d7aef8d3c1f91b18d4cd6ca3d8080a1cbdbc092fad3be07469ad071"
+        ]
+      ],
+      "precision": "day",
+      "target": "h2020-01"
+    }
+  ],
+  "execution": "/root/reverse",
+  "failed": [
+    "https://www.w3.org/standards/history/html-review-drafts/ hh 2026-12-29T06:37:25Z curl: (22) The requested URL returned error: 503",
+    "https://api.github.com/search/issues?q=repo%3Awhatwg%2Fhtml+%22review+draft%22+in%3Atitle&per_page=100 notes 2026-12-29T06:38:33Z curl: (22) The requested URL returned error: 403",
+    "html initial sandbox curl DNS 2026-12-29T06:35:49Z, retry succeeded"
+  ],
+  "first_clock_check": "2026-12-29T06:35:44Z",
+  "frame": "d13e7d5fbdb38579bf7fc192493e0bc959f99ef6",
+  "html_bibliography": [
+    [
+      "h2018-07",
+      "JSON",
+      "https://tools.ietf.org/html/rfc7159",
+      [
+        "h2018-07",
+        8878020,
+        8878092,
+        "cc69763405a63c9393e050da68ecb444c259bb11c04aca5071a91103ee0e0199"
+      ]
+    ],
+    [
+      "h2018-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2018-07",
+        8891804,
+        8891865,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2019-01",
+      "JSON",
+      "https://tools.ietf.org/html/rfc7159",
+      [
+        "h2019-01",
+        10845490,
+        10845562,
+        "cc69763405a63c9393e050da68ecb444c259bb11c04aca5071a91103ee0e0199"
+      ]
+    ],
+    [
+      "h2019-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2019-01",
+        10859899,
+        10859960,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2019-07",
+      "JSON",
+      "https://tools.ietf.org/html/rfc7159",
+      [
+        "h2019-07",
+        11126874,
+        11126946,
+        "cc69763405a63c9393e050da68ecb444c259bb11c04aca5071a91103ee0e0199"
+      ]
+    ],
+    [
+      "h2019-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2019-07",
+        11141621,
+        11141682,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2020-01",
+      "JSON",
+      "https://tools.ietf.org/html/rfc7159",
+      [
+        "h2020-01",
+        11546492,
+        11546564,
+        "cc69763405a63c9393e050da68ecb444c259bb11c04aca5071a91103ee0e0199"
+      ]
+    ],
+    [
+      "h2020-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2020-01",
+        11561239,
+        11561300,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2020-07",
+      "JSON",
+      "https://tools.ietf.org/html/rfc7159",
+      [
+        "h2020-07",
+        10012096,
+        10012168,
+        "cc69763405a63c9393e050da68ecb444c259bb11c04aca5071a91103ee0e0199"
+      ]
+    ],
+    [
+      "h2020-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2020-07",
+        10027691,
+        10027752,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2021-01",
+      "JSON",
+      "https://tools.ietf.org/html/rfc8259",
+      [
+        "h2021-01",
+        10006768,
+        10006840,
+        "382c3b7ff400e1df10103e2967df99f4ef693778958a7227285310e95f60583f"
+      ]
+    ],
+    [
+      "h2021-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2021-01",
+        10022577,
+        10022638,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2021-07",
+      "JSON",
+      "https://tools.ietf.org/html/rfc8259",
+      [
+        "h2021-07",
+        10255403,
+        10255475,
+        "382c3b7ff400e1df10103e2967df99f4ef693778958a7227285310e95f60583f"
+      ]
+    ],
+    [
+      "h2021-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2021-07",
+        10271471,
+        10271532,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2022-01",
+      "JSON",
+      "https://tools.ietf.org/html/rfc8259",
+      [
+        "h2022-01",
+        10423728,
+        10423800,
+        "382c3b7ff400e1df10103e2967df99f4ef693778958a7227285310e95f60583f"
+      ]
+    ],
+    [
+      "h2022-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2022-01",
+        10439918,
+        10439979,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2022-07",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2022-07",
+        10501767,
+        10501842,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2022-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2022-07",
+        10518600,
+        10518661,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2023-01",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2023-01",
+        10703675,
+        10703750,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2023-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2023-01",
+        10720138,
+        10720199,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2023-07",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2023-07",
+        11292447,
+        11292522,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2023-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2023-07",
+        11309689,
+        11309750,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2024-01",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2024-01",
+        11488888,
+        11488963,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2024-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2024-01",
+        11506258,
+        11506319,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2024-07",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2024-07",
+        11699951,
+        11700026,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2024-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2024-07",
+        11717789,
+        11717850,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2025-01",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2025-01",
+        11872475,
+        11872550,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2025-01",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2025-01",
+        11890700,
+        11890761,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ],
+    [
+      "h2025-07",
+      "JSON",
+      "https://www.rfc-editor.org/rfc/rfc8259",
+      [
+        "h2025-07",
+        12002136,
+        12002211,
+        "25fe310d3891e95add87c1c170efdde854ae36018e9f29c6fc3fc2e28f67f27d"
+      ]
+    ],
+    [
+      "h2025-07",
+      "XML",
+      "https://www.w3.org/TR/xml/",
+      [
+        "h2025-07",
+        12020331,
+        12020392,
+        "a51083403d84a7a4006daa4f7bd291cb6c567511b52d0bc12746d293a1cc6d92"
+      ]
+    ]
+  ],
+  "language": "en",
+  "last_capture": "2026-12-29T06:39:34Z",
+  "method": "Independent blind enumeration. Zero-based event indexes. Locations are capture key, first byte, exclusive end, SHA-256. Issuer-labelled dates. RFC publication and dated Datatracker record treated as one boundary, tied day observations retained. No effective time inferred. Excludes conditional Internet-Drafts pending decision, profiles, ordinary commits. Includes W3C actions specifically on WHATWG draft as contested cross-issuer leads. Missing means no positive in these selected checks.",
+  "model": "Codex GPT-6",
+  "outside_series": [
+    "Adjudicate I-D scope. If including IETF draft workflow, 2017 first observed AD revised draft needed January 17 on expired -02, -03 dated February 19 conditionally names 4627/7158/7159, -04 dated July 17 vs July 19 posting names only 7159. Distinguish drafts from RFC Editor series and avoid treating conditions as enacted.",
+    [
+      "id2",
+      0,
+      483,
+      "940a8214eab4915f3ffecef18bfeef82fcdd7e1509f7cc2b367d85876ae6dbe4"
+    ],
+    [
+      "id3",
+      0,
+      481,
+      "e5e8c22a56e33559750d93a2c75bed16b4904a46c5f8b65f9c5faddf516f6a21"
+    ],
+    [
+      "id4",
+      0,
+      482,
+      "1cc5de63591617195fbaaae8dd3dec5a02eeac32853c619dc8f736a66a76fdaf"
+    ],
+    [
+      "dh",
+      67636,
+      67969,
+      "fca92dd3afd5609d5d773b380c6d2eea5e389f9c300b2c313a0a33cda3c8f584"
+    ],
+    [
+      "dh",
+      66107,
+      66471,
+      "d14d34593091844b2ac29f1e7966f00013cdba5116358861436f49e2922df284"
+    ],
+    [
+      "dh",
+      28633,
+      29003,
+      "247a492ee583caa586859fc868d25ae014604f2907cce32b037e14bb3812308f"
+    ]
+  ],
+  "policy": "ab26f278422772f2d9e5d4dd016407d14372a710",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "queries": [
+    "site:whatwg.org review draft HTML first 2018 withdrawn patent exclusions",
+    "site:w3.org XML 1.0 fifth edition errata 2021 rescinded superseded",
+    "site:rfc-editor.org JSON RFC 7158 replaced RFC 7159 errata obsoletes 8259",
+    "site:whatwg.org HTML Review Draft January 2018 initial exclusion",
+    "site:whatwg.org html workstream review drafts standards 2018",
+    "site:w3.org WHATWG review draft HTML recommendation superseded 2025",
+    "site:rfc-editor.org 7158 date error 7159 number March 2013 JSON"
+  ],
+  "sources": {
+    "core": {
+      "effective": "https://www.w3.org/XML/Core/",
+      "receipt": {
+        "capture": "80a485ac-99f1-4bda-be5b-e705f56a87fe",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/Core/",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "b3e8d7f51422ddddeddd27f8b665aeabe0c824b5c0bd3156456c37423cf6559d",
+        "source": {
+          "id": "core",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 13233
+    },
+    "d8": {
+      "effective": "https://datatracker.ietf.org/doc/rfc7158/history/",
+      "receipt": {
+        "capture": "a5e72c0b-f298-4f0c-a6cc-fc3df92a0ae1",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://datatracker.ietf.org/doc/rfc7158/history/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "699c9b337358db53f5cf1127b130f5a4fd81e676eb7ad30c6b9d6949d5b0e3be",
+        "source": {
+          "id": "d8",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 34742
+    },
+    "d9": {
+      "effective": "https://datatracker.ietf.org/doc/rfc8259/history/",
+      "receipt": {
+        "capture": "f2c6208e-a75e-43b1-bbc6-95c6dc479dc8",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://datatracker.ietf.org/doc/rfc8259/history/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "c816078332ed79b6da31b111e5434ac1acfec5432a7e7e2fd8fcfff9a3c673ae",
+        "source": {
+          "id": "d9",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 34320
+    },
+    "dh": {
+      "effective": "https://datatracker.ietf.org/doc/draft-ietf-jsonbis-rfc7159bis/history/",
+      "receipt": {
+        "capture": "2f966474-e482-4ca1-8994-704bf8b891cc",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://datatracker.ietf.org/doc/draft-ietf-jsonbis-rfc7159bis/history/",
+        "retrieved_at": "2026-12-29T06:37:56Z",
+        "sha256": "a6eb07ba3e25c6bc751433e09be1e88312c1891d6e03fb6795a2aef5b2b1b118",
+        "source": {
+          "id": "dh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 80295
+    },
+    "e3159": {
+      "effective": "https://errata.rfc-editor.org/eid3159/",
+      "receipt": {
+        "capture": "9a29bbec-3d18-457b-a5b8-c529c3aaa242",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid3159/",
+        "retrieved_at": "2026-12-29T06:37:53Z",
+        "sha256": "740bf9a1d931cfb7be1be48dbfcbf0edfada60374e726ea1c7a58726347a78c6",
+        "source": {
+          "id": "e3159",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10116
+    },
+    "e3607": {
+      "effective": "https://errata.rfc-editor.org/eid3607/",
+      "receipt": {
+        "capture": "0bd5dc12-c51f-42a8-af13-fe98b3e1c8ad",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid3607/",
+        "retrieved_at": "2026-12-29T06:37:53Z",
+        "sha256": "6bcb1bf9bf4d870fa1448835577f4b17723f36f7181655dcdf835748b9dcc74c",
+        "source": {
+          "id": "e3607",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 9904
+    },
+    "e3915": {
+      "effective": "https://errata.rfc-editor.org/eid3915/",
+      "receipt": {
+        "capture": "f41ff2f9-5bc0-48a7-a724-462a11fdbb3e",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid3915/",
+        "retrieved_at": "2026-12-29T06:37:53Z",
+        "sha256": "cb32e78581b6f23f99764086387d03f4d29787f93265b2b4408875ae2759db6b",
+        "source": {
+          "id": "e3915",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8506
+    },
+    "e3983": {
+      "effective": "https://errata.rfc-editor.org/eid3983/",
+      "receipt": {
+        "capture": "6e4af9e3-9fed-4b85-b782-602ccc103698",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid3983/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "5e1aa89d88a83bd0f69c59a98f14f78a79539261b4dc6d9fe69626fdbb601773",
+        "source": {
+          "id": "e3983",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8259
+    },
+    "e3984": {
+      "effective": "https://errata.rfc-editor.org/eid3984/",
+      "receipt": {
+        "capture": "45722353-3ac5-412c-8198-1e53607cfac9",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid3984/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "99d6a6105cd77c58b3147f87cfda4bb50e1cfee384faba5d559c49ba92456d42",
+        "source": {
+          "id": "e3984",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8818
+    },
+    "e4220": {
+      "effective": "https://errata.rfc-editor.org/eid4220/",
+      "receipt": {
+        "capture": "1cb3dc15-1bab-49df-8737-624129b8ab96",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid4220/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "6a13bdc19228a83509fedc914abd4accd9b2385a206b7996a3c7ec581d4f1c02",
+        "source": {
+          "id": "e4220",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8932
+    },
+    "e4264": {
+      "effective": "https://errata.rfc-editor.org/eid4264/",
+      "receipt": {
+        "capture": "9f4feaf0-c3fa-442a-8f19-3d870f7ca3b1",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid4264/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "8a9101c0118eb2ff86fb37f801d2a07b837ffef35ba8a89d5e39cbc35d1c7f90",
+        "source": {
+          "id": "e4264",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8419
+    },
+    "e4298": {
+      "effective": "https://errata.rfc-editor.org/eid4298/",
+      "receipt": {
+        "capture": "d58502ff-6281-4e30-ab73-8ed04f799d74",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid4298/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "ed643a7758c03d0c582685bb65707da40729c171f21c20a6cbc64113d8ddf0ba",
+        "source": {
+          "id": "e4298",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8441
+    },
+    "e4336": {
+      "effective": "https://errata.rfc-editor.org/eid4336/",
+      "receipt": {
+        "capture": "9d23081f-1739-4ffd-b506-6ef40e8e30ca",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid4336/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "d61340ac49116f7b402a261243c56039f420a83ba2c5cde581e28bc935ffdbc3",
+        "source": {
+          "id": "e4336",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 9779
+    },
+    "e4388": {
+      "effective": "https://errata.rfc-editor.org/eid4388/",
+      "receipt": {
+        "capture": "d36bea4f-0968-4b13-a4cf-193c72a81386",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid4388/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "d6ac0ceb1611d525215a5158269073753cf3c57dc6473dfc27616a6b5d802979",
+        "source": {
+          "id": "e4388",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8094
+    },
+    "e5210": {
+      "effective": "https://errata.rfc-editor.org/eid5210/",
+      "receipt": {
+        "capture": "13537c48-82d8-4507-ac7c-d1c369964aac",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/errata/eid5210",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "c6260117d8652dd929c73848900bcd5e22777757206f9cd367be403b29e44b58",
+        "source": {
+          "id": "e5210",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 7992
+    },
+    "e5218": {
+      "effective": "https://errata.rfc-editor.org/eid5218/",
+      "receipt": {
+        "capture": "eeb52865-e4c1-4c97-9881-2c748df1f140",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid5218/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "74270d133d4bb85871f41b3ca3591b7c73f68cb036c0a54c6961d0e2eb5253d5",
+        "source": {
+          "id": "e5218",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 7894
+    },
+    "e5318": {
+      "effective": "https://errata.rfc-editor.org/eid5318/",
+      "receipt": {
+        "capture": "58454188-704a-4160-acdb-2b5e6de40afd",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid5318/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "c6e9d47a384d0ca5a5955f9d5d98c5c0455237de3be4a2f833129c1b10049f89",
+        "source": {
+          "id": "e5318",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 9068
+    },
+    "e5853": {
+      "effective": "https://errata.rfc-editor.org/eid5853/",
+      "receipt": {
+        "capture": "cd54fd3d-b95a-4bb9-8f7f-94dda565377d",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid5853/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "0a7006fcd6feeb42adec519ab7e6b2b449654898cac3cfde4641181dfda1213e",
+        "source": {
+          "id": "e5853",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8435
+    },
+    "e607": {
+      "effective": "https://errata.rfc-editor.org/eid607/",
+      "receipt": {
+        "capture": "b154eb5d-f88c-4389-9d1f-355cca4d2f3d",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid607/",
+        "retrieved_at": "2026-12-29T06:37:53Z",
+        "sha256": "dab745f4589e7ffcf0561bfc6743550feb03ca277952d2bbaf51ecf16c7e285f",
+        "source": {
+          "id": "e607",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 7991
+    },
+    "e6208": {
+      "effective": "https://errata.rfc-editor.org/eid6208/",
+      "receipt": {
+        "capture": "46288a38-6fd7-4bc4-9460-39dabed2ce43",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid6208/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "7f6404d4a010d9e72e352789b140b5ebbe3c40b35ced42bfdec91907f47029cf",
+        "source": {
+          "id": "e6208",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8318
+    },
+    "e7307": {
+      "effective": "https://errata.rfc-editor.org/eid7307/",
+      "receipt": {
+        "capture": "1327325c-4d46-45c2-bd38-5a57d7e55afa",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7307/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "2f617222aa075da9b7d31e311df2ec77f3f0abca4f8fd6dfb48bef14278fc53f",
+        "source": {
+          "id": "e7307",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8247
+    },
+    "e7383": {
+      "effective": "https://errata.rfc-editor.org/eid7383/",
+      "receipt": {
+        "capture": "32953b09-5417-4332-8590-199cd63181d8",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7383/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "604e3f495585a1056d8c34428d4dbf05f47643e1d5208b41feecaf4f9793dc83",
+        "source": {
+          "id": "e7383",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 7628
+    },
+    "e7600": {
+      "effective": "https://errata.rfc-editor.org/eid7600/",
+      "receipt": {
+        "capture": "f466749e-41f0-494a-9f30-bc970b6ab885",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7600/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "406547d978747e30a867b7f89f6fb1f1a23024676d667adfb725fcf593ae6fb9",
+        "source": {
+          "id": "e7600",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8437
+    },
+    "e7603": {
+      "effective": "https://errata.rfc-editor.org/eid7603/",
+      "receipt": {
+        "capture": "2cf90914-5ba6-414a-8ba9-7617a414c191",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7603/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "48466623ae85455eca0aaa45384afd02ad12301546d1f5c974a4c399e3c753de",
+        "source": {
+          "id": "e7603",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8285
+    },
+    "e7617": {
+      "effective": "https://errata.rfc-editor.org/eid7617/",
+      "receipt": {
+        "capture": "84f92737-798c-4ec2-a5dc-fb83497812dc",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7617/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "b1ec2d1799d1f56dbf3fca5708ff9fbebce0ba873547e72d155b0947e8002f78",
+        "source": {
+          "id": "e7617",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8506
+    },
+    "e7650": {
+      "effective": "https://errata.rfc-editor.org/eid7650/",
+      "receipt": {
+        "capture": "5ed3456b-753d-4ad6-b538-7d6bc88466a1",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7650/",
+        "retrieved_at": "2026-12-29T06:37:54Z",
+        "sha256": "faf3ca31cdd5edc341fd03a483fa9c4422d6c4e84c4f8b288b6d1513919f9dad",
+        "source": {
+          "id": "e7650",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 9341
+    },
+    "e7673": {
+      "effective": "https://errata.rfc-editor.org/eid7673/",
+      "receipt": {
+        "capture": "2ed92ed4-1628-45b0-8a54-65f437a37830",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid7673/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "99d846dddb49a3937ac704a4b27f46b04ff31b3141c655402a3f00eabe79c44b",
+        "source": {
+          "id": "e7673",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8670
+    },
+    "e8437": {
+      "effective": "https://errata.rfc-editor.org/eid8437/",
+      "receipt": {
+        "capture": "7b2940c7-2851-4c52-a601-ff7d4001eff2",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid8437/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "eea532aa195c59fd48903d4a9d3b307ff80e54b1b936eddad6e18c21c27fff78",
+        "source": {
+          "id": "e8437",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8015
+    },
+    "e8438": {
+      "effective": "https://errata.rfc-editor.org/eid8438/",
+      "receipt": {
+        "capture": "b3cc46b3-561e-402c-96a9-2a0d92ae9cc4",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid8438/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "234ed4cf30ca9dd8b8677e35d0f1c45270932261159a87ebbc809bac30cd3267",
+        "source": {
+          "id": "e8438",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 7974
+    },
+    "e8622": {
+      "effective": "https://errata.rfc-editor.org/eid8622/",
+      "receipt": {
+        "capture": "68b07d9b-5da5-4370-ae1e-4c6b1e0ba7fa",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid8622/",
+        "retrieved_at": "2026-12-29T06:37:55Z",
+        "sha256": "bc2fd4ce7d131bb6a2fdeac7edee404d18d81559af652a78012e3710c5cf8aa6",
+        "source": {
+          "id": "e8622",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8072
+    },
+    "e8874": {
+      "effective": "https://errata.rfc-editor.org/eid8874/",
+      "receipt": {
+        "capture": "7420b0d5-5632-4d1c-97b6-8ba2f5f2e960",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid8874/",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "590094d5e5a4b8c7d38098edc5e65447ffe527116ff895be8fa58c96ff0c4355",
+        "source": {
+          "id": "e8874",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10236
+    },
+    "e9095": {
+      "effective": "https://errata.rfc-editor.org/eid9095/",
+      "receipt": {
+        "capture": "f879b8d3-907b-435b-94a9-2e79dd3d7ce1",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://errata.rfc-editor.org/eid9095/",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "cea8f92088a75a89356730e94c0e76a2d104f73d576f31fe0b44f1ad1872fba8",
+        "source": {
+          "id": "e9095",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 9028
+    },
+    "err": {
+      "effective": "https://www.rfc-editor.org/api/v1/errata.json",
+      "receipt": {
+        "capture": "13699196-40fa-48b3-b7d8-934413be4501",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/errata.json",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "543dd40f5dea257ae6fc007171397ec54e698407afbdf75012bd5f8a7a544613",
+        "source": {
+          "id": "err",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 12260648
+    },
+    "h2018-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2018-07/",
+      "receipt": {
+        "capture": "fbe395c3-5c61-4f20-a520-e68e4c9e4193",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2018-07/",
+        "retrieved_at": "2026-12-29T06:36:21Z",
+        "sha256": "c32f87562e71f779df8d7036e45be3d04da958e61d567856a4c14cfb63553a3c",
+        "source": {
+          "id": "h2018-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8919250
+    },
+    "h2019-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2019-01/",
+      "receipt": {
+        "capture": "28ea60cf-f23b-4631-bd81-1e047753fb18",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2019-01/",
+        "retrieved_at": "2026-12-29T06:36:24Z",
+        "sha256": "72622338e7176b0f6b0b6538ecefbbb718e055603c004afb088e45a73335b4c5",
+        "source": {
+          "id": "h2019-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10887756
+    },
+    "h2019-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2019-07/",
+      "receipt": {
+        "capture": "5b318b74-c2e2-4dcb-8ede-2aa4cb42bd51",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2019-07/",
+        "retrieved_at": "2026-12-29T06:36:21Z",
+        "sha256": "cb4cea7c8be2e54cd534d997f49a48deb1eded0b7efaead30faa6593e0c04de4",
+        "source": {
+          "id": "h2019-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11169861
+    },
+    "h2020-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2020-01/",
+      "receipt": {
+        "capture": "77116fa8-3ba8-43b5-bf8d-f36a4057071e",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2020-01/",
+        "retrieved_at": "2026-12-29T06:36:23Z",
+        "sha256": "34f0f15ad268f2c8eff8b4494d5fb343c075511dec06b0a34a2308d86fb10e49",
+        "source": {
+          "id": "h2020-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11593187
+    },
+    "h2020-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2020-07/",
+      "receipt": {
+        "capture": "e9c95ac7-9ad9-455e-85b0-1c99a4fdac27",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2020-07/",
+        "retrieved_at": "2026-12-29T06:36:24Z",
+        "sha256": "fda697e278328966faa8259b64fb525c658259ce99c9165eb86992b69b5128d3",
+        "source": {
+          "id": "h2020-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10056552
+    },
+    "h2021-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2021-01/",
+      "receipt": {
+        "capture": "546b9ed7-3a7d-46ec-86a3-b461159b63f7",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2021-01/",
+        "retrieved_at": "2026-12-29T06:36:24Z",
+        "sha256": "4616e977e33e5292a56ebe3e94ff0e81210945717bed27025b3a497ff5bfd1ce",
+        "source": {
+          "id": "h2021-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10052843
+    },
+    "h2021-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2021-07/",
+      "receipt": {
+        "capture": "c7975257-7645-45b8-acad-975df1c8be53",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2021-07/",
+        "retrieved_at": "2026-12-29T06:36:25Z",
+        "sha256": "7760a74a95943f7948d85db7405cd7b538be5add6f8442eccc2f5aea0cc76a2c",
+        "source": {
+          "id": "h2021-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10302349
+    },
+    "h2022-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2022-01/",
+      "receipt": {
+        "capture": "62b343ff-bc56-472d-b83a-a39927c5002e",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2022-01/",
+        "retrieved_at": "2026-12-29T06:36:28Z",
+        "sha256": "c9c69a8a8be374857f2731f0177e53d8f59f95391e96a999ab6ef91ee80996cd",
+        "source": {
+          "id": "h2022-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10471047
+    },
+    "h2022-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2022-07/",
+      "receipt": {
+        "capture": "d28a4fbd-e569-4b5d-a493-39e84faba612",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2022-07/",
+        "retrieved_at": "2026-12-29T06:36:28Z",
+        "sha256": "f9b26c014f9e878c73e39fef2dd374bdc858ea5ae70a89b9a13d1e92e1f9565c",
+        "source": {
+          "id": "h2022-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10549917
+    },
+    "h2023-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2023-01/",
+      "receipt": {
+        "capture": "35ccfefb-84f5-459a-88ae-fb5f15dca97c",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2023-01/",
+        "retrieved_at": "2026-12-29T06:36:28Z",
+        "sha256": "d96d76778f0c2740a23e1174fc28302ce44bbcfbad62f3ec0b46134140e3f457",
+        "source": {
+          "id": "h2023-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10752005
+    },
+    "h2023-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2023-07/",
+      "receipt": {
+        "capture": "574e5de5-664f-4930-97a9-9c0c45f4910f",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2023-07/",
+        "retrieved_at": "2026-12-29T06:36:31Z",
+        "sha256": "b4f63ea1cbbf37a557f7625dbf4cdd430e73290acac5d4b13b8f69ca6d97aa93",
+        "source": {
+          "id": "h2023-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11342193
+    },
+    "h2024-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2024-01/",
+      "receipt": {
+        "capture": "e855980c-f841-4d27-9a9d-a9e49324e711",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2024-01/",
+        "retrieved_at": "2026-12-29T06:36:31Z",
+        "sha256": "0f0f816bbd8b44d931f5b4d710a3c90fdb28c91b3c74fc629ef8461564719974",
+        "source": {
+          "id": "h2024-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11539415
+    },
+    "h2024-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2024-07/",
+      "receipt": {
+        "capture": "eb20b8a2-c7c1-45e2-afa8-eb1d778b4f4f",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2024-07/",
+        "retrieved_at": "2026-12-29T06:36:31Z",
+        "sha256": "dccedd7420de685439ca435b7bd88b0329782773e84cd98fd82c1100a26053ad",
+        "source": {
+          "id": "h2024-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11751123
+    },
+    "h2025-01": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2025-01/",
+      "receipt": {
+        "capture": "6f86b467-8fcd-4f81-9db2-1f80c881443a",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2025-01/",
+        "retrieved_at": "2026-12-29T06:36:31Z",
+        "sha256": "4451df1101d873a737f05dfba207c38beaeaae391a9056488f1b5341bbb3f5e6",
+        "source": {
+          "id": "h2025-01",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11924358
+    },
+    "h2025-07": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2025-07/",
+      "receipt": {
+        "capture": "f427849b-1009-4fc2-9d34-a6d79f0fda58",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/2025-07/",
+        "retrieved_at": "2026-12-29T06:36:34Z",
+        "sha256": "0babba2bc0fe29c5ecbbd34b95979813a807146192f08cc22612325f91bc3e49",
+        "source": {
+          "id": "h2025-07",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 12054119
+    },
+    "hls": {
+      "effective": "https://html.spec.whatwg.org/commit-snapshots/",
+      "receipt": {
+        "capture": "aecfd2d9-97ee-4bd1-8059-9aa7972c5d3f",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/commit-snapshots/",
+        "retrieved_at": "2026-12-29T06:36:21Z",
+        "sha256": "75a2c66692b148e6b3952a2e6797e841b00cf5586bee5ad929a73345b6012625",
+        "source": {
+          "id": "hls",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 789200
+    },
+    "hp": {
+      "effective": "https://html.spec.whatwg.org/",
+      "receipt": {
+        "capture": "e3a75583-325f-4922-8d56-754b14f075ac",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/",
+        "retrieved_at": "2026-12-29T06:36:21Z",
+        "sha256": "6a62acd82e18b4f95a7a3635563b93d8dee2580c664f1a1bbd9b1d1dabca980a",
+        "source": {
+          "id": "hp",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 16101186
+    },
+    "html": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/",
+      "receipt": {
+        "capture": "eb412b76-33a3-4d04-82b2-d86f46b2e6f8",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://html.spec.whatwg.org/review-drafts/",
+        "retrieved_at": "2026-12-29T06:36:00Z",
+        "sha256": "2388a714bc3c0d98828914557f0031b7511ecf2c07d2121bd026430719ed3b3b",
+        "source": {
+          "id": "html",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 3145
+    },
+    "hw": {
+      "effective": "https://whatwg.org/workstreams",
+      "receipt": {
+        "capture": "ee2dead1-4190-4e9b-b254-922b71063276",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://whatwg.org/workstreams",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "c59bb3c32f31d6025fb9f81af54a0ecf76460a40cbde71bbae6d2a4158244bd0",
+        "source": {
+          "id": "hw",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 10611
+    },
+    "i4627": {
+      "effective": "https://www.rfc-editor.org/info/rfc4627/",
+      "receipt": {
+        "capture": "43ff5856-a380-46b8-9dee-e4e861052e16",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/info/rfc4627/",
+        "retrieved_at": "2026-12-29T06:37:24Z",
+        "sha256": "287badf6fba7f648c9a8fc94efb8ec5316c20d71c91980723262966c52be2855",
+        "source": {
+          "id": "i4627",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 184353
+    },
+    "i7158": {
+      "effective": "https://www.rfc-editor.org/info/rfc7158/",
+      "receipt": {
+        "capture": "43b14ef8-bbaa-4e33-877f-db427d5a2aa8",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/info/rfc7158/",
+        "retrieved_at": "2026-12-29T06:37:24Z",
+        "sha256": "6ce60f171fc44fbca939ce69ad506e2d9176844d94a24e56e1ae979aaafc1dab",
+        "source": {
+          "id": "i7158",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 238164
+    },
+    "i7159": {
+      "effective": "https://www.rfc-editor.org/info/rfc7159/",
+      "receipt": {
+        "capture": "f1a41418-28eb-46d6-bde7-2c7a8e61f172",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/info/rfc7159/",
+        "retrieved_at": "2026-12-29T06:37:24Z",
+        "sha256": "1692e07de56d9338842681216fedc50a6ee4a34069979a8c1bc27ea5c9ed0104",
+        "source": {
+          "id": "i7159",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 250967
+    },
+    "i8259": {
+      "effective": "https://www.rfc-editor.org/info/rfc8259/",
+      "receipt": {
+        "capture": "69891540-90f4-487a-8493-f34d3e8d1883",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/info/rfc8259/",
+        "retrieved_at": "2026-12-29T06:37:24Z",
+        "sha256": "4547e9662de0b8b353d0faf02f9dabf9af66bb19cb91e2352ef9b22e89843173",
+        "source": {
+          "id": "i8259",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 273535
+    },
+    "id2": {
+      "effective": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-02.txt",
+      "receipt": {
+        "capture": "31a7f4b6-3c23-4248-b860-0004d9aa654d",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-02.txt",
+        "retrieved_at": "2026-12-29T06:38:34Z",
+        "sha256": "655eb3c445015ba96f6d2ce94254427e6a448cc59c6bfb8db5799360ab3b6ca9",
+        "source": {
+          "id": "id2",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 28834
+    },
+    "id3": {
+      "effective": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-03.txt",
+      "receipt": {
+        "capture": "3a7444c6-db94-4731-859c-c9d713ce9894",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-03.txt",
+        "retrieved_at": "2026-12-29T06:38:34Z",
+        "sha256": "3f0d362104690a4cfa6e00c8a5c872bcda22c8c3237f31e3d7c61cd46ee17daf",
+        "source": {
+          "id": "id3",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 26782
+    },
+    "id4": {
+      "effective": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-04.txt",
+      "receipt": {
+        "capture": "2bccd5b5-5825-43ae-8793-4aabd1bf9776",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.ietf.org/archive/id/draft-ietf-jsonbis-rfc7159bis-04.txt",
+        "retrieved_at": "2026-12-29T06:38:34Z",
+        "sha256": "47883e9ef5bd16849011dffb381ffa82929bedb13e4f4280fe7ac79f9928eefd",
+        "source": {
+          "id": "id4",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 27621
+    },
+    "issue": {
+      "effective": "https://github.com/whatwg/html/issues/5652",
+      "receipt": {
+        "capture": "9144161a-1dfc-44bf-97c8-9ce11919e117",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/issues/5652",
+        "retrieved_at": "2026-12-29T06:39:13Z",
+        "sha256": "793c4cb5ea5ac9cc6e7ec97042bfa034ea8782c39cae1400ea5cd113083bafc2",
+        "source": {
+          "id": "issue",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 196628
+    },
+    "issues": {
+      "effective": "https://github.com/whatwg/html/issues?q=is%3Aissue%20in%3Atitle%20%22review%20draft%22",
+      "receipt": {
+        "capture": "94b58324-97ba-41cc-8501-c82ecd2073fc",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/issues?q=is%3Aissue%20in%3Atitle%20%22review%20draft%22",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "865ef86b0bb2f348f5d4df3940fb533e281f60ee8bb95032b63d9e996ad8eb52",
+        "source": {
+          "id": "issues",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 188024
+    },
+    "mou": {
+      "effective": "https://www.w3.org/2025/08/WHATWG-W3C-MOU_2025_update.html",
+      "receipt": {
+        "capture": "00dacf0b-743f-4c8c-ade7-7754b048c9de",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/2025/08/WHATWG-W3C-MOU_2025_update.html",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "51779a723cda6193edcb0d58968d85ff7637eb65e38ba38d8dac52b489d77545",
+        "source": {
+          "id": "mou",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 5139
+    },
+    "pr10062": {
+      "effective": "https://github.com/whatwg/html/pull/10062",
+      "receipt": {
+        "capture": "aa75fdb2-b9d1-42ab-8145-fdc5daff293b",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/10062",
+        "retrieved_at": "2026-12-29T06:39:33Z",
+        "sha256": "90d55a267247b6834db2f2a85908326754782d062b8e7cd22ec5559f3a4c27cc",
+        "source": {
+          "id": "pr10062",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 220380
+    },
+    "pr10480": {
+      "effective": "https://github.com/whatwg/html/pull/10480",
+      "receipt": {
+        "capture": "84923bfb-1bbe-45ee-b751-637984807fcb",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/10480",
+        "retrieved_at": "2026-12-29T06:39:33Z",
+        "sha256": "d789a738044ec094e220eec46524a901c008129d5a0a352c12ae3ea25201bee5",
+        "source": {
+          "id": "pr10480",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 218620
+    },
+    "pr10932": {
+      "effective": "https://github.com/whatwg/html/pull/10932",
+      "receipt": {
+        "capture": "b3fc019c-93d9-4645-85f5-127e5cc0210e",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/10932",
+        "retrieved_at": "2026-12-29T06:39:33Z",
+        "sha256": "f36772f5a62a2369692f278069b0f8fd61c520f211293c2211731aa4a1e0187d",
+        "source": {
+          "id": "pr10932",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212371
+    },
+    "pr11471": {
+      "effective": "https://github.com/whatwg/html/pull/11471",
+      "receipt": {
+        "capture": "7f7472b2-4753-482a-978e-f544f2d26ca0",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/11471",
+        "retrieved_at": "2026-12-29T06:39:34Z",
+        "sha256": "60a998aa55c99a3832dd73d264d5dbd811454bd374d758267de5fe2b559f5ca5",
+        "source": {
+          "id": "pr11471",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 216908
+    },
+    "pr3843": {
+      "effective": "https://github.com/whatwg/html/pull/3843",
+      "receipt": {
+        "capture": "e96d36d6-a920-41f3-a297-ff75a96bcedf",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/3843",
+        "retrieved_at": "2026-12-29T06:39:30Z",
+        "sha256": "83477ff988df86bd22118560f1dc84a593c6e05588c6edd9bbdc7865b0f35a5a",
+        "source": {
+          "id": "pr3843",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 217885
+    },
+    "pr4304": {
+      "effective": "https://github.com/whatwg/html/pull/4304",
+      "receipt": {
+        "capture": "c70097c2-526e-4e8a-8eb3-e966cfab5eaf",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/4304",
+        "retrieved_at": "2026-12-29T06:39:30Z",
+        "sha256": "91d56893d51209dc0b3f5743b5917060cd07d1865edad55f3c7c7ed397d0fc57",
+        "source": {
+          "id": "pr4304",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 267374
+    },
+    "pr4317": {
+      "effective": "https://github.com/whatwg/html/pull/4317",
+      "receipt": {
+        "capture": "4206b168-edac-41a5-9a03-d310749eea35",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/4317",
+        "retrieved_at": "2026-12-29T06:39:30Z",
+        "sha256": "ce521951d67a2d8114d55c74af67274784af07393290189353fc76543451f41e",
+        "source": {
+          "id": "pr4317",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 220920
+    },
+    "pr4777": {
+      "effective": "https://github.com/whatwg/html/pull/4777",
+      "receipt": {
+        "capture": "1dd269e1-29c8-443a-9d43-35d582eade09",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/4777",
+        "retrieved_at": "2026-12-29T06:39:30Z",
+        "sha256": "f43f4af7c37889c6bb9f4bc77cf82ed270261ee657c9ec2d9822ae6f7f4543ae",
+        "source": {
+          "id": "pr4777",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 217773
+    },
+    "pr5243": {
+      "effective": "https://github.com/whatwg/html/pull/5243",
+      "receipt": {
+        "capture": "591fa638-0b5e-4ae0-9dd8-83e6181a8d2c",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/5243",
+        "retrieved_at": "2026-12-29T06:39:31Z",
+        "sha256": "8584610dfcd797dc86ca727d664ed7c473a8a1b80d174687fb345860bf16d12f",
+        "source": {
+          "id": "pr5243",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 217821
+    },
+    "pr5745": {
+      "effective": "https://github.com/whatwg/html/pull/5745",
+      "receipt": {
+        "capture": "cf8b2e97-6e55-4cc6-85c5-fe2f0b709b53",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/5745",
+        "retrieved_at": "2026-12-29T06:39:31Z",
+        "sha256": "eb5c4e0ff10d63b76edb46d08b04536e11ab922dea266448e0c03f36e79cabde",
+        "source": {
+          "id": "pr5745",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 221721
+    },
+    "pr6308": {
+      "effective": "https://github.com/whatwg/html/pull/6308",
+      "receipt": {
+        "capture": "f71679ed-95a2-4063-a8fc-b4128d29e5f4",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/6308",
+        "retrieved_at": "2026-12-29T06:39:31Z",
+        "sha256": "0c47be60a07d8c96aef6d3c2e08818ef014a3d7cfc7fc8c42ed253ebc2f25bda",
+        "source": {
+          "id": "pr6308",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212523
+    },
+    "pr6878": {
+      "effective": "https://github.com/whatwg/html/pull/6878",
+      "receipt": {
+        "capture": "5537ac17-c711-46ec-9560-f8bbe6dda4e5",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/6878",
+        "retrieved_at": "2026-12-29T06:39:32Z",
+        "sha256": "d0f91e285daf40467813d828dc38080225f15bfe5cf25e3b0b87dd612ba583c5",
+        "source": {
+          "id": "pr6878",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212497
+    },
+    "pr7500": {
+      "effective": "https://github.com/whatwg/html/pull/7500",
+      "receipt": {
+        "capture": "b0b74a6d-a92d-49b5-8cd7-b5b11dce4e02",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/7500",
+        "retrieved_at": "2026-12-29T06:39:32Z",
+        "sha256": "921283cecfdf95575980d479ef0642084453d5633cf57b4b653c830b175eabf6",
+        "source": {
+          "id": "pr7500",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212240
+    },
+    "pr8116": {
+      "effective": "https://github.com/whatwg/html/pull/8116",
+      "receipt": {
+        "capture": "eac5ad5d-7300-4989-a439-dcf000608a00",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/8116",
+        "retrieved_at": "2026-12-29T06:39:32Z",
+        "sha256": "e59322852f3dd119e4ae4b0520cb6ff1f2af17adb8c2c89288775c34791e6265",
+        "source": {
+          "id": "pr8116",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212338
+    },
+    "pr8735": {
+      "effective": "https://github.com/whatwg/html/pull/8735",
+      "receipt": {
+        "capture": "0c8880ae-d9de-4900-83f5-15844983b2bd",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/8735",
+        "retrieved_at": "2026-12-29T06:39:32Z",
+        "sha256": "9f09fc62a539ee07721be82d34b505322c4e46f5e5448e814d29c8619fb0786e",
+        "source": {
+          "id": "pr8735",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212344
+    },
+    "pr9523": {
+      "effective": "https://github.com/whatwg/html/pull/9523",
+      "receipt": {
+        "capture": "9e709f03-df53-46b3-94b7-f358c35defa7",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pull/9523",
+        "retrieved_at": "2026-12-29T06:39:33Z",
+        "sha256": "446d4d80ed90e20a23ca4289fdd3343add2da66ec5ab78d8561223e8b167c69e",
+        "source": {
+          "id": "pr9523",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 212434
+    },
+    "prs": {
+      "effective": "https://github.com/whatwg/html/pulls?q=is%3Apr%20in%3Atitle%20%22review%20draft%22%20is%3Aclosed",
+      "receipt": {
+        "capture": "1f865adc-004d-4911-a4e7-f16a58304e03",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://github.com/whatwg/html/pulls?q=is%3Apr%20in%3Atitle%20%22review%20draft%22%20is%3Aclosed",
+        "retrieved_at": "2026-12-29T06:39:13Z",
+        "sha256": "379071e229d4738dc20c1c12aa3c0ab594ab44a210c67bc267933c0480c695a8",
+        "source": {
+          "id": "prs",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 271032
+    },
+    "r4627": {
+      "effective": "https://www.rfc-editor.org/rfc/rfc4627.txt",
+      "receipt": {
+        "capture": "5d4c966d-a882-4f1e-8ae6-74904e808aa5",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/rfc/rfc4627.txt",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "a31e840012e96413836c40f31d0506d355f3d9c4853e80d77240b59fff96518d",
+        "source": {
+          "id": "r4627",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 16319
+    },
+    "r7158": {
+      "effective": "https://www.rfc-editor.org/rfc/rfc7158.txt",
+      "receipt": {
+        "capture": "d57e1200-44c5-4758-b93e-704f9c06829f",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/rfc/rfc7158.txt",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "90519bf9be245bd7abd4250430855e352aba0316622d557ece15357f55019c69",
+        "source": {
+          "id": "r7158",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 27451
+    },
+    "r7159": {
+      "effective": "https://www.rfc-editor.org/rfc/rfc7159.txt",
+      "receipt": {
+        "capture": "afe1d0ba-fa47-43a2-9100-f4c4f6707276",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/rfc/rfc7159.txt",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "50aa72534210945457f5460a50f263c1d6cf87a3da8c814c1d9f54cb04f22342",
+        "source": {
+          "id": "r7159",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 27451
+    },
+    "r8259": {
+      "effective": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+      "receipt": {
+        "capture": "4185d54a-341e-44f9-9f2e-e75cb95ffddf",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+        "source": {
+          "id": "r8259",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 28360
+    },
+    "rindex": {
+      "effective": "https://www.rfc-editor.org/rfc-index.txt",
+      "receipt": {
+        "capture": "0cec0fa1-8206-4c52-ab38-2e56cb570c2b",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.rfc-editor.org/rfc-index.txt",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "54a729328dbb7cba7f222d2e9a7a49f54513cda1f4ff3f75f245a7f422e5e348",
+        "source": {
+          "id": "rindex",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 2035565
+    },
+    "wh": {
+      "effective": "https://www.w3.org/standards/history/html/",
+      "receipt": {
+        "capture": "b4a5a51b-465a-413c-ae4e-6b7ab7973aa9",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/standards/history/html/",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "fa597ef38d8dfc34c6d33154ce8a2f08dfd24db6e480fa91954971773d0a87a1",
+        "source": {
+          "id": "wh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 23918
+    },
+    "wh1": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2020-01/",
+      "receipt": {
+        "capture": "38ff6793-5f45-4394-9a29-befe6d92b3a7",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2020/CR-html-20200618/",
+        "retrieved_at": "2026-12-29T06:37:56Z",
+        "sha256": "34f0f15ad268f2c8eff8b4494d5fb343c075511dec06b0a34a2308d86fb10e49",
+        "source": {
+          "id": "wh1",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11593187
+    },
+    "wh2": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2020-01/",
+      "receipt": {
+        "capture": "e4bc9e62-6e81-474f-a016-b8fd627c8513",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2020/PR-html-20201222/",
+        "retrieved_at": "2026-12-29T06:37:57Z",
+        "sha256": "34f0f15ad268f2c8eff8b4494d5fb343c075511dec06b0a34a2308d86fb10e49",
+        "source": {
+          "id": "wh2",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11593187
+    },
+    "wh3": {
+      "effective": "https://html.spec.whatwg.org/review-drafts/2020-01/",
+      "receipt": {
+        "capture": "749761d1-d876-496b-a7bc-446affee0075",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2021/REC-html-20210128/",
+        "retrieved_at": "2026-12-29T06:37:56Z",
+        "sha256": "34f0f15ad268f2c8eff8b4494d5fb343c075511dec06b0a34a2308d86fb10e49",
+        "source": {
+          "id": "wh3",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 11593187
+    },
+    "wp": {
+      "effective": "https://whatwg.org/workstream-policy",
+      "receipt": {
+        "capture": "e08b8850-c123-410c-a3c5-f2a4bf30efd0",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://whatwg.org/workstream-policy",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "db89d3fdbfb0ddd4c568ede685e283cbb17cf368e069c6773e0babbb03d00ea8",
+        "source": {
+          "id": "wp",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 43765
+    },
+    "x1": {
+      "effective": "https://www.w3.org/TR/1998/REC-xml-19980210",
+      "receipt": {
+        "capture": "224ba9e7-ee74-432e-a194-4fa11d5800cf",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/1998/REC-xml-19980210",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "5afa70b532e93d8b9d389a9ad3caadfff0a6151b22e8efb8c235632939f9e6d1",
+        "source": {
+          "id": "x1",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 178484
+    },
+    "x2": {
+      "effective": "https://www.w3.org/TR/2000/REC-xml-20001006",
+      "receipt": {
+        "capture": "2bdc251f-b7c6-45bd-a948-cae73aa3a396",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2000/REC-xml-20001006",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "e5350fb462ada6babfc43d72263a955bddf78605180457c6e006886f60a89b67",
+        "source": {
+          "id": "x2",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 196460
+    },
+    "x3": {
+      "effective": "https://www.w3.org/TR/2004/REC-xml-20040204/",
+      "receipt": {
+        "capture": "8fc957b2-83a4-4ae8-a7e6-22fa3374d6fa",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2004/REC-xml-20040204/",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "a267cc198fd30063f58d3e628ba09b80cd58ce247d4914b13f13f7c5ca054079",
+        "source": {
+          "id": "x3",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 214117
+    },
+    "x4": {
+      "effective": "https://www.w3.org/TR/2006/REC-xml-20060816/",
+      "receipt": {
+        "capture": "2576c9e4-0d05-4aeb-a1de-a75b5382c9be",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2006/REC-xml-20060816/",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "a520bc8c34a6ae9a6b9f80440f0edc5d017c8562f6ec259d3888f2a2a3520021",
+        "source": {
+          "id": "x4",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 214369
+    },
+    "x970331": {
+      "effective": "https://www.w3.org/TR/WD-xml-lang-970331",
+      "receipt": {
+        "capture": "cf32e964-048d-4f55-baf8-95fa66874f35",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-lang-970331",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "9cce451f84c21db1535c8a9fa4f955f9d6000d71ab9b8291deaabf78ea1b94ca",
+        "source": {
+          "id": "x970331",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 210277
+    },
+    "x970630": {
+      "effective": "https://www.w3.org/TR/WD-xml-lang-970630",
+      "receipt": {
+        "capture": "97e4e376-3c00-40b7-99cc-96902a9a37a7",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-lang-970630",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "bc017255d47c0a33d65439cbc4464923bcf3f139d80b555b6dd46f696c6e3f70",
+        "source": {
+          "id": "x970630",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 214703
+    },
+    "x970807": {
+      "effective": "https://www.w3.org/TR/WD-xml-970807",
+      "receipt": {
+        "capture": "6c0503ea-cb48-4c04-b85b-af52b492d46d",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-970807",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "2589d9b4d232c2b292a0df4f56baec97cd68338ec2d8210fe5807d807b6a3d37",
+        "source": {
+          "id": "x970807",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 163993
+    },
+    "x971117": {
+      "effective": "https://www.w3.org/TR/WD-xml-971117",
+      "receipt": {
+        "capture": "e04462ef-40d8-4b64-82d9-858bbf3bbfbd",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-971117",
+        "retrieved_at": "2026-12-29T06:38:55Z",
+        "sha256": "387ad6b9d2bf905f7f11bf0de190d77071021195f0598d094df4d5a5fdc12b64",
+        "source": {
+          "id": "x971117",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 168114
+    },
+    "xa": {
+      "effective": "https://www.w3.org/TR/WD-xml-970807.html",
+      "receipt": {
+        "capture": "b8277c32-a458-4ab2-992b-beb7accd99af",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-970807.html",
+        "retrieved_at": "2026-12-29T06:39:12Z",
+        "sha256": "af6de43890f479e5fc1e9f789d9fc83f174101816d80e5c94b30461e0fe3ef02",
+        "source": {
+          "id": "xa",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 220482
+    },
+    "xe": {
+      "effective": "https://www.w3.org/XML/xml-V10-5e-errata",
+      "receipt": {
+        "capture": "1db58aa3-2c9c-4922-9fad-983f1e601f2d",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/xml-V10-5e-errata",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "385dfaa3b3500c1fc6b0a500abf1e180c8b8a0faf9298e6e1a9004a2da9a1311",
+        "source": {
+          "id": "xe",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 8853
+    },
+    "xe1": {
+      "effective": "https://www.w3.org/XML/xml-19980210-errata",
+      "receipt": {
+        "capture": "fefeeb4c-cf28-4798-9205-3cac0358d0b3",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/xml-19980210-errata",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "2613f86975aed97a3ef9681d7ad30830cad5d62987937bbd3cf344589699bec1",
+        "source": {
+          "id": "xe1",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 110326
+    },
+    "xe2": {
+      "effective": "https://www.w3.org/XML/xml-V10-2e-errata",
+      "receipt": {
+        "capture": "36349636-0c20-4804-be39-a06ebeb78650",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/xml-V10-2e-errata",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "0b45829a614466224569ab1d1cdbf579ab03ffdc0d6a039d544554edf2e64731",
+        "source": {
+          "id": "xe2",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 82656
+    },
+    "xe3": {
+      "effective": "https://www.w3.org/XML/xml-V10-3e-errata",
+      "receipt": {
+        "capture": "8045dca4-0b2e-4b90-9dd7-e5f90e72435f",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/xml-V10-3e-errata",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "2daf25d27c8992d30aa8ea05f81552842806a5fc4c6f598a4951576994f318af",
+        "source": {
+          "id": "xe3",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 22734
+    },
+    "xe4": {
+      "effective": "https://www.w3.org/XML/xml-V10-4e-errata",
+      "receipt": {
+        "capture": "e570f762-595f-420a-a370-1e293b393f53",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/XML/xml-V10-4e-errata",
+        "retrieved_at": "2026-12-29T06:37:25Z",
+        "sha256": "1397f01f4da75f8842ddcea5be21abb32be4e7a79ffc061b82d9f7678b96e93a",
+        "source": {
+          "id": "xe4",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 36851
+    },
+    "xh": {
+      "effective": "https://www.w3.org/standards/history/xml/",
+      "receipt": {
+        "capture": "4cdfd4a8-869c-4d91-997f-873ebe0b1946",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/standards/history/xml/",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "e44cdcd84d65d50e6b745b0f47d92646904691e9390fd016d4a7c031c088082f",
+        "source": {
+          "id": "xh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 24618
+    },
+    "xml": {
+      "effective": "https://www.w3.org/TR/2008/REC-xml-20081126/",
+      "receipt": {
+        "capture": "2ff79388-ec42-402e-b1c3-adf0442f10e2",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2008/REC-xml-20081126/",
+        "retrieved_at": "2026-12-29T06:36:20Z",
+        "sha256": "f58a4b9e1e5b8bac13fb55c4e5c7c8c5e2c176aa45ee68e2f1ab2498511927ec",
+        "source": {
+          "id": "xml",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 219926
+    },
+    "xp2": {
+      "effective": "https://www.w3.org/TR/2000/WD-xml-2e-20000814",
+      "receipt": {
+        "capture": "c2ba2f4b-fd5c-4af2-bc63-6f0db7766ce4",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2000/WD-xml-2e-20000814",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "b0a481bdc04a7e4d0ac5a63d7f4f6ade9832bf837feb50ee6e80f87027b198aa",
+        "source": {
+          "id": "xp2",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 202143
+    },
+    "xp3": {
+      "effective": "https://www.w3.org/TR/2003/PER-xml-20031030/",
+      "receipt": {
+        "capture": "4f314494-5197-4029-b8b2-04b205aba1c1",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2003/PER-xml-20031030",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "3b92fe9826ac7ed77b97e5b717b218a94b3056e4cebaafd662f9928863594d3f",
+        "source": {
+          "id": "xp3",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 214029
+    },
+    "xp4": {
+      "effective": "https://www.w3.org/TR/2006/PER-xml-20060614/",
+      "receipt": {
+        "capture": "093bfbcc-9285-455b-a2f6-cdd496ebefa6",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2006/PER-xml-20060614",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "f5f5b02ce41ab968edae08922a811299f2a51c65f4223d7a013413def0c7e3ac",
+        "source": {
+          "id": "xp4",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 216348
+    },
+    "xp5": {
+      "effective": "https://www.w3.org/TR/2008/PER-xml-20080205/",
+      "receipt": {
+        "capture": "e8094e4a-f7fb-43a7-bf01-a9ecd96c5ad4",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/2008/PER-xml-20080205/",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "4a8d5a3dd3e823c3ba04ac8281c4a19ea954e2304ac9b32de0921dca4638f111",
+        "source": {
+          "id": "xp5",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 221751
+    },
+    "xpr": {
+      "effective": "https://www.w3.org/TR/PR-xml-971208",
+      "receipt": {
+        "capture": "d5f1963e-688d-4218-867b-3800cf732e58",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/PR-xml-971208",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "c789ddd4f8dcd10e0f677330ee3d29b69ca54df85801c7c3eb5487d07c69797f",
+        "source": {
+          "id": "xpr",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 171873
+    },
+    "xwd": {
+      "effective": "https://www.w3.org/TR/WD-xml-961114",
+      "receipt": {
+        "capture": "68f4784c-796a-4828-9dc4-4d9a8f3eec42",
+        "event": "direct-inspection",
+        "execution": "/root/reverse",
+        "locator": "https://www.w3.org/TR/WD-xml-961114",
+        "retrieved_at": "2026-12-29T06:38:33Z",
+        "sha256": "5e2901af8be7d3e6ab690dc4a286b048c112f1b07281141fa8a54cf1f9c4e52a",
+        "source": {
+          "id": "xwd",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      "size": 122822
+    }
+  },
+  "task": "SI-1 blind reverse challenge"
+}
