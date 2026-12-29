@@ -1,0 +1,604 @@
+[
+  {
+    "operation": "resolve",
+    "case": "positive",
+    "inputs": {
+      "issuer": "A",
+      "designation": "X",
+      "part": "1",
+      "edition": "1",
+      "published": ""
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "17171717171717171717171717171717"
+        ],
+        "unresolved": [],
+        "excluded": [
+          "28282828282828282828282828282828",
+          "39393939393939393939393939393939",
+          "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+          "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b",
+          "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+        ]
+      }
+    }
+  },
+  {
+    "operation": "resolve",
+    "case": "negative",
+    "inputs": {
+      "issuer": "A",
+      "designation": "X",
+      "part": "1",
+      "edition": "8",
+      "published": ""
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [],
+        "unresolved": [],
+        "excluded": [
+          "17171717171717171717171717171717",
+          "28282828282828282828282828282828",
+          "39393939393939393939393939393939",
+          "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+          "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b",
+          "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+        ]
+      }
+    }
+  },
+  {
+    "operation": "resolve",
+    "case": "boundary",
+    "inputs": {
+      "issuer": "A",
+      "designation": "X",
+      "part": "1",
+      "edition": "",
+      "published": ""
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "17171717171717171717171717171717",
+          "28282828282828282828282828282828",
+          "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+        ],
+        "unresolved": [],
+        "excluded": [
+          "39393939393939393939393939393939",
+          "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b",
+          "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+        ]
+      }
+    }
+  },
+  {
+    "operation": "resolve",
+    "case": "conflict",
+    "inputs": {
+      "issuer": "A",
+      "designation": "Y",
+      "part": "1",
+      "edition": "4",
+      "published": ""
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": {
+        "matched": [],
+        "unresolved": [
+          "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+        ],
+        "excluded": [
+          "17171717171717171717171717171717",
+          "28282828282828282828282828282828",
+          "39393939393939393939393939393939",
+          "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+          "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+        ]
+      }
+    }
+  },
+  {
+    "operation": "status",
+    "case": "positive",
+    "inputs": {
+      "id": "17171717171717171717171717171717",
+      "day": 737457
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "effective"
+    }
+  },
+  {
+    "operation": "status",
+    "case": "negative",
+    "inputs": {
+      "id": "17171717171717171717171717171717",
+      "day": 737455
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "published"
+    }
+  },
+  {
+    "operation": "status",
+    "case": "boundary",
+    "inputs": {
+      "id": "17171717171717171717171717171717",
+      "day": 737456
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "effective"
+    }
+  },
+  {
+    "operation": "status",
+    "case": "conflict",
+    "inputs": {
+      "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c",
+      "day": 737456
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "assemble",
+    "case": "positive",
+    "inputs": {
+      "id": "28282828282828282828282828282828"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "39393939393939393939393939393939"
+      ]
+    }
+  },
+  {
+    "operation": "assemble",
+    "case": "negative",
+    "inputs": {
+      "id": "17171717171717171717171717171717"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "assemble",
+    "case": "boundary",
+    "inputs": {
+      "id": "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "assemble",
+    "case": "conflict",
+    "inputs": {
+      "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": [
+        "39393939393939393939393939393939"
+      ]
+    }
+  },
+  {
+    "operation": "replaces",
+    "case": "positive",
+    "inputs": {
+      "id": "28282828282828282828282828282828"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        {
+          "link": {
+            "relation": "replaces",
+            "id": "17171717171717171717171717171717",
+            "evidence": [
+              "fixture-28282828282828282828282828282828"
+            ]
+          },
+          "resolved": true,
+          "label": "Old"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "replaces",
+    "case": "negative",
+    "inputs": {
+      "id": "17171717171717171717171717171717"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "replaces",
+    "case": "boundary",
+    "inputs": {
+      "id": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "replaces",
+    "case": "conflict",
+    "inputs": {
+      "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": [
+        {
+          "link": {
+            "relation": "replaces",
+            "id": "28282828282828282828282828282828",
+            "evidence": [
+              "fixture-6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c",
+              "conflict"
+            ]
+          },
+          "resolved": true,
+          "label": "Current"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "updates",
+    "case": "positive",
+    "inputs": {
+      "id": "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        {
+          "link": {
+            "relation": "updates",
+            "id": "28282828282828282828282828282828",
+            "evidence": [
+              "fixture-4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+            ]
+          },
+          "resolved": true,
+          "label": "Current"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "updates",
+    "case": "negative",
+    "inputs": {
+      "id": "17171717171717171717171717171717"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "updates",
+    "case": "boundary",
+    "inputs": {
+      "id": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "updates",
+    "case": "conflict",
+    "inputs": {
+      "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": [
+        {
+          "link": {
+            "relation": "updates",
+            "id": "17171717171717171717171717171717",
+            "evidence": [
+              "fixture-6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c",
+              "conflict"
+            ]
+          },
+          "resolved": true,
+          "label": "Old"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "partially-replaces",
+    "case": "positive",
+    "inputs": {
+      "id": "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        {
+          "link": {
+            "relation": "partially-replaces",
+            "id": "17171717171717171717171717171717",
+            "evidence": [
+              "fixture-4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+            ]
+          },
+          "resolved": true,
+          "label": "Old"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "partially-replaces",
+    "case": "negative",
+    "inputs": {
+      "id": "17171717171717171717171717171717"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "partially-replaces",
+    "case": "boundary",
+    "inputs": {
+      "id": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "partially-replaces",
+    "case": "conflict",
+    "inputs": {
+      "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": [
+        {
+          "link": {
+            "relation": "partially-replaces",
+            "id": "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+            "evidence": [
+              "fixture-6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c",
+              "conflict"
+            ]
+          },
+          "resolved": true,
+          "label": "Integrated"
+        }
+      ]
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "positive",
+    "inputs": {
+      "left": "17171717171717171717171717171717",
+      "right": "28282828282828282828282828282828"
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": {
+        "issuer": {
+          "left": "A",
+          "right": "A",
+          "equal": true
+        },
+        "designation": {
+          "left": "X",
+          "right": "X",
+          "equal": true
+        },
+        "part": {
+          "left": "1",
+          "right": "1",
+          "equal": true
+        },
+        "edition": {
+          "left": "1",
+          "right": "2",
+          "equal": false
+        },
+        "published": {
+          "left": "2020-01-01",
+          "right": "2020-01-01",
+          "equal": true
+        },
+        "effective": {
+          "left": "2020-02-01",
+          "right": "2020-02-01",
+          "equal": true
+        },
+        "withdrawn": {
+          "left": "2022-01-01",
+          "right": null,
+          "equal": null
+        }
+      }
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "negative",
+    "inputs": {
+      "left": "28282828282828282828282828282828",
+      "right": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": {
+        "issuer": {
+          "left": "A",
+          "right": "B",
+          "equal": false
+        },
+        "designation": {
+          "left": "X",
+          "right": "X",
+          "equal": true
+        },
+        "part": {
+          "left": "1",
+          "right": "1",
+          "equal": true
+        },
+        "edition": {
+          "left": "2",
+          "right": "1",
+          "equal": false
+        },
+        "published": {
+          "left": "2020-01-01",
+          "right": "2020-01-01",
+          "equal": true
+        },
+        "effective": {
+          "left": "2020-02-01",
+          "right": null,
+          "equal": null
+        },
+        "withdrawn": {
+          "left": null,
+          "right": null,
+          "equal": null
+        }
+      }
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "boundary",
+    "inputs": {
+      "left": "17171717171717171717171717171717",
+      "right": "17171717171717171717171717171717"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "issuer": {
+          "left": "A",
+          "right": "A",
+          "equal": true
+        },
+        "designation": {
+          "left": "X",
+          "right": "X",
+          "equal": true
+        },
+        "part": {
+          "left": "1",
+          "right": "1",
+          "equal": true
+        },
+        "edition": {
+          "left": "1",
+          "right": "1",
+          "equal": true
+        },
+        "published": {
+          "left": "2020-01-01",
+          "right": "2020-01-01",
+          "equal": true
+        },
+        "effective": {
+          "left": "2020-02-01",
+          "right": "2020-02-01",
+          "equal": true
+        },
+        "withdrawn": {
+          "left": "2022-01-01",
+          "right": "2022-01-01",
+          "equal": true
+        }
+      }
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "conflict",
+    "inputs": {
+      "left": "17171717171717171717171717171717",
+      "right": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": {
+        "issuer": {
+          "left": "A",
+          "right": "A",
+          "equal": true
+        },
+        "designation": {
+          "left": "X",
+          "right": "Y",
+          "equal": false
+        },
+        "part": {
+          "left": "1",
+          "right": "1",
+          "equal": true
+        },
+        "edition": {
+          "left": "1",
+          "right": null,
+          "equal": null
+        },
+        "published": {
+          "left": "2020-01-01",
+          "right": "2020-01-01",
+          "equal": true
+        },
+        "effective": {
+          "left": "2020-02-01",
+          "right": "2020-02-01",
+          "equal": true
+        },
+        "withdrawn": {
+          "left": "2022-01-01",
+          "right": null,
+          "equal": null
+        }
+      }
+    }
+  }
+]

@@ -4,7 +4,7 @@ Specification Index is intended to identify an authoritative document independen
 
 ## Development status
 
-This repository is in preparation for development. The descriptions and examples below describe intended scope; they do not assert that a dataset, implementation, research result, qualification process, or release exists.
+The offline implementation currently uses six synthetic records only. There is no qualified dataset, independent approval, license grant or release. The [research plan](research/plan.md) defines the next phase after protected adoption.
 
 ## Purpose
 
@@ -67,3 +67,62 @@ The [index policy](https://github.com/software-commons/.github/blob/main/docs/IN
 - [format-index](https://github.com/software-commons/format-index) — Define what data can be exchanged without loss of required meaning.
 - [protocol-index](https://github.com/software-commons/protocol-index) — Specify how endpoints communicate and coordinate behavior.
 - [Software Commons governance](https://github.com/software-commons/.github) — shared mission, policies and standards.
+
+## Run the offline fixture
+
+Use Python 3.12 and separate clean checkouts of software-commons/.github at
+`2db0a594e7dbc50c62659c9e306e9c2e3c48a0da` (standard) and
+software-commons/commons-engine at `a86b40ced8a6c064b47033a14bcfcbd16f16a35f` (reader).
+These are the initial interpretation pins. Archive both for replay. The evidence
+validator uses a separate .github checkout at the SCES baseline in AGENTS.md (policy).
+From a fresh virtual environment with those three directories beside this checkout, run
+
+```sh
+python -m pip install -r ../standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
+python -m pip install --no-index --no-build-isolation --no-deps ../reader
+python -I -B ../policy/tools/sces/validate.py --repo .
+python -I -B tools/bootstrap.py
+python -B -m unittest discover -s tests -v
+python -B tools/fixture.py ../demo
+python -I -B ../standard/tools/qualification/knowledge.py ../demo ../demo/cases.json --fixture
+python -I -B examples/consumer.py ../demo
+python -m commons_engine ../demo
+```
+
+The generated knowledge.json binds records.json, schema.json and cases.json.
+The input fingerprint is a truncated synthetic SHA-256, never a release commit.
+The five illustrative consumer roles share a local reader and return traces
+without claiming external identifiers or compliance.
+
+| Question | Operation and limits |
+| --- | --- |
+| Exact citation | resolve filters issuer, designation, part, edition and literal publication date. Empty edition or date leaves that field open. Preserve all matches and unresolved rows. |
+| Status | status accepts a Gregorian ordinal day from date.toordinal(). The fixture treats absent withdrawal as no recorded withdrawal within its closed history. Missing effectiveness stays unknown. |
+| Lineage | updates, replaces and partially-replaces traverse direct outgoing edges. No transitive equivalence is implied. |
+| Edition contents | assemble returns the supplement IDs to append to the base in the fixture snapshot. It omits incorporated items and does not reconstruct text. |
+| Reference verification | compare reports field equality and unknowns. No ranking, product recommendations, certification or clause-level decisions are supported. |
+
+## Registry and governance
+
+Synthetic inputs live only in tests/fixtures/entities and use schemas/domain/fixture.json.
+Allocate opaque 32-character lowercase hexadecimal IDs and shard by the first
+two characters. One file per ID keeps unrelated bytes unchanged. Preserve old
+names as aliases, retain retired records and assign distinct IDs for splits,
+merges and new editions. Record outgoing relations and derive reverse views.
+Add a fixture by copying the schema fields into its own shard and updating
+the explicit expected cases for the new population. The disputed flag is
+only a synthetic conflict control.
+
+Production admission requires a candidate and disposition in registry/candidates,
+permanent identity and kind in registry/entities/<shard>/<id>.json, exact
+eligible claim revisions for labels, attributes and links, rights and inspection
+boundaries, and dated registry/coverage/current.json and snapshots. Keep
+evidence under sces and domain schemas under schemas/domain. The fixture schema
+cannot establish production eligibility.
+
+The main ruleset requires an independent approving review and strict GitHub
+Actions checks for Evidence / SCES validation and Specification validation.
+Adoption awaits reviewed integration. The bootstrap guard blocks production
+selection until protected interpretation qualification is installed. Preserve
+both checks when adding the report-bound knowledge caller. No publication
+authority follows from CI or from fixture results.
