@@ -1,0 +1,18 @@
+{
+  "id": "28282828282828282828282828282828",
+  "label": "Current",
+  "aliases": [],
+  "issuer": "A",
+  "designation": "X",
+  "part": "1",
+  "edition": "2",
+  "kind": "edition",
+  "published": "2020-01-01",
+  "effective": "2020-02-01",
+  "withdrawn": null,
+  "relations": {
+    "replaces": [
+      "17171717171717171717171717171717"
+    ]
+  }
+}

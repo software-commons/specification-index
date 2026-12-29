@@ -1,0 +1,45 @@
+name: Specification
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  domain:
+    name: Specification validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - run: python -I -B tools/bootstrap.py
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/.github
+          ref: 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
+          path: standard
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/commons-engine
+          ref: a86b40ced8a6c064b47033a14bcfcbd16f16a35f
+          path: reader
+          persist-credentials: false
+      - name: Install the pinned reader and interpretation tooling
+        run: |
+          test "$(git -C standard rev-parse HEAD)" = 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
+          test "$(git -C reader rev-parse HEAD)" = a86b40ced8a6c064b47033a14bcfcbd16f16a35f
+          python -I -m pip install -r standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
+          python -I -m pip install --no-index --no-build-isolation --no-deps ./reader
+      - name: Synthetic fixtures only
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B tools/fixture.py "$RUNNER_TEMP/demo"
+          python -I -B standard/tools/qualification/knowledge.py "$RUNNER_TEMP/demo" "$RUNNER_TEMP/demo/cases.json" --fixture
+          python -I -B examples/consumer.py "$RUNNER_TEMP/demo" > "$RUNNER_TEMP/results.json"

@@ -1,0 +1,20 @@
+{
+  "id": "39393939393939393939393939393939",
+  "label": "Correction",
+  "aliases": [],
+  "issuer": "A",
+  "designation": "X-C",
+  "part": "1",
+  "edition": "C",
+  "kind": "corrigendum",
+  "published": "2020-01-01",
+  "effective": "2020-02-01",
+  "withdrawn": null,
+  "relations": {
+    "targets": [
+      "28282828282828282828282828282828",
+      "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+      "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c"
+    ]
+  }
+}

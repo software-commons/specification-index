@@ -1,0 +1,25 @@
+{
+  "id": "6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c",
+  "label": "Disputed",
+  "aliases": [],
+  "issuer": "A",
+  "designation": "Y",
+  "part": "1",
+  "edition": "4",
+  "kind": "edition",
+  "published": "2020-01-01",
+  "effective": "2020-02-01",
+  "withdrawn": null,
+  "relations": {
+    "updates": [
+      "17171717171717171717171717171717"
+    ],
+    "replaces": [
+      "28282828282828282828282828282828"
+    ],
+    "partially-replaces": [
+      "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a"
+    ]
+  },
+  "disputed": true
+}

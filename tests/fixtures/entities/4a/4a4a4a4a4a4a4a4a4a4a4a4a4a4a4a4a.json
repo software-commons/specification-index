@@ -1,0 +1,24 @@
+{
+  "id": "4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a",
+  "label": "Integrated",
+  "aliases": [],
+  "issuer": "A",
+  "designation": "X",
+  "part": "1",
+  "edition": "3",
+  "kind": "consolidation",
+  "published": "2020-01-01",
+  "effective": "2021",
+  "withdrawn": null,
+  "relations": {
+    "incorporates": [
+      "39393939393939393939393939393939"
+    ],
+    "updates": [
+      "28282828282828282828282828282828"
+    ],
+    "partially-replaces": [
+      "17171717171717171717171717171717"
+    ]
+  }
+}
