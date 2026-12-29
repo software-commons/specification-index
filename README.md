@@ -9,6 +9,13 @@ JSON RFCs, XML 1.0, HTML publication history and targeted W3C Process and HTTP c
 The [coverage register](registry/coverage/current.json) records limits. The SCES
 selection is a candidate input, not a public release or certification.
 
+[Citation review](docs/citation-review.md) covers rules 1.0.1 and projection schema 1.1.0.
+The 1.0.0 evidence selection remains unchanged. Use the new manifest digest.
+For dated reports use examples.offline.verified_on with an exact target ID and
+an ISO date. Invalid references raise ValueError. In inspect, null verified_then
+means outside the report inventory. Check report_status before interpreting an
+empty list. An unresolved XML register cannot establish absence.
+
 ## Try an exact citation
 
 With Commons Engine 1.1.1 installed, use these offline commands from this directory.
@@ -17,7 +24,7 @@ With Commons Engine 1.1.1 installed, use these offline commands from this direct
 python -m commons_engine knowledge
 python -m commons_engine knowledge resolve --input '{"issuer":"RFC-Editor","designation":"RFC","part":"","edition":"7159","published":""}'
 python -m commons_engine knowledge successors --input '{"id":"RFC 7230"}'
-python -I -B examples/offline.py knowledge --sha256 26a01b066f384514927f432d4aad50985203db44237fe4d49f2e347a3eaa993c
+python -I -B examples/offline.py knowledge --sha256 afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497
 ```
 
 The last command exercises five illustrative downstream roles without importing publisher code.

@@ -21,3 +21,21 @@ Follow direct replaces, partially-replaces, updates, targets and incorporates in
 Assemble appends current verified reports and XML errata registers to the resolved base for inspection. Registers contain proposals, not necessarily approved changes. Incorporated material is already represented in the edition. Use reports to inspect rejected, held or pending items and their targets. Verified-on filters exact targets by the latest dated disposition through a chosen day. Same-day reporting and verification count as verification. Conflicting terminal outcomes remain unresolved. Undated registers do not yield dated verification. The day is an event cutoff within this package. To reconstruct what a consumer knew, pin the earlier package digest separately.
 
 The rich inventory and coverage report disclose the search frame, exclusions and unobserved dimensions. No independent approval can be inferred from a local digest. Missing mappings, changed evidence, unresolved contradiction, withdrawal or expiry require a new review before current reliance.
+
+## Citation and report boundaries
+
+Rules 1.0.1 use projection schema 1.1.0 over the unchanged SI-1 source schema.
+Available lists the optional fields supplied by selected facts. First test every
+known constraint. Any contradiction excludes the identity regardless of other
+gaps. Only compatible rows can be unresolved for missing requested fields.
+Inspect matched and unresolved lists separately. Accept one match only when no
+unresolved alternative remains. Unqualified describes the absence of live approval.
+
+Only exact IDs in the selected targets relation support a report query. This
+covers RFC 4627, 7159 and 8259 and XML 1.0 editions 1 through 5. Labels require
+prior resolution. Blank, missing or out-of-scope IDs and invalid ordinals
+leave every row unresolved. Never count such results. A valid target can have
+zero verified reports on a date. Undated XML registers remain unresolved and
+cannot establish absence. Reports here are RFC errata and XML registers only.
+No independent amendment, addendum, corrigendum or complete survey of other
+instruments is implied. Current assembly must never backdate a later correction.

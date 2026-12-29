@@ -1,0 +1,42 @@
+{
+  "SCES": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "SCIRS": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+  "assessment": {
+    "applicability": "Initial all non-errata hypothesis too broad. Only 26 selected target edges document scope for counts. Three RFCs have 21 individual reports. Five XML editions have undated registers, unresolved. No evidence for zero outside these eight IDs. 154 direct and client tests over 77 IDs/labels x two days all passed.",
+    "authenticity": "Reopened 91 retained bodies by matching original receipt, publisher locator and preserved digest. Not independent acquisition or corroboration.",
+    "contradiction": "Adverse headers for 9110 and 9112 qualified by explicit portions in abstracts. Partial replacement from 2022-06-06. 7159 retained and obsoleted on 2017-12-13. 8259 five current reports remain separate from zero verified 2026-05-27 then five next day. Excluded unselected reports and held/rejected notices from positive counts.",
+    "integrity": "Matched 875 claim bytes and registry bindings. All candidate attachments verified. Bindings file maps source dependencies to current reopens.",
+    "interpretation": "Independent set difference and gap partition over 3624 queries x 74 identities, zero differences. All six client answers Published and unqualified on issue day with part, edition, date, issuer and designation evidence. Retain exact designation, alias or series from method. Initial label hypothesis withdrawn because display strings have no such authority. Reconciled expectations saved before candidate calls.",
+    "limits": "No general conformance, legal effect, universal coverage, live approval, or independent re-admission of unchanged claims. Initial extraction mistook prose EID reference for heading, corrected before freeze. First replay omitted nested selection file, corrected before evaluation. See review.log.",
+    "relevance": "RFC 7230 section 1 positions, six IETF history dates, RFC Editor reports for 4627,7159,8259 and W3C XML errata register headings. No new factual admissions."
+  },
+  "completed": "2026-12-29T21:12:26.893924+00:00",
+  "decision": "Accept scoped interpretation on these bytes only. No publication or current trust. Recheck changed bytes, selections, supersession or issuer corrections before reliance.",
+  "evidence": {
+    "bindings.json": "926ac5eaba0332d72b23db6604785f75aab41283b9f6c4b7ba46e17d48c26474",
+    "catalog.json": "d4631833f973a436aaebb7a52d0167cac9ba653a0d0ada6daa63963e8dbbd00e",
+    "claims.json": "bbb767767835b22606abb2300b1e60463d581c01a0b0e0d1c9009f895f31e217",
+    "freeze.py": "ca44bf7c1da7f3fa47f9470e021a1d58918cd4b680f41ef06d57de0b672a725b",
+    "inspection.jsonl": "1fb56a80b2f0f98de32c654b9012b7ad6f0153d72ca81ab906643b331d5ecbc8",
+    "oracle.json": "09b741a21232efbea326c39ef9653150a1d45f1663a539c89ed1e10e087ca58f",
+    "reports.json": "3b3d0d1bf7f8a6e5f76eb299ff192c483008be18880efeba9ff45ade6c7aa567",
+    "sources.json": "9e6f26625b562273c2125c114c437f959b7ddcbf370a6899c3a544dcf133bdf4"
+  },
+  "execution": "01a2c3a0-81cb-7953-93d6-7498daf00096/root/citation_science",
+  "expires": "2027-03-29T00:00:00Z",
+  "files": {
+    "base.py": "899f900feea69b700b1ef15306da3dfde89ddd1d321858acedb5248e956c3c48",
+    "open_raw.py": "d888fd595c473659c818191244924ea3f86b44e47860a177e4d27efc5d292c32",
+    "read.py": "b22355c84ed5b8fa7a9fe2ce49c057f72015e2c3035f88d5bb0a01af2218a737",
+    "reconciled.json": "7b15508d7bca119e21e72e50c69c7ab2a4ba80d4cc8e899454b86dedafcd6c1a",
+    "review.py": "a54b71d567339acad672ec963ac87a059ca915870b280b5aabb31101cf55c2d3",
+    "review2.log": "5a1c58de5da4b4ebcf58571dd3680c564d61a6d80e205a29a23826a50833bb16",
+    "scope.json": "6ea13bd48bdab6d5b3d3b9dcae1802338991becdd2b0646f431ede92ddde88ae",
+    "xml.py": "a9b896a7b45ac9688db5f70653801391199f04892ef4b1d6af28dcd975243be8"
+  },
+  "harness": "Codex GPT-6, separate reviewer, same model family",
+  "knowledge": "afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497",
+  "offline": "6b6e5065d34d808fec989fe30122c12fbe049d272898c16d122068a0f1739fc0",
+  "reader": "a86b40ced8a6c064b47033a14bcfcbd16f16a35f",
+  "start_bound": "2026-12-29T21:07:20Z"
+}

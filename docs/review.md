@@ -1,4 +1,6 @@
-# SI-1 candidate review
+# Historical SI-1 candidate review
+
+For the corrected interpretation see [citation review](citation-review.md).
 
 Review [decision](../research/acceptance/decision.md), [proof](../research/acceptance/proof.json)
 and [receipts](../research/acceptance/receipts.jsonl). The independent execution

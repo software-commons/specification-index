@@ -29,7 +29,7 @@ def optional(key):
     return {"if": [{"eq": [arg(key), const("")]}, const(True), {"eq": [field(key), arg(key)]}]}
 
 
-def rules(depth):
+def rules(depth, targets):
     def op(kind, text, **details):
         return dict(kind=kind, explanation=text, evidence=[POLICY], **details)
 
@@ -41,22 +41,29 @@ def rules(depth):
     for index in range(depth):
         state = {"if": [{"lte": [field(f"day-{index}"), arg("day")]},
                         field(f"action-{index}"), state]}
-    match = {"all": [{"eq": [field("issuer"), arg("issuer")]},
-                     {"contains": [field("names"), arg("designation")]},
-                     optional("edition")]}
-    resolve = {"if": [match, {"if": [optional("part"), optional("published"), const(False)]}, const(False)]}
+    # The reader records every missing fact read, even in a false conjunction.
+    # Reject contradictions before evaluating the requested absent facts.
+    criteria = ("edition", "part", "published")
+    compatible = {"all": [
+        {"eq": [field("issuer"), arg("issuer")]},
+        {"contains": [field("names"), arg("designation")]},
+        *[{"if": [{"contains": [field("available"), const(k)]}, optional(k), const(True)]}
+          for k in criteria],
+    ]}
+    resolve = {"if": [compatible, {"all": [optional(k) for k in criteria]}, const(False)]}
     targeted = {"contains": [field("base-ids"), arg("base")]}
     verified_state = const(False)
     for index in range(depth):
         verified_state = {"if": [{"lte": [field(f"day-{index}"), arg("day")]},
                                   field(f"verified-{index}"), verified_state]}
     verified = {"if": [targeted, verified_state, const(False)]}
-    valid = {"all": [{"lte": [const(1), arg("day")]}, {"lt": [arg("day"), const(AFTER)]}]}
+    valid = {"all": [{"contains": [const(sorted(targets)), arg("base")]},
+                     {"lte": [const(1), arg("day")]}, {"lt": [arg("day"), const(AFTER)]}]}
     ops = {
-        "verified-on": op("filter", "Verified errata by exact base ID and Gregorian ordinal day. Undated registers and invalid days are unresolved. Supply a resolved base ID.",
+        "verified-on": op("filter", "Verified reports through the Gregorian ordinal day. Only exact IDs targeted by selected reports are eligible. Invalid bases or days leave every row unresolved. Undated registers remain unresolved.",
                           inputs={"base": "string", "day": "integer"},
                           expression={"if": [valid, verified, field("outside-scope")]}),
-        "resolve": op("filter", "Exact issuer and designation, series or registered alias. Empty part, edition or publication date is unconstrained. Keep every match.",
+        "resolve": op("filter", "Exact issuer and designation, series or registered alias. Empty part, edition or publication date is unconstrained. A known mismatch excludes even with missing fields. Otherwise a missing requested field is unresolved. Keep every match.",
                       inputs=dict.fromkeys(["issuer", "designation", "part", "edition", "published"], "string"),
                       expression=resolve),
         "status": op("rule", "Last status, publication, printed expiry or replacement action on or before Gregorian ordinal day. No inference of continued force or effectiveness.",
@@ -77,6 +84,7 @@ def rules(depth):
     for name in sorted(EDGES | {"successors", "reports"}):
         ops[name] = op("traverse", f"Direct {name} links only. Updates include retirement notes. See partition facts for limited scope. Empty lists do not establish absence outside the selection.",
                        relation=name)
+    ops["verified-on"]["evidence"] += sorted(ref(t) for entries in targets.values() for t in entries)
     return ops
 
 
@@ -127,6 +135,8 @@ def record(key, entities, incoming, actions, depth):
     for name in ("issuer", "designation", "edition", "kind", "published", "part", "partition", "locator"):
         item = raw.get(name)
         facts[name] = fact(item[0]["value"] if item else None, [ref(item[0])] if item else [])
+    present = [k for k in ("edition", "part", "published") if raw.get(k)]
+    facts["available"] = fact(present, [POLICY, *(ref(raw[k][0]) for k in present)])
     names = raw["designation"] + raw.get("alias", []) + raw.get("family", [])
     facts["names"] = fact(sorted({n["value"] for n in names}), [ref(n) for n in names])
     bases = raw.get("targets", [])
@@ -171,14 +181,18 @@ def build(root, selection):
     entities, incoming = data["entities"], data["incoming"]
     times = {k: timeline(k, entities, incoming) for k in entities}
     depth = max(1, max(map(len, times.values())))
-    ops = rules(depth)
+    targets = defaultdict(list)
+    for row in entities.values():
+        for t in row.get("targets", []):
+            targets[t["value"]].append(t)
+    ops = rules(depth, targets)
     fields = dict.fromkeys(["issuer", "designation", "edition", "kind", "published", "part", "partition", "locator", "last-action"], "string")
-    fields.update({"names": "strings", "base-ids": "strings", "effective-day": "integer", "outside-scope": "boolean"})
+    fields.update({"available": "strings", "names": "strings", "base-ids": "strings", "effective-day": "integer", "outside-scope": "boolean"})
     for i in range(depth):
         fields[f"day-{i}"] = "integer"
         fields[f"action-{i}"] = "string"
         fields[f"verified-{i}"] = "boolean"
-    evidence = {POLICY: dict(status="policy", revision="1", locator="method.md")}
+    evidence = {POLICY: dict(status="policy", revision="2", locator="method.md")}
     for item in selection["claims"]:
         name = item["id"]
         evidence[name] = dict(status="supported", revision=str(item["revision"]), locator="sces:claim/" + name)
@@ -187,8 +201,8 @@ def build(root, selection):
                source=selection["source_commit"], requires=sorted({op["kind"] for op in ops.values()}),
                coverage=dict(scope=selection["scope"], limitations=selection["limitations"],
                              exclusions={"conformance": "Documentary identity alone cannot establish implementation or legal compliance."}),
-               schema=dict(id="specification-index/document", edition=selection["schema_version"], fields=fields),
-               rules=dict(edition="1.0.0", operations=ops), evidence=evidence,
+               schema=dict(id="specification-index/document", edition="1.1.0", fields=fields),
+               rules=dict(edition="1.0.1", operations=ops), evidence=evidence,
                records=[record(k, entities, incoming, times[k], depth) for k in sorted(entities)])
     Engine(doc)
     return doc, data
