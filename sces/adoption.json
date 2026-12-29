@@ -1,0 +1,85 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/specification-index",
+  "mode": "index",
+  "predicates": {
+    "authority": {
+      "scope_dimensions": [
+        "issuer"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "identity": {
+      "scope_dimensions": [
+        "issuer",
+        "edition"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "supplement": {
+      "scope_dimensions": [
+        "edition",
+        "target"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "status": {
+      "scope_dimensions": [
+        "edition",
+        "date"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "lineage": {
+      "scope_dimensions": [
+        "edition",
+        "target"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "availability": {
+      "scope_dimensions": [
+        "edition",
+        "manifestation"
+      ],
+      "categories": [
+        "documented",
+        "historical",
+        "descriptive",
+        "normative"
+      ],
+      "targeted_review": true
+    }
+  }
+}
