@@ -140,3 +140,7 @@ registry for separate treatment. See tests/test_registry.py for temporary
 test doubles exercising the field checks without claiming SCES validation.
 
 See the [independent review](docs/review.md) and [candidate terms](TERMS.md).
+
+## License and attribution
+
+For authorized original contributions, [Apache-2.0](LICENSE) covers code and tests. [CC BY 4.0](LICENSE-DATA) covers data and documentation. Credit Software Commons Specification Index contributors and retain individual credits. See [NOTICE](NOTICE) for attribution, exclusions and upstream terms. Existing grants and specific notices remain in effect.

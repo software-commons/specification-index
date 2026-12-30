@@ -1,8 +1,12 @@
 # Candidate terms
 
-This repository contains an unpublished review candidate. No owner-approved
-distribution license has been supplied for original software or the compiled
-data. No new permission to reuse, sublicense or redistribute them is asserted.
+This repository contains an unpublished review candidate. For authorized
+original contributions, [Apache-2.0](LICENSE) covers code and tests and
+[CC BY 4.0](LICENSE-DATA) covers original data and documentation.
+See [NOTICE](NOTICE) for attribution and exclusions. Only the original,
+authorized parts of the compiled data are covered. The
+[previous candidate terms](https://github.com/software-commons/specification-index/blob/951e4bbe8d71a908b877e20816073cfdf940b3f9/TERMS.md)
+remain with that revision.
 Any release decision must identify the exact revision, artifacts and terms.
 
 ## Original software
