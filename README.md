@@ -37,7 +37,7 @@ There is no assertion of conformance, certification or current deployment suppor
 
 ## Purpose
 
-Identify an authoritative document independently of what it describes. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown. Software Commons can reuse that reference across domains; engineers can use it to make decisions without conflating different meanings or contexts.
+Identify an authoritative document independently of what it describes. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown.
 
 ## Information coverage
 
@@ -50,34 +50,11 @@ These are illustrative modeling examples, not qualified research findings:
 - A standard edition and its amendment are separately identifiable, with their publication and effective dates.
 - A withdrawn predecessor remains resolvable; a newer edition is not silently substituted for an older citation.
 
-## Scope and ownership boundaries
+## Scope limits
 
-The subject index interprets a rule for its subject. A document edition does not by itself define a new language, protocol or product version. References to entities governed elsewhere should identify the owner and immutable release or revision; they do not transfer authority. Distinguish an external source citation from a cross-index data dependency.
+Identify the document edition without inferring a new version of the subject or interpreting its rules.
 
-## Dependencies
-
-Required inputs apply to the named cross-index output at the proposed scope, not to all independent research. Conditional inputs become necessary for the specific assertion or question that activates them. An external source can be consulted without requiring a Commons release.
-
-### Required upstream data
-
-None.
-
-### Conditional upstream data
-
-None.
-
-### Independent external evidence
-
-Issuer catalogs, dated documents, errata and withdrawal notices, respecting redistribution limits.
-
-### Direct downstream consumers
-
-- [language-index](https://github.com/software-commons/language-index) — governing document editions.
-- [platform-index](https://github.com/software-commons/platform-index) — architecture or interface standards.
-- [format-index](https://github.com/software-commons/format-index) — format standard editions.
-- [protocol-index](https://github.com/software-commons/protocol-index) — protocol specifications.
-- [runtime-index](https://github.com/software-commons/runtime-index) — execution specifications.
-- [software-atlas](https://github.com/software-commons/software-atlas) — standard compliance evidence.
+[Software Commons knowledge architecture](https://github.com/software-commons/.github/blob/main/docs/KNOWLEDGE_ARCHITECTURE.md)
 
 ## Evidence and methodology
 
@@ -85,17 +62,6 @@ Future work should identify authoritative primary sources for each kind of claim
 
 The [index policy](https://github.com/software-commons/.github/blob/main/docs/INDEX_POLICY.md), [index repository standard](https://github.com/software-commons/.github/blob/main/docs/standards/INDEX_REPOSITORY_STANDARD.md), and [evidence standard](https://github.com/software-commons/.github/blob/main/docs/standards/EVIDENCE_STANDARD.md) govern future work. SCES adoption is required before substantive research. This charter does not claim those controls have already been implemented or passed.
 
-## Relationship to Software Atlas
-
-[Software Atlas](https://github.com/software-commons/software-atlas) is intended to use independently versioned knowledge to compare existing alternatives and evaluate opportunities for improvement. For example, a standard edition and its amendment are separately identifiable, with their publication and effective dates. Atlas would combine the applicable evidence with a user's requirements and scenario, retaining uncertainty rather than treating this example as a finding.
-
-## Related repositories
-
-- [language-index](https://github.com/software-commons/language-index) — Describe languages, dialects and editions and the conditions under which features hold.
-- [platform-index](https://github.com/software-commons/platform-index) — Identify the environment in which a product can execute.
-- [format-index](https://github.com/software-commons/format-index) — Define what data can be exchanged without loss of required meaning.
-- [protocol-index](https://github.com/software-commons/protocol-index) — Specify how endpoints communicate and coordinate behavior.
-- [Software Commons governance](https://github.com/software-commons/.github) — shared mission, policies and standards.
 
 ## Run the offline fixture
 
