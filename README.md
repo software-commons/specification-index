@@ -20,6 +20,27 @@ empty list. An unresolved XML register cannot establish absence.
 
 With Commons Engine 1.1.1 installed, use these offline commands from this directory.
 
+For a single citation, choose a day and supply this exact knowledge document digest.
+The summary retains your request even when the citation is ambiguous.
+
+```sh
+python -B -m examples.lookup knowledge --sha256 afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497 --issuer RFC-Editor --designation RFC --edition 8259 --as-of 2026-05-27
+```
+
+Change `--as-of` to `2026-05-28` to compare the two days. `verified_count`
+changes from zero to five in this inventory. `current_inspection_set` stays
+the same. A null count means reports are outside scope or unresolved.
+Check `report_scope`, `report_status` and `undated_or_disputed` for the reason.
+An unknown effective date also stays null.
+
+Omit `--edition` to leave it open. Optional `--part` and `--published`
+constrain the citation. Both date arguments use YYYY-MM-DD. Check `matched`
+and `unresolved` separately. Only one match without unresolved alternatives
+gets a dated result. Add `--full` for the original `inspect` response with
+the resolution trace and, for a unique result, evidence citations.
+
+For the raw reader operations and the five-role example, run
+
 ```sh
 python -m commons_engine knowledge
 python -m commons_engine knowledge resolve --input '{"issuer":"RFC-Editor","designation":"RFC","part":"","edition":"7159","published":""}'
