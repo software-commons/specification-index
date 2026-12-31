@@ -39,6 +39,34 @@ and `unresolved` separately. Only one match without unresolved alternatives
 gets a dated result. Add `--full` for the original `inspect` response with
 the resolution trace and, for a unique result, evidence citations.
 
+### Check which reports were excluded
+
+Add `--report-evidence` to the single-citation command above. The summary
+gains a `report_evidence` field. For RFC 8259, compare the same 14 reports on
+both days. Look at errata 5210 and 5853. Both appear in the excluded group
+on May 27. On May 28 the former matches the filter and the latter remains
+excluded. Follow their status citations to distinguish verification from
+rejection. The [report view](examples/report_evidence.py) includes only
+reports targeting the resolved identity. It omits unrelated catalog rows
+that the filter also excludes.
+
+Each report has a target binding, label, filter group and recorded actions.
+Use only actions marked `through_cutoff` for the chosen day. Later actions
+supply context. Actions on the same day have no implied order. The reader
+determines the group. Do not infer it from the last line of the history.
+An undated XML register has an empty action list and remains unresolved.
+A null report view means the citation lacks a unique target in the report
+inventory. A conflicting or unresolved filter supplies no count.
+
+Read `assembly_status` separately from `report_status`. The summary
+withholds the current set when assembly is unresolved or conflicting.
+If the reader cannot supply a resolution, report filter or assembly
+value at all, the command stops with a diagnostic.
+
+This is an unqualified reading aid for the pinned package. Keep `--full`
+separate to reproduce the original response. Neither view establishes
+current authority, continuing effect or complete publisher coverage.
+
 For the raw reader operations and the five-role example, run
 
 ```sh
