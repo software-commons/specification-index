@@ -4,7 +4,7 @@ from datetime import date
 import json
 
 from commons_engine import DataError, Engine, VERSION, parse
-from examples.offline import inspect
+from examples.report_evidence import AVAILABLE, Inspection, report_evidence
 
 
 DOCUMENT = "afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497"
@@ -19,7 +19,7 @@ def calendar_day(text):
     raise argparse.ArgumentTypeError("expected a valid date in YYYY-MM-DD form")
 
 
-def summary(result, files):
+def summary(result, files, *, assembly_status=None):
     """Label returned IDs without selecting among candidates or counting unknowns."""
     catalog = parse(files["catalog.json"])["entities"]
 
@@ -41,8 +41,12 @@ def summary(result, files):
         view[name] = result[name]
     for name in ("verified_then", "undated_or_disputed", "current_inspection_set"):
         view[name] = describe(result[name])
-    countable = (result["report_scope"] == "selected-target"
-                 and result["report_status"] != "unresolved"
+    view["assembly_status"] = assembly_status
+    if assembly_status not in AVAILABLE:
+        view["current_inspection_set"] = None
+    countable = (resolution["status"] in AVAILABLE
+                 and result["report_scope"] == "selected-target"
+                 and result["report_status"] in AVAILABLE
                  and result["undated_or_disputed"] == [])
     view["verified_count"] = len(result["verified_then"]) if countable else None
     return view
@@ -58,7 +62,10 @@ def main(argv=None):
     parser.add_argument("--part", default="")
     parser.add_argument("--published", type=calendar_day, metavar="YYYY-MM-DD")
     parser.add_argument("--as-of", type=calendar_day, required=True, metavar="YYYY-MM-DD")
-    parser.add_argument("--full", action="store_true", help="print the original inspect result")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--report-evidence", action="store_true",
+                      help="include report target, label and action citations in the summary")
+    mode.add_argument("--full", action="store_true", help="print the original inspect result")
     args = parser.parse_args(argv)
     if VERSION != "1.1.1" or args.sha256 != DOCUMENT:
         parser.error("expected the reviewed Specification Index document and Commons Engine 1.1.1")
@@ -66,17 +73,20 @@ def main(argv=None):
         parser.error("issuer and designation must both be nonempty")
     try:
         reader, files = Engine.open_product(args.package, sha256=args.sha256)
-        result = inspect(reader, files, args.issuer, args.designation, args.edition,
+        run = Inspection(reader, files, args.issuer, args.designation, args.edition,
                          args.as_of, part=args.part, published=args.published or "")
+        result = run.result
         if args.full:
             output = result
         else:
-            output = summary(result, files)
+            output = summary(result, files, assembly_status=run.calls.get("assemble", {}).get("status"))
+            if args.report_evidence:
+                output["report_evidence"] = report_evidence(run, files)
             output["request"] = dict(issuer=args.issuer, designation=args.designation,
                                      edition=args.edition, part=args.part,
                                      published=args.published, as_of=args.as_of)
         print(json.dumps(output, indent=2, sort_keys=True))
-    except (DataError, OSError) as exc:
+    except (DataError, OSError, ValueError) as exc:
         parser.error(str(exc))
 
 
