@@ -39,6 +39,22 @@ and `unresolved` separately. Only one match without unresolved alternatives
 gets a dated result. Add `--full` for the original `inspect` response with
 the resolution trace and, for a unique result, evidence citations.
 
+### XML 1.0 edition 1
+
+Use `--issuer W3C --designation "XML 1.0" --edition 1 --as-of 2000-10-06`
+with the same package and digest. **Leave current standing open.** The
+summary adds `status_note` even when you resolve this edition by publication
+date. The same caution applies to the unchanged `--full` response.
+
+`Recommendation` records the action on 1998-02-10 (`c-xmlone-9`, revision 1).
+In this selection, `successors` for edition 1 and `replaces` for edition 2
+both return empty lists. Neither rules out a replacement. The `incorporates`
+link from edition 2 points to the first errata register (`c-xmltwo-10`,
+revision 1). Keep that link separate from edition succession. Check the
+issuer's records before relying on this history. For a future selection,
+[review any new lineage evidence](docs/replay.md#correction-drill) and
+recheck both directions, dated status and `compare` together.
+
 ### Check which reports were excluded
 
 Add `--report-evidence` to the single-citation command above. The summary

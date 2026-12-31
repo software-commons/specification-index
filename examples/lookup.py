@@ -8,6 +8,7 @@ from examples.report_evidence import AVAILABLE, Inspection, report_evidence
 
 
 DOCUMENT = "afdfc11af535e87409ed3c617a4b8f53c8b3db8b08b36c70e21734184f9e5497"
+XML_FIRST = "1d964bfd18ee46eb877b6a56d13ecfe4"
 
 
 def calendar_day(text):
@@ -39,6 +40,12 @@ def summary(result, files, *, assembly_status=None):
     for name in ("id", "as_of", "status", "qualification", "effective",
                  "report_scope", "report_status"):
         view[name] = result[name]
+    if (view["id"] == XML_FIRST and view["identity"]["sha256"] == DOCUMENT
+            and result["identity"] == view["identity"]):
+        view["status_note"] = (
+            "The last recorded action and an empty successor list cannot establish "
+            "the current standing of XML 1.0 edition 1. Check the issuer's edition history."
+        )
     for name in ("verified_then", "undated_or_disputed", "current_inspection_set"):
         view[name] = describe(result[name])
     view["assembly_status"] = assembly_status
